@@ -1,0 +1,11 @@
+Selbst gehostete Schriften (SIL Open Font License 1.1, siehe OFL-*.txt)
+Übernommen am 2026-12-07 aus hfg-gmuend/gamedesign.aid-lab.hfg-gmuend.de (static/fonts, Commit d3bc83d).
+Dort bezogen am 2026-11-08 über die Google-Fonts-CSS-API (variable Gewichte 100–900).
+Prüfsummen bei der Übernahme mit der dortigen QUELLEN.txt abgeglichen.
+
+inter-latin.woff2            Inter v20, Subset latin
+  sha256 c940764593d0fe5d596be327ca7558855e018039fb78509aa21921fd3644c3e4
+inter-latin-ext.woff2        Inter v20, Subset latin-ext
+  sha256 a28eb6d3ccb534ae0c94ca999371df024aab60b08c3c8a5720ee9e32fa0faaa2
+
+Inter Tight wird seit Runde 2 nicht mehr verwendet und liegt nicht mehr bei.

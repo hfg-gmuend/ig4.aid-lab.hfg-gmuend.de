@@ -18,7 +18,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 102,
+          "zeile": 126,
           "linktext": "Ableton Live MCP"
         },
         {
@@ -37,7 +37,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 109,
+          "zeile": 133,
           "linktext": "Accessibility Agents"
         },
         {
@@ -56,7 +56,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxis und Community",
-          "zeile": 86,
+          "zeile": 107,
           "linktext": "Autor-Repository"
         },
         {
@@ -75,7 +75,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Methoden, Forschung und Kritik",
-          "zeile": 53,
+          "zeile": 74,
           "linktext": "Befehle und Testplanung"
         },
         {
@@ -106,7 +106,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
-          "zeile": 152,
+          "zeile": 176,
           "linktext": "Gustavo Silveiras Claude Design Skills"
         }
       ],
@@ -139,8 +139,14 @@
         },
         {
           "datei": "Quellen.md",
+          "abschnitt": "Einstiege nach Aufgabe / C · Motion und Medien ausgeben",
+          "zeile": 48,
+          "linktext": "Claude Motion Director · Actova"
+        },
+        {
+          "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
-          "zeile": 151,
+          "zeile": 175,
           "linktext": "Claude Motion Director · Actova"
         }
       ],
@@ -157,7 +163,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 124,
+          "zeile": 148,
           "linktext": "Community-MCP"
         },
         {
@@ -188,7 +194,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
-          "zeile": 153,
+          "zeile": 177,
           "linktext": "Coordinator"
         }
       ],
@@ -204,7 +210,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Agenten-Stacks und Designkritik",
-          "zeile": 137,
+          "zeile": 161,
           "linktext": "cstack-Port"
         },
         {
@@ -223,7 +229,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Methoden, Forschung und Kritik",
-          "zeile": 54,
+          "zeile": 75,
           "linktext": "Design Agent Skills"
         },
         {
@@ -242,7 +248,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Agenten-Stacks und Designkritik",
-          "zeile": 141,
+          "zeile": 165,
           "linktext": "Design Crit"
         },
         {
@@ -278,8 +284,14 @@
         },
         {
           "datei": "Quellen.md",
+          "abschnitt": "Einstiege nach Aufgabe / A · Material ordnen",
+          "zeile": 17,
+          "linktext": "Design Superskills"
+        },
+        {
+          "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
-          "zeile": 149,
+          "zeile": 173,
           "linktext": "Design Superskills"
         }
       ],
@@ -294,14 +306,20 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
-          "abschnitt": "Quellenblatt zu den Vorführfällen",
-          "zeile": 13,
+          "abschnitt": "Einstiege nach Aufgabe / C · Motion und Medien ausgeben",
+          "zeile": 47,
+          "linktext": "Dolly · Produktclip aus einem Interface-Detail"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Historische Kurzliste · früherer Stand",
+          "zeile": 61,
           "linktext": "Dolly"
         },
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 112,
+          "zeile": 136,
           "linktext": "Dolly · Produktclips aus Interface-Details"
         }
       ],
@@ -317,8 +335,14 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
+          "abschnitt": "Einstiege nach Aufgabe / B · Dokumentation vorbereiten",
+          "zeile": 36,
+          "linktext": "Design:OS für Blender"
+        },
+        {
+          "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 104,
+          "zeile": 128,
           "linktext": "Design:OS für Blender"
         },
         {
@@ -342,14 +366,14 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
-          "abschnitt": "Quellenblatt zu den Vorführfällen",
-          "zeile": 14,
+          "abschnitt": "Historische Kurzliste · früherer Stand",
+          "zeile": 62,
           "linktext": "Designer Skills Collection"
         },
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Methoden, Forschung und Kritik",
-          "zeile": 53,
+          "zeile": 74,
           "linktext": "Designer Skills Collection"
         },
         {
@@ -368,7 +392,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxis und Community",
-          "zeile": 77,
+          "zeile": 98,
           "linktext": "Erweiterung"
         },
         {
@@ -393,7 +417,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 116,
+          "zeile": 140,
           "linktext": "Externe Agenten"
         },
         {
@@ -412,7 +436,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 110,
+          "zeile": 134,
           "linktext": "FreeCAD MCP"
         },
         {
@@ -449,7 +473,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
-          "zeile": 149,
+          "zeile": 173,
           "linktext": "Mathieu Fortunes Fallstudie"
         }
       ],
@@ -465,7 +489,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 129,
+          "zeile": 153,
           "linktext": "glTF-Validator"
         },
         {
@@ -496,7 +520,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
-          "zeile": 149,
+          "zeile": 173,
           "linktext": "Google Labs DESIGN.md"
         }
       ],
@@ -512,7 +536,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Agenten-Stacks und Designkritik",
-          "zeile": 138,
+          "zeile": 162,
           "linktext": "gstack"
         },
         {
@@ -531,7 +555,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 98,
+          "zeile": 119,
           "linktext": "Hallmark-Repository"
         },
         {
@@ -562,7 +586,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
-          "zeile": 152,
+          "zeile": 176,
           "linktext": "AI Research Codex"
         }
       ],
@@ -591,7 +615,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 118,
+          "zeile": 142,
           "linktext": "herdr-workflow"
         },
         {
@@ -622,7 +646,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
-          "zeile": 150,
+          "zeile": 174,
           "linktext": "Humbleteam Design Review"
         }
       ],
@@ -638,7 +662,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxis und Community",
-          "zeile": 88,
+          "zeile": 109,
           "linktext": "Image-to-3D-Repository"
         },
         {
@@ -682,7 +706,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
-          "zeile": 157,
+          "zeile": 185,
           "linktext": "Inoffizieller Vizcom-MCP"
         }
       ],
@@ -698,7 +722,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 110,
+          "zeile": 134,
           "linktext": "Installationshinweise"
         },
         {
@@ -717,7 +741,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxis und Community",
-          "zeile": 77,
+          "zeile": 98,
           "linktext": "Issue zum gen~-Subpatcher"
         },
         {
@@ -736,7 +760,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxis und Community",
-          "zeile": 87,
+          "zeile": 108,
           "linktext": "make-font Skill"
         },
         {
@@ -755,7 +779,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 101,
+          "zeile": 125,
           "linktext": "Microsoft Playwright-MCP-Repository"
         },
         {
@@ -798,7 +822,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
-          "zeile": 152,
+          "zeile": 176,
           "linktext": "Naksha Studio"
         }
       ],
@@ -814,7 +838,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 128,
+          "zeile": 152,
           "linktext": "NVIDIA SkillSpector"
         }
       ]
@@ -827,7 +851,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 100,
+          "zeile": 121,
           "linktext": "Onlook-Repository"
         },
         {
@@ -863,6 +887,18 @@
           "abschnitt": "GitHub",
           "zeile": 22,
           "linktext": "OpenPencil"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Einstiege nach Aufgabe / A · Material ordnen",
+          "zeile": 20,
+          "linktext": "OpenPencil"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 123,
+          "linktext": "OpenPencil"
         }
       ],
       "vorläufigeRollen": [
@@ -885,6 +921,18 @@
           "abschnitt": "GitHub",
           "zeile": 22,
           "linktext": "Penpot AI Kit"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Einstiege nach Aufgabe / A · Material ordnen",
+          "zeile": 19,
+          "linktext": "Penpot AI Kit"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 122,
+          "linktext": "Penpot AI Kit"
         }
       ],
       "vorläufigeRollen": [
@@ -901,6 +949,12 @@
           "abschnitt": "GitHub · Baupläne, Regeln und wiederverwendbare Belege",
           "zeile": 85,
           "linktext": "Penpot MCP"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 122,
+          "linktext": "Penpot MCP"
         }
       ]
     },
@@ -912,7 +966,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Methoden, Forschung und Kritik",
-          "zeile": 55,
+          "zeile": 76,
           "linktext": "Plattformen"
         },
         {
@@ -937,7 +991,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Methoden, Forschung und Kritik",
-          "zeile": 55,
+          "zeile": 76,
           "linktext": "PM-Skills"
         },
         {
@@ -994,7 +1048,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 104,
+          "zeile": 128,
           "linktext": "Repository"
         },
         {
@@ -1013,7 +1067,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 99,
+          "zeile": 120,
           "linktext": "Repository"
         },
         {
@@ -1038,7 +1092,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 116,
+          "zeile": 140,
           "linktext": "Repository"
         },
         {
@@ -1100,8 +1154,14 @@
         },
         {
           "datei": "Quellen.md",
+          "abschnitt": "Einstiege nach Aufgabe / B · Dokumentation vorbereiten",
+          "zeile": 34,
+          "linktext": "Rounds"
+        },
+        {
+          "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
-          "zeile": 153,
+          "zeile": 177,
           "linktext": "Rounds-Repository"
         }
       ],
@@ -1117,7 +1177,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 105,
+          "zeile": 129,
           "linktext": "Scenario Agent Skills"
         },
         {
@@ -1136,7 +1196,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 123,
+          "zeile": 147,
           "linktext": "Schedule"
         },
         {
@@ -1155,7 +1215,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 107,
+          "zeile": 131,
           "linktext": "Skill und Prüfschritte"
         },
         {
@@ -1199,7 +1259,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
-          "zeile": 152,
+          "zeile": 176,
           "linktext": "Super-Design-Skills"
         }
       ],
@@ -1215,7 +1275,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 102,
+          "zeile": 126,
           "linktext": "TouchDesigner TDMCP"
         },
         {
@@ -1234,7 +1294,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Agenten-Stacks und Designkritik",
-          "zeile": 139,
+          "zeile": 163,
           "linktext": "tstack"
         },
         {
@@ -1253,7 +1313,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 117,
+          "zeile": 141,
           "linktext": "Video Factory"
         },
         {
@@ -1272,7 +1332,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 130,
+          "zeile": 154,
           "linktext": "Wokwi ESP32-Beispiel"
         },
         {
@@ -1291,7 +1351,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 123,
+          "zeile": 147,
           "linktext": "Workflow-CLI"
         },
         {
@@ -1310,7 +1370,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxis und Community",
-          "zeile": 88,
+          "zeile": 109,
           "linktext": "@dextune"
         },
         {
@@ -1329,7 +1389,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxis und Community",
-          "zeile": 87,
+          "zeile": 108,
           "linktext": "Arlan Marat: Referenzgestützte Typografie"
         },
         {
@@ -1348,7 +1408,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxis und Community",
-          "zeile": 86,
+          "zeile": 107,
           "linktext": "beamnxw: 20-Sekunden-Produktfilm"
         },
         {
@@ -1379,7 +1439,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxis und Community",
-          "zeile": 82,
+          "zeile": 103,
           "linktext": "BenjaminUIX: Design-Skills"
         },
         {
@@ -1398,7 +1458,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxis und Community",
-          "zeile": 72,
+          "zeile": 93,
           "linktext": "Daumantas auf X"
         },
         {
@@ -1430,7 +1490,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxis und Community",
-          "zeile": 88,
+          "zeile": 109,
           "linktext": "Fund zu Design:OS"
         },
         {
@@ -1449,7 +1509,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxis und Community",
-          "zeile": 88,
+          "zeile": 109,
           "linktext": "Fund zum 3D-Modellvergleich"
         },
         {
@@ -1468,7 +1528,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxis und Community",
-          "zeile": 83,
+          "zeile": 104,
           "linktext": "Import- und Posentests"
         },
         {
@@ -1487,7 +1547,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxis und Community",
-          "zeile": 83,
+          "zeile": 104,
           "linktext": "Kensei: 3D-Figur für ein Spiel"
         },
         {
@@ -1506,7 +1566,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxis und Community",
-          "zeile": 85,
+          "zeile": 106,
           "linktext": "Oliver: Stadtmodell in Blender"
         },
         {
@@ -1525,7 +1585,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxis und Community",
-          "zeile": 84,
+          "zeile": 105,
           "linktext": "rari: Von Fotos zum 3D-Film"
         },
         {
@@ -1544,7 +1604,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxis und Community",
-          "zeile": 86,
+          "zeile": 107,
           "linktext": "renproton: Werkzeugliste"
         },
         {
@@ -1594,7 +1654,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
-          "zeile": 154,
+          "zeile": 178,
           "linktext": "Alasdair Monks Rex-Launchfilm"
         }
       ],
@@ -1631,6 +1691,12 @@
           "abschnitt": "X",
           "zeile": 35,
           "linktext": "David Hoangs RTS-Ansicht"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
+          "zeile": 180,
+          "linktext": "David Hoangs RTS-Ansicht"
         }
       ],
       "vorläufigeRollen": [
@@ -1657,7 +1723,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
-          "zeile": 153,
+          "zeile": 177,
           "linktext": "Kris Pucketts Rounds"
         }
       ],
@@ -1694,6 +1760,12 @@
           "abschnitt": "X",
           "zeile": 36,
           "linktext": "Meng Tos Weave-Fall"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
+          "zeile": 179,
+          "linktext": "Meng Tos Weave-Fall"
         }
       ],
       "vorläufigeRollen": [
@@ -1725,8 +1797,14 @@
         },
         {
           "datei": "Quellen.md",
+          "abschnitt": "Einstiege nach Aufgabe / B · Dokumentation vorbereiten",
+          "zeile": 33,
+          "linktext": "Peter Petrashs Herdr-Ablauf"
+        },
+        {
+          "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
-          "zeile": 153,
+          "zeile": 177,
           "linktext": "Peter Petrashs Herdr-Ablauf"
         }
       ],
@@ -1776,6 +1854,12 @@
           "abschnitt": "Instagram",
           "zeile": 48,
           "linktext": "Femkes Review-Notiz in Replit"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
+          "zeile": 184,
+          "linktext": "Femkes Review-Notiz in Replit"
         }
       ],
       "vorläufigeRollen": [
@@ -1797,6 +1881,12 @@
           "datei": "Praxisreview-Vorabbericht.md",
           "abschnitt": "Instagram",
           "zeile": 48,
+          "linktext": "Jesse Showalter · Framer"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
+          "zeile": 184,
           "linktext": "Jesse Showalter · Framer"
         }
       ],
@@ -1823,8 +1913,14 @@
         },
         {
           "datei": "Quellen.md",
+          "abschnitt": "Einstiege nach Aufgabe / A · Material ordnen",
+          "zeile": 23,
+          "linktext": "Tripo-Asset"
+        },
+        {
+          "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
-          "zeile": 156,
+          "zeile": 182,
           "linktext": "Jan Mráz · Tripo-Asset"
         }
       ],
@@ -1861,6 +1957,12 @@
           "abschnitt": "Instagram",
           "zeile": 45,
           "linktext": "Marina Budarina · Higgsfield und Website"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
+          "zeile": 183,
+          "linktext": "Marina Budarina · Higgsfield und Website"
         }
       ],
       "vorläufigeRollen": [
@@ -1896,6 +1998,12 @@
           "abschnitt": "Instagram",
           "zeile": 45,
           "linktext": "Dreamina und CapCut"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
+          "zeile": 183,
+          "linktext": "Dreamina und CapCut"
         }
       ],
       "vorläufigeRollen": [
@@ -1921,8 +2029,14 @@
         },
         {
           "datei": "Quellen.md",
+          "abschnitt": "Einstiege nach Aufgabe / A · Material ordnen",
+          "zeile": 22,
+          "linktext": "Weave aus Figma"
+        },
+        {
+          "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
-          "zeile": 155,
+          "zeile": 181,
           "linktext": "Marina Budarina · Weave aus Figma"
         }
       ],
@@ -1950,7 +2064,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
-          "zeile": 155,
+          "zeile": 181,
           "linktext": "Punit Chawla · Figma-Canvas im Gespräch"
         }
       ],
@@ -1966,7 +2080,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxis und Community",
-          "zeile": 78,
+          "zeile": 99,
           "linktext": "Code-Prototypen im Designteam"
         },
         {
@@ -1998,7 +2112,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxis und Community",
-          "zeile": 76,
+          "zeile": 97,
           "linktext": "Grained auf Reddit"
         },
         {
@@ -2029,7 +2143,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
-          "zeile": 157,
+          "zeile": 185,
           "linktext": "OpenSCAD-Kaffeemühlengehäuse"
         }
       ],
@@ -2053,6 +2167,12 @@
           "abschnitt": "Reddit",
           "zeile": 57,
           "linktext": "Actova-Praxisbericht"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
+          "zeile": 175,
+          "linktext": "Actova-Praxisbericht auf Reddit"
         }
       ],
       "vorläufigeRollen": [
@@ -2098,7 +2218,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
-          "zeile": 157,
+          "zeile": 185,
           "linktext": "Vizcom im Industrial Design"
         }
       ],
@@ -2153,7 +2273,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxis und Community",
-          "zeile": 75,
+          "zeile": 96,
           "linktext": "Reddit-Bericht"
         },
         {
@@ -2172,7 +2292,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxis und Community",
-          "zeile": 72,
+          "zeile": 93,
           "linktext": "Reddit-Diskussion"
         },
         {
@@ -2191,7 +2311,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxis und Community",
-          "zeile": 74,
+          "zeile": 95,
           "linktext": "Selbstbewegendes Schachbrett"
         },
         {
@@ -2241,8 +2361,8 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
-          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
-          "zeile": 35,
+          "abschnitt": "HfG-Kontext und Projektbelege · nicht auf der Website",
+          "zeile": 206,
           "linktext": "AccessAbility"
         },
         {
@@ -2266,8 +2386,8 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
-          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
-          "zeile": 34,
+          "abschnitt": "HfG-Kontext und Projektbelege · nicht auf der Website",
+          "zeile": 205,
           "linktext": "BEN"
         },
         {
@@ -2285,8 +2405,8 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
-          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
-          "zeile": 40,
+          "abschnitt": "HfG-Kontext und Projektbelege · nicht auf der Website",
+          "zeile": 211,
           "linktext": "Bubblify"
         },
         {
@@ -2304,14 +2424,14 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
-          "abschnitt": "Quellenblatt zu den Vorführfällen",
-          "zeile": 13,
+          "abschnitt": "Historische Kurzliste · früherer Stand",
+          "zeile": 61,
           "linktext": "Der Engländer"
         },
         {
           "datei": "Quellen.md",
-          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
-          "zeile": 32,
+          "abschnitt": "HfG-Kontext und Projektbelege · nicht auf der Website",
+          "zeile": 203,
           "linktext": "Der Engländer"
         }
       ]
@@ -2323,8 +2443,8 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
-          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
-          "zeile": 33,
+          "abschnitt": "HfG-Kontext und Projektbelege · nicht auf der Website",
+          "zeile": 204,
           "linktext": "Discord Redesign"
         },
         {
@@ -2348,8 +2468,8 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
-          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
-          "zeile": 38,
+          "abschnitt": "HfG-Kontext und Projektbelege · nicht auf der Website",
+          "zeile": 209,
           "linktext": "Einsteins Theorie der Lichtteilchen"
         },
         {
@@ -2373,8 +2493,8 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
-          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
-          "zeile": 30,
+          "abschnitt": "HfG-Kontext und Projektbelege · nicht auf der Website",
+          "zeile": 201,
           "linktext": "EUREKA"
         }
       ]
@@ -2386,8 +2506,8 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
-          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
-          "zeile": 37,
+          "abschnitt": "HfG-Kontext und Projektbelege · nicht auf der Website",
+          "zeile": 208,
           "linktext": "Gier in Märchen"
         },
         {
@@ -2411,8 +2531,8 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
-          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
-          "zeile": 28,
+          "abschnitt": "HfG-Kontext und Projektbelege · nicht auf der Website",
+          "zeile": 199,
           "linktext": "Harvest Share"
         }
       ]
@@ -2424,8 +2544,8 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
-          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
-          "zeile": 41,
+          "abschnitt": "HfG-Kontext und Projektbelege · nicht auf der Website",
+          "zeile": 212,
           "linktext": "HfG Escape Room"
         },
         {
@@ -2443,8 +2563,8 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
-          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
-          "zeile": 42,
+          "abschnitt": "HfG-Kontext und Projektbelege · nicht auf der Website",
+          "zeile": 213,
           "linktext": "Interaktive Installation"
         },
         {
@@ -2462,8 +2582,8 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
-          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
-          "zeile": 44,
+          "abschnitt": "HfG-Kontext und Projektbelege · nicht auf der Website",
+          "zeile": 215,
           "linktext": "Likegeil"
         },
         {
@@ -2481,8 +2601,8 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
-          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
-          "zeile": 29,
+          "abschnitt": "HfG-Kontext und Projektbelege · nicht auf der Website",
+          "zeile": 200,
           "linktext": "Lou"
         }
       ]
@@ -2494,8 +2614,8 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
-          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
-          "zeile": 43,
+          "abschnitt": "HfG-Kontext und Projektbelege · nicht auf der Website",
+          "zeile": 214,
           "linktext": "LYS"
         },
         {
@@ -2513,8 +2633,8 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
-          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
-          "zeile": 39,
+          "abschnitt": "HfG-Kontext und Projektbelege · nicht auf der Website",
+          "zeile": 210,
           "linktext": "MemoryScapes im Ausstellungsarchiv"
         },
         {
@@ -2532,8 +2652,8 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
-          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
-          "zeile": 36,
+          "abschnitt": "HfG-Kontext und Projektbelege · nicht auf der Website",
+          "zeile": 207,
           "linktext": "MIO"
         },
         {
@@ -2551,8 +2671,8 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
-          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
-          "zeile": 25,
+          "abschnitt": "HfG-Kontext und Projektbelege · nicht auf der Website",
+          "zeile": 196,
           "linktext": "Modul Technologien, S. 30"
         },
         {
@@ -2570,8 +2690,8 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
-          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
-          "zeile": 31,
+          "abschnitt": "HfG-Kontext und Projektbelege · nicht auf der Website",
+          "zeile": 202,
           "linktext": "Orbis.ai"
         }
       ]
@@ -2583,14 +2703,14 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
-          "abschnitt": "Quellenblatt zu den Vorführfällen",
-          "zeile": 11,
+          "abschnitt": "Historische Kurzliste · früherer Stand",
+          "zeile": 59,
           "linktext": "OrderUP"
         },
         {
           "datei": "Quellen.md",
-          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
-          "zeile": 27,
+          "abschnitt": "HfG-Kontext und Projektbelege · nicht auf der Website",
+          "zeile": 198,
           "linktext": "OrderUP"
         }
       ]
@@ -2602,8 +2722,8 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
-          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
-          "zeile": 39,
+          "abschnitt": "HfG-Kontext und Projektbelege · nicht auf der Website",
+          "zeile": 210,
           "linktext": "Portfolio-Eintrag"
         },
         {
@@ -2633,8 +2753,8 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
-          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
-          "zeile": 24,
+          "abschnitt": "HfG-Kontext und Projektbelege · nicht auf der Website",
+          "zeile": 195,
           "linktext": "Portfoliofilter für IG4"
         },
         {
@@ -2652,8 +2772,8 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
-          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
-          "zeile": 42,
+          "abschnitt": "HfG-Kontext und Projektbelege · nicht auf der Website",
+          "zeile": 213,
           "linktext": "Programmschaubild"
         },
         {
@@ -2671,8 +2791,8 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
-          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
-          "zeile": 45,
+          "abschnitt": "HfG-Kontext und Projektbelege · nicht auf der Website",
+          "zeile": 216,
           "linktext": "Reizüberflutung / Stimera"
         },
         {
@@ -2690,8 +2810,8 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
-          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
-          "zeile": 24,
+          "abschnitt": "HfG-Kontext und Projektbelege · nicht auf der Website",
+          "zeile": 195,
           "linktext": "Sommersemester 2026, IG4"
         }
       ]
@@ -2703,8 +2823,8 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
-          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
-          "zeile": 25,
+          "abschnitt": "HfG-Kontext und Projektbelege · nicht auf der Website",
+          "zeile": 196,
           "linktext": "Studien- und Prüfungsordnung, S. 21"
         },
         {
@@ -2722,8 +2842,8 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
-          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
-          "zeile": 36,
+          "abschnitt": "HfG-Kontext und Projektbelege · nicht auf der Website",
+          "zeile": 207,
           "linktext": "Versuchsaufbau"
         },
         {
@@ -2741,14 +2861,14 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
-          "abschnitt": "Quellenblatt zu den Vorführfällen",
-          "zeile": 11,
+          "abschnitt": "Historische Kurzliste · früherer Stand",
+          "zeile": 59,
           "linktext": "Willpower"
         },
         {
           "datei": "Quellen.md",
-          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
-          "zeile": 26,
+          "abschnitt": "HfG-Kontext und Projektbelege · nicht auf der Website",
+          "zeile": 197,
           "linktext": "Willpower"
         }
       ]
@@ -2760,8 +2880,8 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
-          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
-          "zeile": 35,
+          "abschnitt": "HfG-Kontext und Projektbelege · nicht auf der Website",
+          "zeile": 206,
           "linktext": "Controller-Funktion"
         },
         {
@@ -2779,8 +2899,8 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
-          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
-          "zeile": 39,
+          "abschnitt": "HfG-Kontext und Projektbelege · nicht auf der Website",
+          "zeile": 210,
           "linktext": "Finalvideo"
         },
         {
@@ -2798,8 +2918,8 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
-          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
-          "zeile": 32,
+          "abschnitt": "HfG-Kontext und Projektbelege · nicht auf der Website",
+          "zeile": 203,
           "linktext": "Gastwirtschaften-Kapitel"
         }
       ]
@@ -2812,7 +2932,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxis und Community",
-          "zeile": 80,
+          "zeile": 101,
           "linktext": "Hirokazu Yokohara: Blender-Szene mit KI"
         },
         {
@@ -2830,8 +2950,8 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
-          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
-          "zeile": 32,
+          "abschnitt": "HfG-Kontext und Projektbelege · nicht auf der Website",
+          "zeile": 203,
           "linktext": "Kapellen-Kapitel"
         }
       ]
@@ -2843,8 +2963,8 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
-          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
-          "zeile": 39,
+          "abschnitt": "HfG-Kontext und Projektbelege · nicht auf der Website",
+          "zeile": 210,
           "linktext": "Making-of"
         },
         {
@@ -2863,7 +2983,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxis und Community",
-          "zeile": 77,
+          "zeile": 98,
           "linktext": "Max/MSP-Patches, Demo"
         },
         {
@@ -2881,8 +3001,8 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
-          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
-          "zeile": 43,
+          "abschnitt": "HfG-Kontext und Projektbelege · nicht auf der Website",
+          "zeile": 214,
           "linktext": "Prototypclip"
         },
         {
@@ -2901,7 +3021,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxis und Community",
-          "zeile": 81,
+          "zeile": 102,
           "linktext": "Punit Chawla: AI Slop to Great UX/UI in One Click"
         },
         {
@@ -2920,7 +3040,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxis und Community",
-          "zeile": 73,
+          "zeile": 94,
           "linktext": "Punit Chawla: Claude Motion und Figma"
         },
         {
@@ -2938,8 +3058,8 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
-          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
-          "zeile": 41,
+          "abschnitt": "HfG-Kontext und Projektbelege · nicht auf der Website",
+          "zeile": 212,
           "linktext": "Videodemo"
         },
         {
@@ -2957,8 +3077,8 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
-          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
-          "zeile": 33,
+          "abschnitt": "HfG-Kontext und Projektbelege · nicht auf der Website",
+          "zeile": 204,
           "linktext": "Videodemo"
         },
         {
@@ -2976,8 +3096,8 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
-          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
-          "zeile": 38,
+          "abschnitt": "HfG-Kontext und Projektbelege · nicht auf der Website",
+          "zeile": 209,
           "linktext": "Videoeinbettung"
         },
         {
@@ -3009,7 +3129,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxis und Community",
-          "zeile": 76,
+          "zeile": 97,
           "linktext": "YouTube-Video"
         },
         {
@@ -3027,8 +3147,8 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
-          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
-          "zeile": 44,
+          "abschnitt": "HfG-Kontext und Projektbelege · nicht auf der Website",
+          "zeile": 215,
           "linktext": "Zweiter Verlauf"
         },
         {
@@ -3047,7 +3167,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 122,
+          "zeile": 146,
           "linktext": "Activepieces"
         },
         {
@@ -3079,7 +3199,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Methoden, Forschung und Kritik",
-          "zeile": 59,
+          "zeile": 80,
           "linktext": "Aesthetic Taste and Its Limits, UC Berkeley"
         }
       ]
@@ -3092,7 +3212,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Methoden, Forschung und Kritik",
-          "zeile": 62,
+          "zeile": 83,
           "linktext": "Agent Wikis"
         },
         {
@@ -3111,7 +3231,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 126,
+          "zeile": 150,
           "linktext": "Agenten-Plugins"
         },
         {
@@ -3130,7 +3250,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 127,
+          "zeile": 151,
           "linktext": "Agenten-Plugins"
         },
         {
@@ -3149,7 +3269,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 119,
+          "zeile": 143,
           "linktext": "Agenten-Quickstart"
         },
         {
@@ -3174,7 +3294,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 103,
+          "zeile": 127,
           "linktext": "AI Kit"
         },
         {
@@ -3193,7 +3313,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxis und Community",
-          "zeile": 75,
+          "zeile": 96,
           "linktext": "AI Party Wall, Projektdokumentation"
         },
         {
@@ -3218,7 +3338,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Methoden, Forschung und Kritik",
-          "zeile": 58,
+          "zeile": 79,
           "linktext": "AlGhamdi, Interview-Synthese mit Claude Code"
         },
         {
@@ -3249,7 +3369,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 108,
+          "zeile": 132,
           "linktext": "Anschlüsse"
         },
         {
@@ -3268,7 +3388,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 126,
+          "zeile": 150,
           "linktext": "Apify"
         },
         {
@@ -3312,14 +3432,14 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
-          "abschnitt": "Quellenblatt zu den Vorführfällen",
-          "zeile": 11,
+          "abschnitt": "Historische Kurzliste · früherer Stand",
+          "zeile": 59,
           "linktext": "Bitnoise"
         },
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxis und Community",
-          "zeile": 68,
+          "zeile": 89,
           "linktext": "Bitnoise: Relaunch mit Claude Code und Figma MCP"
         }
       ]
@@ -3345,7 +3465,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxis und Community",
-          "zeile": 85,
+          "zeile": 106,
           "linktext": "City Importer"
         },
         {
@@ -3390,7 +3510,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 120,
+          "zeile": 144,
           "linktext": "Codex MCP"
         },
         {
@@ -3415,7 +3535,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Methoden, Forschung und Kritik",
-          "zeile": 52,
+          "zeile": 73,
           "linktext": "Collective Brain Skills"
         },
         {
@@ -3440,7 +3560,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 127,
+          "zeile": 151,
           "linktext": "Composio"
         },
         {
@@ -3459,7 +3579,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 127,
+          "zeile": 151,
           "linktext": "Connect"
         },
         {
@@ -3510,7 +3630,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Methoden, Forschung und Kritik",
-          "zeile": 52,
+          "zeile": 73,
           "linktext": "Design Handoff Spec"
         },
         {
@@ -3529,7 +3649,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 96,
+          "zeile": 117,
           "linktext": "Design-to-Code"
         },
         {
@@ -3574,7 +3694,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 123,
+          "zeile": 147,
           "linktext": "Dify"
         },
         {
@@ -3593,7 +3713,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Methoden, Forschung und Kritik",
-          "zeile": 51,
+          "zeile": 72,
           "linktext": "Double Diamond des Design Council"
         }
       ]
@@ -3606,7 +3726,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 96,
+          "zeile": 117,
           "linktext": "Education und Kontingente"
         },
         {
@@ -3637,14 +3757,20 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
-          "abschnitt": "Quellenblatt zu den Vorführfällen",
-          "zeile": 12,
+          "abschnitt": "Einstiege nach Aufgabe / A · Material ordnen",
+          "zeile": 18,
+          "linktext": "Figma MCP"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Historische Kurzliste · früherer Stand",
+          "zeile": 60,
           "linktext": "Figma MCP"
         },
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 96,
+          "zeile": 117,
           "linktext": "Figma MCP"
         },
         {
@@ -3699,8 +3825,8 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
-          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
-          "zeile": 34,
+          "abschnitt": "HfG-Kontext und Projektbelege · nicht auf der Website",
+          "zeile": 205,
           "linktext": "Figma-Prototyp"
         },
         {
@@ -3719,7 +3845,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Agenten-Stacks und Designkritik",
-          "zeile": 140,
+          "zeile": 164,
           "linktext": "Figma-Workflows für Produktdesign"
         },
         {
@@ -3738,7 +3864,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 97,
+          "zeile": 118,
           "linktext": "Firecrawl MCP"
         },
         {
@@ -3759,6 +3885,12 @@
           "abschnitt": "Instagram",
           "zeile": 48,
           "linktext": "Framer MCP"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
+          "zeile": 184,
+          "linktext": "Framer MCP"
         }
       ],
       "vorläufigeRollen": [
@@ -3773,7 +3905,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Methoden, Forschung und Kritik",
-          "zeile": 61,
+          "zeile": 82,
           "linktext": "Fu et al., Usefulness and Novelty"
         }
       ]
@@ -3799,7 +3931,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 98,
+          "zeile": 119,
           "linktext": "Hallmark"
         },
         {
@@ -3817,14 +3949,14 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
-          "abschnitt": "Quellenblatt zu den Vorführfällen",
-          "zeile": 14,
+          "abschnitt": "Historische Kurzliste · früherer Stand",
+          "zeile": 62,
           "linktext": "Herdr"
         },
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 118,
+          "zeile": 142,
           "linktext": "Herdr TUI Agents"
         },
         {
@@ -3842,8 +3974,14 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
+          "abschnitt": "Einstiege nach Aufgabe / B · Dokumentation vorbereiten",
+          "zeile": 31,
+          "linktext": "Herdr Core"
+        },
+        {
+          "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 118,
+          "zeile": 142,
           "linktext": "Herdr Core"
         },
         {
@@ -3911,7 +4049,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 118,
+          "zeile": 142,
           "linktext": "Herdr-App auf Hacker News"
         },
         {
@@ -3930,7 +4068,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxis und Community",
-          "zeile": 90,
+          "zeile": 111,
           "linktext": "HN-Diskussion zu parallelen Arbeitskopien"
         },
         {
@@ -3948,14 +4086,14 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
-          "abschnitt": "Quellenblatt zu den Vorführfällen",
-          "zeile": 12,
+          "abschnitt": "Historische Kurzliste · früherer Stand",
+          "zeile": 60,
           "linktext": "Howard Laws"
         },
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxis und Community",
-          "zeile": 71,
+          "zeile": 92,
           "linktext": "Howard Laws: Prototyping mit Claude Code"
         }
       ]
@@ -3968,7 +4106,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 121,
+          "zeile": 145,
           "linktext": "Human-Block"
         },
         {
@@ -3986,14 +4124,20 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
-          "abschnitt": "Quellenblatt zu den Vorführfällen",
-          "zeile": 13,
+          "abschnitt": "Einstiege nach Aufgabe / C · Motion und Medien ausgeben",
+          "zeile": 46,
+          "linktext": "HyperFrames"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Historische Kurzliste · früherer Stand",
+          "zeile": 61,
           "linktext": "HyperFrames"
         },
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 111,
+          "zeile": 135,
           "linktext": "Lokaler Render"
         },
         {
@@ -4018,7 +4162,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 111,
+          "zeile": 135,
           "linktext": "HyperFrames"
         },
         {
@@ -4043,7 +4187,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 98,
+          "zeile": 119,
           "linktext": "Impeccable"
         },
         {
@@ -4068,7 +4212,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 98,
+          "zeile": 119,
           "linktext": "Impeccable-Dokumentation"
         },
         {
@@ -4087,7 +4231,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 125,
+          "zeile": 149,
           "linktext": "Instanz-MCP"
         },
         {
@@ -4119,7 +4263,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxis und Community",
-          "zeile": 69,
+          "zeile": 90,
           "linktext": "Kaori Emery: TeamTeach"
         }
       ]
@@ -4132,7 +4276,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxis und Community",
-          "zeile": 73,
+          "zeile": 94,
           "linktext": "Kapitel und Beschreibung"
         },
         {
@@ -4151,7 +4295,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxis und Community",
-          "zeile": 70,
+          "zeile": 91,
           "linktext": "Karina Dandia: AI & Design Process"
         }
       ]
@@ -4164,7 +4308,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 119,
+          "zeile": 143,
           "linktext": "Kestra"
         },
         {
@@ -4183,7 +4327,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 119,
+          "zeile": 143,
           "linktext": "Kestra MCP"
         },
         {
@@ -4214,7 +4358,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 131,
+          "zeile": 155,
           "linktext": "Kestra Medien-Blueprint"
         },
         {
@@ -4233,7 +4377,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 131,
+          "zeile": 155,
           "linktext": "Kestra Parallel"
         },
         {
@@ -4251,14 +4395,20 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
-          "abschnitt": "Quellenblatt zu den Vorführfällen",
-          "zeile": 13,
+          "abschnitt": "Einstiege nach Aufgabe / C · Motion und Medien ausgeben",
+          "zeile": 45,
+          "linktext": "Kestra"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Historische Kurzliste · früherer Stand",
+          "zeile": 61,
           "linktext": "Kestra Pause und Resume"
         },
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 119,
+          "zeile": 143,
           "linktext": "Kestra-Freigabe"
         },
         {
@@ -4295,7 +4445,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 129,
+          "zeile": 153,
           "linktext": "Khronos Render Fidelity"
         },
         {
@@ -4314,7 +4464,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxis und Community",
-          "zeile": 89,
+          "zeile": 110,
           "linktext": "Libretto auf Hacker News"
         },
         {
@@ -4372,7 +4522,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 115,
+          "zeile": 139,
           "linktext": "Lizenz-FAQ"
         },
         {
@@ -4404,7 +4554,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 108,
+          "zeile": 132,
           "linktext": "LottieFiles Creator MCP"
         },
         {
@@ -4423,7 +4573,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxis und Community",
-          "zeile": 90,
+          "zeile": 111,
           "linktext": "Mastra Factory"
         },
         {
@@ -4442,7 +4592,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 126,
+          "zeile": 150,
           "linktext": "MCP"
         },
         {
@@ -4461,7 +4611,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Methoden, Forschung und Kritik",
-          "zeile": 62,
+          "zeile": 83,
           "linktext": "MCP-Dokumentation"
         },
         {
@@ -4480,7 +4630,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 123,
+          "zeile": 147,
           "linktext": "MCP-Publishing"
         },
         {
@@ -4499,7 +4649,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 122,
+          "zeile": 146,
           "linktext": "MCP-Tool-Trigger"
         },
         {
@@ -4531,7 +4681,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 111,
+          "zeile": 135,
           "linktext": "Mit Claude Code"
         },
         {
@@ -4550,7 +4700,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 111,
+          "zeile": 135,
           "linktext": "Mit Codex"
         },
         {
@@ -4569,7 +4719,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 129,
+          "zeile": 153,
           "linktext": "model-viewer"
         },
         {
@@ -4601,7 +4751,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 103,
+          "zeile": 127,
           "linktext": "Motion"
         },
         {
@@ -4620,7 +4770,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 125,
+          "zeile": 149,
           "linktext": "n8n"
         },
         {
@@ -4639,7 +4789,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 124,
+          "zeile": 148,
           "linktext": "Node-RED"
         },
         {
@@ -4658,7 +4808,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Methoden, Forschung und Kritik",
-          "zeile": 58,
+          "zeile": 79,
           "linktext": "Offene Studienmaterialien"
         },
         {
@@ -4685,6 +4835,12 @@
           "abschnitt": "Reddit",
           "zeile": 56,
           "linktext": "Offizielle Kommandozeilendokumentation"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
+          "zeile": 185,
+          "linktext": "OpenSCAD auf der Kommandozeile"
         }
       ],
       "vorläufigeRollen": [
@@ -4705,7 +4861,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
-          "zeile": 156,
+          "zeile": 182,
           "linktext": "Offizieller Tripo Studio MCP"
         }
       ],
@@ -4721,7 +4877,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Methoden, Forschung und Kritik",
-          "zeile": 60,
+          "zeile": 81,
           "linktext": "One Tool, One Taste?"
         }
       ]
@@ -4734,7 +4890,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 100,
+          "zeile": 121,
           "linktext": "Onlook"
         },
         {
@@ -4753,7 +4909,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 110,
+          "zeile": 134,
           "linktext": "OpenSCAD"
         },
         {
@@ -4780,6 +4936,18 @@
           "abschnitt": "GitHub",
           "zeile": 22,
           "linktext": "Paper MCP"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Einstiege nach Aufgabe / A · Material ordnen",
+          "zeile": 21,
+          "linktext": "Paper MCP"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 124,
+          "linktext": "Paper MCP"
         }
       ],
       "vorläufigeRollen": [
@@ -4794,7 +4962,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxis und Community",
-          "zeile": 79,
+          "zeile": 100,
           "linktext": "Paul Mill: HyperFrames und Remotion im Praxistest"
         },
         {
@@ -4813,7 +4981,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 121,
+          "zeile": 145,
           "linktext": "Plattform-MCP"
         },
         {
@@ -4832,7 +5000,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 122,
+          "zeile": 146,
           "linktext": "Plattform-MCP"
         },
         {
@@ -4850,14 +5018,20 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
-          "abschnitt": "Quellenblatt zu den Vorführfällen",
-          "zeile": 12,
+          "abschnitt": "Einstiege nach Aufgabe / B · Dokumentation vorbereiten",
+          "zeile": 35,
+          "linktext": "Playwright MCP"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Historische Kurzliste · früherer Stand",
+          "zeile": 60,
           "linktext": "Playwright MCP"
         },
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 109,
+          "zeile": 133,
           "linktext": "Playwright MCP"
         },
         {
@@ -4906,7 +5080,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 101,
+          "zeile": 125,
           "linktext": "Playwright Trace Viewer"
         },
         {
@@ -4964,7 +5138,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Methoden, Forschung und Kritik",
-          "zeile": 57,
+          "zeile": 78,
           "linktext": "Prism-Lernpfad"
         },
         {
@@ -4983,7 +5157,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 117,
+          "zeile": 141,
           "linktext": "Projekt-FAQ"
         },
         {
@@ -5002,7 +5176,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Methoden, Forschung und Kritik",
-          "zeile": 59,
+          "zeile": 80,
           "linktext": "Projektübersicht der Hochschule"
         }
       ]
@@ -5015,7 +5189,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxis und Community",
-          "zeile": 89,
+          "zeile": 110,
           "linktext": "ProofShot auf Hacker News"
         },
         {
@@ -5034,7 +5208,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Agenten-Stacks und Designkritik",
-          "zeile": 137,
+          "zeile": 161,
           "linktext": "pstack"
         },
         {
@@ -5055,6 +5229,12 @@
           "abschnitt": "GitHub",
           "zeile": 23,
           "linktext": "Refero-Beispielsammlung"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
+          "zeile": 173,
+          "linktext": "Refero-Beispielsammlung"
         }
       ],
       "vorläufigeRollen": [
@@ -5069,7 +5249,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 115,
+          "zeile": 139,
           "linktext": "Remotion-Skills"
         },
         {
@@ -5088,7 +5268,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Methoden, Forschung und Kritik",
-          "zeile": 52,
+          "zeile": 73,
           "linktext": "Research Planning"
         },
         {
@@ -5107,7 +5287,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Methoden, Forschung und Kritik",
-          "zeile": 52,
+          "zeile": 73,
           "linktext": "Research Synthesis"
         },
         {
@@ -5165,7 +5345,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 105,
+          "zeile": 129,
           "linktext": "Scenario Academy"
         },
         {
@@ -5184,7 +5364,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 125,
+          "zeile": 149,
           "linktext": "Schedule"
         },
         {
@@ -5229,7 +5409,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 96,
+          "zeile": 117,
           "linktext": "Schreiben auf den Canvas"
         },
         {
@@ -5248,7 +5428,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 99,
+          "zeile": 120,
           "linktext": "Scootch"
         },
         {
@@ -5282,7 +5462,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 119,
+          "zeile": 143,
           "linktext": "Selbstbetrieb"
         },
         {
@@ -5301,7 +5481,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 121,
+          "zeile": 145,
           "linktext": "Sim"
         },
         {
@@ -5320,7 +5500,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 101,
+          "zeile": 125,
           "linktext": "Smithery zur Umstellung"
         },
         {
@@ -5339,7 +5519,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 116,
+          "zeile": 140,
           "linktext": "Sous Chef"
         },
         {
@@ -5371,7 +5551,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 100,
+          "zeile": 121,
           "linktext": "Stacki"
         },
         {
@@ -5399,7 +5579,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 100,
+          "zeile": 121,
           "linktext": "Stacki MCP"
         },
         {
@@ -5418,7 +5598,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 107,
+          "zeile": 131,
           "linktext": "Stageshow"
         },
         {
@@ -5438,6 +5618,12 @@
           "datei": "Praxisreview-Vorabbericht.md",
           "abschnitt": "GitHub",
           "zeile": 24,
+          "linktext": "Statisches Storybook veröffentlichen"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
+          "zeile": 174,
           "linktext": "Statisches Storybook veröffentlichen"
         }
       ],
@@ -5464,8 +5650,14 @@
         },
         {
           "datei": "Quellen.md",
+          "abschnitt": "Einstiege nach Aufgabe / B · Dokumentation vorbereiten",
+          "zeile": 32,
+          "linktext": "Storybook MCP"
+        },
+        {
+          "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
-          "zeile": 150,
+          "zeile": 174,
           "linktext": "Storybook MCP"
         }
       ],
@@ -5513,7 +5705,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxis und Community",
-          "zeile": 90,
+          "zeile": 111,
           "linktext": "StrongDM Software Factory"
         },
         {
@@ -5551,7 +5743,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
-          "zeile": 154,
+          "zeile": 178,
           "linktext": "Sulat · unabhängiger Nachbau-Ausschnitt"
         }
       ],
@@ -5567,7 +5759,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 97,
+          "zeile": 118,
           "linktext": "Tarife"
         },
         {
@@ -5586,7 +5778,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 118,
+          "zeile": 142,
           "linktext": "TUI-Installation"
         },
         {
@@ -5605,7 +5797,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Methoden, Forschung und Kritik",
-          "zeile": 56,
+          "zeile": 77,
           "linktext": "UX Tools Directory"
         },
         {
@@ -5639,6 +5831,12 @@
           "abschnitt": "Reddit",
           "zeile": 55,
           "linktext": "Vizcom-Dokumentation"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
+          "zeile": 185,
+          "linktext": "Vizcom-Dokumentation"
         }
       ],
       "vorläufigeRollen": [
@@ -5653,7 +5851,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Methoden, Forschung und Kritik",
-          "zeile": 61,
+          "zeile": 82,
           "linktext": "Volltext bei der University of Washington"
         }
       ]
@@ -5672,7 +5870,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
-          "zeile": 155,
+          "zeile": 181,
           "linktext": "Weave über Figma MCP"
         }
       ],
@@ -5696,6 +5894,12 @@
           "abschnitt": "X",
           "zeile": 36,
           "linktext": "Weave-Graph"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
+          "zeile": 179,
+          "linktext": "Weave-Graph"
         }
       ],
       "vorläufigeRollen": [
@@ -5711,6 +5915,12 @@
           "datei": "Praxisreview-Vorabbericht.md",
           "abschnitt": "Instagram",
           "zeile": 46,
+          "linktext": "Weave-Tools in Figma"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
+          "zeile": 181,
           "linktext": "Weave-Tools in Figma"
         }
       ],
@@ -5752,7 +5962,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 120,
+          "zeile": 144,
           "linktext": "Windmill"
         },
         {
@@ -5770,14 +5980,14 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
-          "abschnitt": "Quellenblatt zu den Vorführfällen",
-          "zeile": 14,
+          "abschnitt": "Historische Kurzliste · früherer Stand",
+          "zeile": 62,
           "linktext": "Windmill"
         },
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 120,
+          "zeile": 144,
           "linktext": "Windmill-Freigabe"
         },
         {
@@ -5808,7 +6018,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 131,
+          "zeile": 155,
           "linktext": "Windmill Ergebnisdarstellung"
         },
         {
@@ -5827,7 +6037,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 131,
+          "zeile": 155,
           "linktext": "Windmill Flow Branches"
         },
         {
@@ -5859,7 +6069,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 120,
+          "zeile": 144,
           "linktext": "Windmill MCP"
         },
         {
@@ -5884,7 +6094,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 120,
+          "zeile": 144,
           "linktext": "Windmill-Tarife"
         },
         {
@@ -5902,8 +6112,14 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
+          "abschnitt": "Einstiege nach Aufgabe / B · Dokumentation vorbereiten",
+          "zeile": 37,
+          "linktext": "Wokwi-Szenarien"
+        },
+        {
+          "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 130,
+          "zeile": 154,
           "linktext": "Wokwi-Szenarien"
         },
         {
@@ -5922,7 +6138,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 121,
+          "zeile": 145,
           "linktext": "Workflow-MCP"
         },
         {
@@ -5954,7 +6170,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 130,
+          "zeile": 154,
           "linktext": "Zugang und Kontingent"
         },
         {
@@ -5985,8 +6201,14 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
+          "abschnitt": "Einstiege nach Aufgabe / C · Motion und Medien ausgeben",
+          "zeile": 50,
+          "linktext": "ElevenLabs"
+        },
+        {
+          "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 113,
+          "zeile": 137,
           "linktext": "ElevenLabs · Voiceover und Soundeffekte"
         }
       ],
@@ -6001,8 +6223,14 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
+          "abschnitt": "Einstiege nach Aufgabe / C · Motion und Medien ausgeben",
+          "zeile": 49,
+          "linktext": "Editroom"
+        },
+        {
+          "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 114,
+          "zeile": 138,
           "linktext": "Editroom · Agentischer Schnitt auf dem Mac"
         }
       ],
@@ -6018,7 +6246,7 @@
         {
           "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 130,
+          "zeile": 154,
           "linktext": "Experimenteller Wokwi-MCP"
         }
       ],
@@ -6033,8 +6261,14 @@
       "belegstellen": [
         {
           "datei": "Quellen.md",
+          "abschnitt": "Einstiege nach Aufgabe / C · Motion und Medien ausgeben",
+          "zeile": 51,
+          "linktext": "Scenario for Blender"
+        },
+        {
+          "datei": "Quellen.md",
           "abschnitt": "Katalog / Werkzeugdokumentation",
-          "zeile": 106,
+          "zeile": 130,
           "linktext": "Scenario for Blender"
         }
       ]

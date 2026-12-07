@@ -2,35 +2,95 @@
 <html lang="de">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Quellen und Praxisbeispiele für die IG4-Workflow-Werkstatt der HfG Schwäbisch Gmünd">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Katalog und Einstiege zur IG4-Workflow-Werkstatt der HfG Schwäbisch Gmünd: Werkzeuge, Praxisberichte und Dokumentation für den nächsten Schritt am eigenen Entwurf.">
   <title>IG4 · Ressourcen zur Workflow-Werkstatt</title>
+  <!-- Icons: Lucide (lucide-static 1.78.0), ISC-Lizenz, siehe lizenzen/lucide.txt -->
+  <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
+  <script src="katalog.js" defer></script>
 </head>
 <body>
-  <header class="masthead">
-    <div class="shell">
-      <span class="brand">HfG · Interaktionsgestaltung 4</span>
-      <nav aria-label="Seite">
-        <a href="#vorfuehrung">Zur Vorführung</a>
-        <a href="#katalog">Katalog</a>
-      </nav>
-    </div>
-  </header>
-  <main class="shell">
-    <header class="hero">
-      <h1>Ressourcen zur<br>Workflow-Werkstatt</h1>
-      <p>Für den nächsten Schritt am eigenen Entwurf. Die Kurzliste führt zu den Werkzeugen der Vorführung. Im Katalog stehen weitere Praxisbeispiele und Dokumentationen.</p>
-    </header>
-    <div class="tasks" id="vorfuehrung">@AUFGABEN@</div>
-    <section class="catalog" id="katalog">
-      <header>
-        <h2>Quellenkatalog</h2>
-        <nav aria-label="Katalogbereiche">@KATALOGNAVIGATION@</nav>
+<!--SEITE-->
+<div class="site" data-site>
+  <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+  <div class="rahmen">
+    <nav class="seitenindex" aria-label="Seitenindex"><div class="si-innen">@SEITENINDEX@</div></nav>
+    <main id="inhalt" tabindex="-1">
+      <header class="kopf">
+        <svg class="mark" viewBox="0 0 36 36" width="36" height="36" role="img" aria-label="IG4 Workflow-Werkstatt"><circle cx="18" cy="18" r="17" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M9 20h5v5H9zM15.5 15.5h5v5h-5zM22 11h5v5h-5z" fill="currentColor"/></svg>
+        <h1><strong>Ressourcen</strong> für den nächsten Schritt am eigenen Entwurf.</h1>
+        <p class="lead">Der Katalog sammelt Werkzeuge, Praxisberichte und Dokumentation. Die Einstiege zeigen, was in der Stunde vorkommt.</p>
+        <nav class="ansichten" aria-label="Ansicht wählen">
+          <ul role="list">
+            <li><a href="#katalog" data-ansicht-link="katalog" aria-current="page">@ICON:library@Katalog</a></li>
+            <li><a href="#einstiege" data-ansicht-link="einstiege">@ICON:signpost@Einstiege</a></li>
+          </ul>
+        </nav>
       </header>
-      @KATALOG@
-    </section>
-  </main>
-  <footer class="shell footer">Workflow-Werkstatt · HfG Schwäbisch Gmünd</footer>
+
+      <section class="ansicht" id="katalog" data-ansicht="katalog" aria-labelledby="katalog-titel">
+        <h2 id="katalog-titel" class="visually-hidden">Katalog</h2>
+        <div class="suche" data-katalogfilter hidden>
+          <label class="visually-hidden" for="katalogsuche">Katalog durchsuchen</label>
+          <span class="suche-icon" aria-hidden="true">@ICON:search@</span>
+          <input id="katalogsuche" type="search" autocomplete="off" spellcheck="false" placeholder="Katalog durchsuchen" aria-keyshortcuts="/">
+          <kbd class="kbd-hint" aria-hidden="true">/</kbd>
+          <button type="button" class="suche-leeren" data-leeren hidden>@ICON:x@<span class="visually-hidden">Suche leeren</span></button>
+        </div>
+        <div class="herkunft" role="group" aria-label="Nach Herkunft filtern" data-herkunftsfilter hidden>@HERKUNFTSFILTER@</div>
+        <div class="katalog-liste">
+          @KATALOG@
+          <div class="leer" data-leer hidden>
+            <svg class="leer-bild" viewBox="0 0 220 150" width="220" height="150" aria-hidden="true" focusable="false">
+              <g class="leer-zeilen">
+                <circle cx="34" cy="38" r="11"/><rect x="56" y="30" width="92" height="7" rx="3.5"/><rect x="56" y="42" width="62" height="6" rx="3"/>
+                <circle cx="34" cy="78" r="11"/><rect x="56" y="70" width="104" height="7" rx="3.5"/><rect x="56" y="82" width="70" height="6" rx="3"/>
+                <circle cx="34" cy="118" r="11"/><rect x="56" y="110" width="84" height="7" rx="3.5"/><rect x="56" y="122" width="54" height="6" rx="3"/>
+              </g>
+              <g class="leer-lupe">
+                <circle class="leer-glas" cx="152" cy="70" r="30"/>
+                <circle class="leer-auge" cx="142" cy="66" r="3"/><circle class="leer-auge" cx="162" cy="66" r="3"/>
+                <path class="leer-mund" d="M141 81q5.5-5 11 0t11 0"/>
+                <path class="leer-griff" d="M174 92l22 22"/>
+              </g>
+            </svg>
+            <p class="visually-hidden">Keine Einträge gefunden.</p>
+            <button type="button" class="chip" data-zuruecksetzen>@ICON:x@Suche zurücksetzen</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="ansicht" id="einstiege" data-ansicht="einstiege" aria-labelledby="einstiege-titel">
+        <h2 id="einstiege-titel" class="ansicht-titel">Einstiege</h2>
+        <p class="ansicht-lead">Die Stunde zeigt drei Stationen, jede mit einem Agenten-Workflow an einem vorbereiteten Entwurf. Je Station stehen oben die Werkzeuge der Vorführung, darunter Vertiefungen aus dem Katalog.</p>
+        <nav class="wege" aria-label="Drei Stationen"><ol role="list">@WEGE@</ol></nav>
+        <div class="tasks">@AUFGABEN@</div>
+      </section>
+    </main>
+
+    <footer class="fuss" id="fuss">
+      <p class="status">Stand <time datetime="@STAND_ISO@">@STAND@</time></p>
+      <p>Interaktionsgestaltung 4 · AID-Lab · <a href="https://www.hfg-gmuend.de">HfG Schwäbisch Gmünd</a></p>
+      <ul class="fuss-links" role="list">
+        <li><a href="https://www.hfg-gmuend.de/impressum">Impressum</a></li>
+        <li><a href="https://www.hfg-gmuend.de/datenschutz">Datenschutz</a></li>
+      </ul>
+      <p class="lizenz">Schrift Inter, <a href="lizenzen/inter.txt">SIL Open Font License 1.1</a> · Icons Lucide, <a href="lizenzen/lucide.txt">ISC-Lizenz</a> · Favicons und Vorschaubilder: Rechte bei den Anbietern</p>
+    </footer>
+  </div>
+
+  <div class="leiste" data-leiste>
+    <div class="index-blatt" id="index-blatt" data-index-blatt hidden>
+      <nav aria-label="Inhalt">@INDEXBLATT@</nav>
+    </div>
+    <nav class="leiste-nav" aria-label="Schnellzugriff">
+      <ul role="list">@LEISTE@</ul>
+    </nav>
+    <p class="leiste-notiz" data-treffer role="status">@ANZAHL_EINTRAEGE@ Einträge</p>
+  </div>
+</div>
+<!--/SEITE-->
 </body>
 </html>

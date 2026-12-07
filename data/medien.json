@@ -1,0 +1,587 @@
+{
+  "hinweis": "Favicons und Vorschaubilder der verlinkten Seiten, einmalig geholt und lokal abgelegt. Rechte bei den jeweiligen Anbietern.",
+  "icons": {
+    "activepieces.com": {
+      "datei": "medien/icons/activepieces-com.svg",
+      "quelle": "https://www.activepieces.com/favicon.svg",
+      "sha256": "b81576062e7964d1fb19ce3bdb2fc029b1c08b9df857b0298b326e559d02b616",
+      "bytes": 906,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "akzent",
+        "grund": "#4a3e60"
+      }
+    },
+    "apify.com": {
+      "datei": "medien/icons/apify-com.svg",
+      "quelle": "https://apify.com/icon0.svg?icon0.0z-sy_vfu_0k9.svg?dpl=8425a22c6c",
+      "sha256": "17aedf06ae9cb585c5a773e66944174b8ffe44b1df011aa0032faef9b63601b7",
+      "bytes": 774,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "weiss"
+      }
+    },
+    "arxiv.org": {
+      "datei": "medien/icons/arxiv-org.svg",
+      "quelle": "https://arxiv.org/static/browse/0.3.4/images/icons/safari-pinned-tab.svg",
+      "sha256": "c51b0982488661ecb75fb8cf6a7672c0a7959ea3734023a8e715bcef026a57c2",
+      "bytes": 4298,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "tinte"
+      }
+    },
+    "benji.org": {
+      "datei": "medien/icons/benji-org.png",
+      "quelle": "https://benji.org/icon.png?d947e0f888b5f2d2",
+      "sha256": "9a05690eddfa95bf11e6b870e1d44168d06a8da92a2499bd34fcd2dac361e587",
+      "bytes": 1371,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "tinte"
+      }
+    },
+    "bitnoise.pl": {
+      "datei": "medien/icons/bitnoise-pl.png",
+      "quelle": "https://bitnoise.pl/favicon.ico",
+      "sha256": "41674a5e79282dcf651f08a665f67b409a1534143d26ec6410e71cac4ff79262",
+      "bytes": 2021,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "flaeche",
+        "grund": "#ffffff"
+      }
+    },
+    "collectivebrain.de": {
+      "datei": "medien/icons/collectivebrain-de.svg",
+      "quelle": "https://collectivebrain.de/favicon.svg?v=4",
+      "sha256": "2e942d5ab3248be4ee3bf4c8ef65afa6695f3ae7a6e56e9f9d0ee2cea560c6d0",
+      "bytes": 963,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "weiss"
+      }
+    },
+    "composio.dev": {
+      "datei": "medien/icons/composio-dev.svg",
+      "quelle": "https://composio.dev/favicon.svg",
+      "sha256": "b88e4fb637e1f2cb702cbc9ca98b9b88b181bcfcc29fb19993df875f94b91969",
+      "bytes": 1546,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "weiss"
+      }
+    },
+    "cursor.com": {
+      "datei": "medien/icons/cursor-com.png",
+      "quelle": "https://cursor.com/favicon.ico",
+      "sha256": "409d7e25fea0c73f2836a3a47429dd31bb7caabe9a79b136d55da0add75aff56",
+      "bytes": 3677,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "flaeche",
+        "grund": "#14120b"
+      }
+    },
+    "designcouncil.org.uk": {
+      "datei": "medien/icons/designcouncil-org-uk.svg",
+      "quelle": "https://www.designcouncil.org.uk/_assets/0f5edb2bbb4ca6415e8b5d09c18cf7b8/Images/favicon.svg",
+      "sha256": "35fd5f740349fccef59cffbe318e57fb6ba20d24756612fb4aae12ad04099360",
+      "bytes": 5714,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "flaeche",
+        "grund": "#dc1319"
+      }
+    },
+    "developers.figma.com": {
+      "datei": "medien/icons/developers-figma-com.png",
+      "quelle": "https://developers.figma.com/img/favicon.ico",
+      "sha256": "605ebc260f58214738b34d445ee11386155199aee8f53cc476629a7dd7c9f2ee",
+      "bytes": 1514,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "weiss"
+      }
+    },
+    "dify.ai": {
+      "datei": "medien/icons/dify-ai.svg",
+      "quelle": "https://dify.ai/favicon.svg",
+      "sha256": "72348ce12b2fe799a1787df6cf837d4c202389640bab83eadd5cbcc0ac253799",
+      "bytes": 685,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "flaeche",
+        "grund": "#fefeff"
+      }
+    },
+    "docs.firecrawl.dev": {
+      "datei": "medien/icons/docs-firecrawl-dev.png",
+      "quelle": "https://docs.firecrawl.dev/mintlify-assets/_mintlify/favicons/firecrawl/XqnL63rz4lpKQF4P/_generated/favicon/android-chrome-192x192.png",
+      "sha256": "9fa223622695996f4d7322ca97abdec7878ea29df4113d62f47bfd46e92e6930",
+      "bytes": 2217,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "flaeche",
+        "grund": "#ffffff"
+      }
+    },
+    "docs.lottiefiles.com": {
+      "datei": "medien/icons/docs-lottiefiles-com.png",
+      "quelle": "https://docs.lottiefiles.com/favicon.ico",
+      "sha256": "191145746e081c27f28895f0bf23baf470af0b6823bedde33a4ebd15020a6cdc",
+      "bytes": 2882,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "flaeche",
+        "grund": "#02ddb4"
+      }
+    },
+    "docs.wokwi.com": {
+      "datei": "medien/icons/docs-wokwi-com.svg",
+      "quelle": "https://docs.wokwi.com/img/favicon-auto.svg",
+      "sha256": "e68214bb8d50b6c06136772ec17a19732ea46bfab283bdddea2505325e8a43e7",
+      "bytes": 4972,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "tinte"
+      }
+    },
+    "doi.org": {
+      "datei": "medien/icons/doi-org.png",
+      "quelle": "https://www.doi.org/images/favicons/favicon.ico",
+      "sha256": "781b6d04c0b46d108a0a28b118046e7119dd74afdb9b398356ad7a407f4537bd",
+      "bytes": 5132,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "voll"
+      }
+    },
+    "elevenlabs.io": {
+      "datei": "medien/icons/elevenlabs-io.svg",
+      "quelle": "https://elevenlabs.io/docs/api/fern-docs/favicon.ico?v=f82d4eaebb5b",
+      "sha256": "5b2202bd1ebf92ce3bf3597c4917c922ac384217c8845630b50d58df8653aca1",
+      "bytes": 403,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "flaeche",
+        "grund": "#000000"
+      }
+    },
+    "figma.com": {
+      "datei": "medien/icons/figma-com.svg",
+      "quelle": "https://static.figma.com/app/icon/2/favicon.svg",
+      "sha256": "e6227b7dbc49c86da6f4ccfa02ba439428106b0ca627a0a33ea6ad1e09f335b3",
+      "bytes": 864,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "weiss"
+      }
+    },
+    "github.com": {
+      "datei": "medien/icons/github-com.svg",
+      "quelle": "https://github.githubassets.com/assets/pinned-octocat-093da3e6fa40.svg",
+      "sha256": "e2c39927d004078983910c9017066f4257a1d80a7e2456753d1285938dd858e7",
+      "bytes": 1009,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "tinte"
+      }
+    },
+    "github.khronos.org": {
+      "datei": "medien/icons/github-khronos-org.png",
+      "quelle": "https://github.khronos.org/glTF-Render-Fidelity/icon.png?icon.2pdig2cujn2ee.png",
+      "sha256": "b73bb86083202c1fb60aaa8f24938293f526cf05dffffd12e2e7dc32b7e2cc0d",
+      "bytes": 3775,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "akzent",
+        "grund": "#d33535"
+      }
+    },
+    "herdr.dev": {
+      "datei": "medien/icons/herdr-dev.png",
+      "quelle": "https://herdr.dev/favicon.ico",
+      "sha256": "9dc3e2b200c1060d45ecb66f10e1ed789e9dff51b4cddf24a4f02c865ec605e6",
+      "bytes": 4118,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "voll"
+      }
+    },
+    "howardlaws.design": {
+      "datei": "medien/icons/howardlaws-design.png",
+      "quelle": "https://howardlaws.design/_assets/v11/2ce3bd659579d091fe408a469f0c9d18331bec39.png",
+      "sha256": "bdb1337f0d0d3675f0ee255128aaf1c8395ea06980a9a62fb22e22845253525e",
+      "bytes": 2936,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "voll"
+      }
+    },
+    "hyperframes.heygen.com": {
+      "datei": "medien/icons/hyperframes-heygen-com.png",
+      "quelle": "https://hyperframes.heygen.com/mintlify-assets/_mintlify/favicons/hyperframes/QHbSdD0ZQMZYQE9R/_generated/favicon/android-chrome-192x192.png",
+      "sha256": "dcdc658e7bcc6f886ae1667b377caf31a7f5e646a76e2efeea44bb6e9452ff8f",
+      "bytes": 3156,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "dunkel",
+        "grund": "#171717"
+      }
+    },
+    "instagram.com": {
+      "datei": "medien/icons/instagram-com.png",
+      "quelle": "https://static.cdninstagram.com/rsrc.php/yr/r/rzWiSjZRxk5.webp",
+      "sha256": "f93f88b665bbe1c689a09b8844bdeccb5fdc7b435234d68aa250227a7ca272bb",
+      "bytes": 8778,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "voll"
+      }
+    },
+    "ischool.berkeley.edu": {
+      "datei": "medien/icons/ischool-berkeley-edu.png",
+      "quelle": "https://www.ischool.berkeley.edu/sites/all/themes/custom/i_school/favicon.ico",
+      "sha256": "ce2cebebfb31d3a3ab68bb76c722d916240d3fd4046fbe4f7736f9e37335f6b3",
+      "bytes": 5912,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "voll"
+      }
+    },
+    "kaoriemeryux.com": {
+      "datei": "medien/icons/kaoriemeryux-com.png",
+      "quelle": "https://images.squarespace-cdn.com/content/v1/66295a6fa477521d6686fe2d/648de2be-fb97-418f-9dc6-33875c57ecf9/favicon.ico",
+      "sha256": "13291ee6854c0ae97c118e1589833df98947842cf8b89b2854faa26e239c80d5",
+      "bytes": 3757,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "voll"
+      }
+    },
+    "karinadandia.com": {
+      "datei": "medien/icons/karinadandia-com.png",
+      "quelle": "https://images.squarespace-cdn.com/content/v1/5f754921e69a376e5224fb58/1f354719-3dd7-429e-ac11-8760122731a6/favicon.ico",
+      "sha256": "4fd3f36d001f6263dedc262eec4c856228c4a360d5dba8b12cded9df9c42b084",
+      "bytes": 4685,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "flaeche",
+        "grund": "#ebf7fb"
+      }
+    },
+    "kestra.io": {
+      "datei": "medien/icons/kestra-io.svg",
+      "quelle": "https://kestra.io/safari-pinned-tab.svg",
+      "sha256": "90548ef33421f8d618194396e493bb24a13cb051fb590417295b55b2bfd9f78f",
+      "bytes": 2364,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "tinte"
+      }
+    },
+    "motion.dev": {
+      "datei": "medien/icons/motion-dev.svg",
+      "quelle": "https://motion.dev/favicon.svg",
+      "sha256": "01958f3da9eb8e0529fdb561bdd314853f20728fefdddbf4fc2d784160bdfa9d",
+      "bytes": 622,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "flaeche",
+        "grund": "#0b0b0c"
+      }
+    },
+    "n8n.io": {
+      "datei": "medien/icons/n8n-io.png",
+      "quelle": "https://n8n.io/favicon.ico",
+      "sha256": "adf3d346ea3815cba8103c8856db1763f1117da3623024f29de4c4b38904d197",
+      "bytes": 2114,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "weiss"
+      }
+    },
+    "news.ycombinator.com": {
+      "datei": "medien/icons/news-ycombinator-com.svg",
+      "quelle": "https://news.ycombinator.com/y18.svg",
+      "sha256": "e1b6622b6ea15f1f48dfda6e720265cd426981d2a7ae1f9d7ddeb8409897c6ff",
+      "bytes": 315,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "flaeche",
+        "grund": "#ff6600"
+      }
+    },
+    "nodered.org": {
+      "datei": "medien/icons/nodered-org.png",
+      "quelle": "https://nodered.org/favicon.ico",
+      "sha256": "76a9480677d604d00e6758647e4fb604a7f82f30ea1f5e2c4f1dca4416fdc350",
+      "bytes": 2239,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "voll"
+      }
+    },
+    "openscad.org": {
+      "datei": "medien/icons/openscad-org.png",
+      "quelle": "https://openscad.org/favicon.ico",
+      "sha256": "0a505c7ed3ff666c3ec6e5bb2daae3e2eb07e0fcd66e94b665360036ce2fe1fb",
+      "bytes": 6927,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "dunkel",
+        "grund": "#171717"
+      }
+    },
+    "paper.design": {
+      "datei": "medien/icons/paper-design.png",
+      "quelle": "https://paper.design/apple-touch-icon.png",
+      "sha256": "b4d47dacc338afe5026053d5b731462569786321a044c45ddaafbe53e91205c5",
+      "bytes": 867,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "flaeche",
+        "grund": "#81acec"
+      }
+    },
+    "paulmill.com": {
+      "datei": "medien/icons/paulmill-com.svg",
+      "quelle": "https://paulmill.com/favicon.svg?v=2026-11-21",
+      "sha256": "d49e87bc2aa94cd79f6f42ca1978de902a175c22981b893efdfc42f73c3181a5",
+      "bytes": 365,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "flaeche",
+        "grund": "#18318a"
+      }
+    },
+    "playwright.dev": {
+      "datei": "medien/icons/playwright-dev.png",
+      "quelle": "https://playwright.dev/img/playwright-logo.ico",
+      "sha256": "896ccfb3e5685e71805993d1a24656b9657c91744454dd44239f3f1912c20a33",
+      "bytes": 3968,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "weiss"
+      }
+    },
+    "prism.designed.org": {
+      "datei": "medien/icons/prism-designed-org.png",
+      "quelle": "https://prism.designed.org/favicon.ico",
+      "sha256": "0398d808b219db668ac0e8d4763eaaeb5c99af8ff8a6daf7c6e268fd30c6ee7f",
+      "bytes": 5422,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "weiss"
+      }
+    },
+    "product-on-purpose.github.io": {
+      "datei": "medien/icons/product-on-purpose-github-io.svg",
+      "quelle": "https://product-on-purpose.github.io/pm-skills/favicon.svg",
+      "sha256": "539909c6c210b54a59b0fbc257db213c4f72516c6032f51ceb9385f56f043ca1",
+      "bytes": 244,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "akzent",
+        "grund": "#5c7cfa"
+      }
+    },
+    "reddit.com": {
+      "datei": "medien/icons/reddit-com.png",
+      "quelle": "https://www.redditstatic.com/shreddit/assets/favicon/64x64.png",
+      "sha256": "1c9af108bbd8ddf4212cfa363007448e6ef687554e79a95f5e8cb33bd735889e",
+      "bytes": 4427,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "voll"
+      }
+    },
+    "remotion.dev": {
+      "datei": "medien/icons/remotion-dev.png",
+      "quelle": "https://www.remotion.dev/img/favicon.png",
+      "sha256": "59e7d2e596d2139f89d4bfbab3ef7c196889d04f5b4efff8ed97bd9f7a3a77a6",
+      "bytes": 1838,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "akzent",
+        "grund": "#0b85f4"
+      }
+    },
+    "scootch.dev": {
+      "datei": "medien/icons/scootch-dev.svg",
+      "quelle": "https://www.scootch.dev/icon.svg?icon.43x3sz041o8ht.svg",
+      "sha256": "bcd6bee281c4a5e2bca8f88d57e661d0eb130ab3200aac381a583665b7eb28e8",
+      "bytes": 652,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "flaeche",
+        "grund": "#abadaa"
+      }
+    },
+    "sim.ai": {
+      "datei": "medien/icons/sim-ai.svg",
+      "quelle": "https://www.sim.ai/favicon.ico",
+      "sha256": "30b39f4e33359fd2d153acea32e183d204f52287923d4b49c2bd4a387cb0e48d",
+      "bytes": 7557,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "flaeche",
+        "grund": "#f8f8f8"
+      }
+    },
+    "smithery.ai": {
+      "datei": "medien/icons/smithery-ai.svg",
+      "quelle": "https://www.smithery.ai/favicon.svg",
+      "sha256": "64d2635fc345810d433264e60a7ac6f1a7c3c7f29418b61de2ee952505905cd7",
+      "bytes": 680,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "flaeche",
+        "grund": "#c3ff00"
+      }
+    },
+    "souschefcooks.com": {
+      "datei": "medien/icons/souschefcooks-com.png",
+      "quelle": "https://souschefcooks.com/assets/apple-touch-icon.png",
+      "sha256": "e0b2a289284b789a8f3e8572fe69d725d303a4874966338edf6f3f2846836e55",
+      "bytes": 8192,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "voll"
+      }
+    },
+    "stacki.build": {
+      "datei": "medien/icons/stacki-build.svg",
+      "quelle": "https://stacki.build/favicon.svg",
+      "sha256": "ac5aea0fe7e03130faedbe6190228322110d3c4ccdc847069293e7021ae39fc0",
+      "bytes": 812,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "akzent",
+        "grund": "#9c75f7"
+      }
+    },
+    "storybook.js.org": {
+      "datei": "medien/icons/storybook-js-org.svg",
+      "quelle": "https://storybook.js.org/icon.svg",
+      "sha256": "a092bd38c95cda941cb888e811528f70cd2518866bfeef71a0253d9abce0e0aa",
+      "bytes": 1516,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "voll"
+      }
+    },
+    "usehallmark.com": {
+      "datei": "medien/icons/usehallmark-com.svg",
+      "quelle": "https://www.usehallmark.com/favicon.svg",
+      "sha256": "50b2787a418e86ccd56ea4eb99809c0441441b92a907b8d1293547aa3fe91f89",
+      "bytes": 3790,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "flaeche",
+        "grund": "#fafaf9"
+      }
+    },
+    "ux.tools": {
+      "datei": "medien/icons/ux-tools.svg",
+      "quelle": "https://ux.tools/favicon.svg",
+      "sha256": "f3b1a1c48d4a1491c5367ca12adaffc7b6633de93f2cf2a03b8b138b160c16cf",
+      "bytes": 270,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "tinte"
+      }
+    },
+    "vania-novikau.me": {
+      "datei": "medien/icons/vania-novikau-me.svg",
+      "quelle": "https://vania-novikau.me/wp-content/uploads/2026/05/vortex_taper_400_dark_1_30_square.svg",
+      "sha256": "1158a844a7caa32d9ec5b91491263c9e3849fd5aa1bb080e5acfc9e12a5a97e5",
+      "bytes": 30876,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "tinte"
+      }
+    },
+    "windmill.dev": {
+      "datei": "medien/icons/windmill-dev.svg",
+      "quelle": "https://www.windmill.dev/img/logo.svg",
+      "sha256": "4c114f3758666410c10976935562440eef8b0c9748426d1875556e60a731ec72",
+      "bytes": 1958,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "dunkel",
+        "grund": "#171717"
+      }
+    },
+    "x.com": {
+      "datei": "medien/icons/x-com.png",
+      "quelle": "https://abs.twimg.com/responsive-web/client-web/icon-ios.77d25eba.png",
+      "sha256": "7ded64a71b3ec5a85be9e62df41f63dd3d783b8deb6d7b0816c35f178e10bf46",
+      "bytes": 4204,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "flaeche",
+        "grund": "#000000"
+      }
+    },
+    "youtube.com": {
+      "datei": "medien/icons/youtube-com.png",
+      "quelle": "https://www.youtube.com/s/desktop/f20cf4c8/img/favicon_32x32.png",
+      "sha256": "88091a82b4414f91a7448493f84bd12e3448900bb9ffed0ca488c0b8d32c4104",
+      "bytes": 2279,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "weiss"
+      }
+    }
+  },
+  "vorschau": {
+    "https://github.com/shub-rajput/design-superskills": {
+      "datei": "medien/vorschau/github-com-shub-rajput-design-superskills.jpg",
+      "quelle": "https://repository-images.githubusercontent.com/1179104019/c320eab5-0aae-4829-ad0b-777e21de835e",
+      "seite": "https://github.com/shub-rajput/design-superskills",
+      "sha256": "f0302941ad5ff6c41bd303a09abe7e55a7b29eb56e0e686aac64a79005f5b09e",
+      "bytes": 24260,
+      "geholt": "2026-12-07"
+    },
+    "https://herdr.dev/core": {
+      "datei": "medien/vorschau/herdr-dev-core.jpg",
+      "quelle": "https://herdr.dev/assets/og-herdr.png",
+      "seite": "https://herdr.dev/core/",
+      "sha256": "50a5b3b59a41405cd59f99cafd6a4d4d2f8832d8f595c0fd60ea4260bdbdad2c",
+      "bytes": 30020,
+      "geholt": "2026-12-07"
+    },
+    "https://hyperframes.heygen.com/guides/rendering": {
+      "datei": "medien/vorschau/hyperframes-heygen-com-guides-rendering.jpg",
+      "quelle": "https://hyperframes.mintlify.site/_mintlify/api/og/v2?division=Rendering+paths&title=Render+from+the+command+line&description=Check+a+project+and+render+MP4%2C+MOV%2C+WebM%2C+GIF%2C+or+PNG+output.&theme=8e6ca3f41db190753b0e8384&signature=ff0a35999ffc985bc745cf4bbc32644aa2ecc61602966bd5cb7f6af0d40754c8",
+      "seite": "https://hyperframes.heygen.com/guides/rendering",
+      "sha256": "2b299d16fbe22f84b28aa35d1976d65e1b5c8bcf15b0e13dca127521d74fce09",
+      "bytes": 26110,
+      "geholt": "2026-12-07"
+    },
+    "https://kestra.io/docs/how-to-guides/pause-resume": {
+      "datei": "medien/vorschau/kestra-io-docs-how-to-guides-pause-resume.jpg",
+      "quelle": "https://kestra.io/meta/docs/how-to-guides/pause-resume.svg",
+      "seite": "https://kestra.io/docs/how-to-guides/pause-resume",
+      "sha256": "0ffc6b54fbb83e5dfae3f5b0163dd5af4b3ea052aa49c210c61e51f7bd10187d",
+      "bytes": 30433,
+      "geholt": "2026-12-07"
+    },
+    "https://storybook.js.org/docs/10/ai/mcp/overview": {
+      "datei": "medien/vorschau/storybook-js-org-docs-10-ai-mcp-overview.jpg",
+      "quelle": "https://storybook.js.org/opengraph-image.jpg?841db310ba5a3a1e",
+      "seite": "https://storybook.js.org/docs/10/ai/mcp/overview",
+      "sha256": "a93a93feda9ff954b5cac09f9d1df6263ec352eb80f019f020f67bec25db9612",
+      "bytes": 26798,
+      "geholt": "2026-12-07"
+    }
+  },
+  "ohneIcon": [
+    "agentwikis.com",
+    "factory.strongdm.ai",
+    "jangtrinh.github.io"
+  ]
+}

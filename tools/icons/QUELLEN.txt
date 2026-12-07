@@ -1,0 +1,22 @@
+Lucide-Icons (lucide-static 1.78.0), unverändert übernommen. Der Builder setzt sie inline in die Seite.
+Quelle: npm-Registry, https://registry.npmjs.org/lucide-static/-/lucide-static-1.78.0.tgz
+Repository: https://github.com/lucide-icons/lucide (Provenienz: SLSA v1, Workflow .github/workflows/ci.yml auf refs/heads/main)
+Veröffentlicht: 2026-11-23T06:17:36Z. Geprüft am 2026-12-07: 14 volle Tage alt, Regel MIN_AGE_DAYS=14 wie in scripts/npm_install
+(1.79.0 und neuer waren jünger als 14 Tage).
+Integrität des Tarballs: sha512-iEVJ83JKHCP8O1LA5G4x2ybQjIdr86PcyrH0GrU2Y22uHaF+rAIGKNKOiJO/Xd+qMWcpzDUjeQ6IHr7Q399VyA== (stimmt mit der Registry überein)
+Lizenz: ISC, einzelne Icons aus Feather unter MIT, siehe LICENSE-lucide.txt.
+Kein npm-Paket installiert: nur diese SVG-Dateien wurden aus dem geprüften Tarball entnommen.
+
+sha256 je Datei:
+7053a0cf26defbf55d375c1e4120ebbfee89ea5c09f92b14bbb18eb9e5c15263  arrow-right.svg
+ffd0e77f7a539819e301f8c29512e22c6f981722ecc82e9d1aaf1a786df47ee8  arrow-up-right.svg
+db405aef670661e5f827abe1fb1b0e7b636766a73ed481ce7f8f089ed74d7e41  circle-play.svg
+868734d9b219b5bc67e0a19be17a5b3f120d581530606d49d5ca075db483aad4  clapperboard.svg
+075bccd9656a447ce93e7d70967e177dd026b98c0c38ac691fbf934c37b75885  file-text.svg
+6aa073b10fba4c6dbb0f05851a064ffad6a09e46b097c400cf8f7c1568392301  globe.svg
+f43bf4cd0713e79fcf6c538ccd7a430c7f77408ecb2f9cf2b4945db71213e329  layout-grid.svg
+8b0f4dd68c9fba1da9a61859588a471c933d4debf51b8cddfb2f588e21eb105d  library.svg
+f2edf9cadc6dfb01db380405ce88b9fae1ed1a081371a0deb3790f3244ce753c  search.svg
+d45d99d44d899f5657e57ebe0e2cfee59eb1f0ee1d45c6549cb724f12e65e1b1  signpost.svg
+058c2160ee6223dc3793c4e71951718a3e5052a2640e3cec154c602c1f12ccf1  table-of-contents.svg
+dab701a1c353ae689f19d6763db67d542801e2988a58aa907865894dfd881822  x.svg

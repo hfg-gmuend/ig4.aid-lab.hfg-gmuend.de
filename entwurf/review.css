@@ -1,0 +1,108 @@
+/* Review-Hülle: Leiste, Bühne, Feedback-Panel. Die Website selbst bringt ihre Gestaltung mit. */
+:root{color-scheme:light dark;--rv-bg:light-dark(#ecebe7,#050505);--rv-panel:light-dark(#ffffff,#141414);--rv-ink:light-dark(#161616,#efefef);--rv-muted:light-dark(#5f5f5b,#a6a6a1);--rv-line:light-dark(#dcdad4,#2a2a2a);--rv-chip:light-dark(#f0efeb,#1f1f1f);--rv-accent:light-dark(#d93d14,#ff6b3d);--rv-leiste:56px;--rv-panelbreite:392px}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+/* Kein scroll-padding: Die Sprungziele der Website rechnen die Review-Leiste über --site-top selbst ein. */
+body{background:var(--rv-bg);color:var(--rv-ink);font:14px/1.45 "Inter",system-ui,sans-serif;margin:0;overflow-x:clip}
+.rv *{box-sizing:border-box}
+/* Nur für die Bedienelemente der Review-Seite, nicht für die eingebettete Website (sonst wächst etwa „Inhalt“ in der Leiste). */
+:is(.rv-leiste,.rv-panel) :is(button,textarea,input){font:inherit;color:inherit}
+.rv :focus-visible{outline:2px solid var(--rv-accent);outline-offset:2px}
+.rv .visually-hidden{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* Leiste */
+.rv-leiste{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--rv-panel);border-bottom:1px solid var(--rv-line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--rv-panel);z-index:51}
+.rv-leiste-innen{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding:10px max(16px,env(safe-area-inset-right,0px)) 10px max(16px,env(safe-area-inset-left,0px))}
+.rv-titel{margin:0 auto 0 0;font-size:15px;white-space:nowrap}
+.rv-titel strong{font-weight:650}
+.rv-titel span{color:var(--rv-muted)}
+.rv-gruppe{display:inline-flex;padding:3px;border-radius:11px;background:var(--rv-chip)}
+.rv-gruppe button,.rv-knopf{min-height:32px;padding:4px 11px;border:0;border-radius:8px;background:transparent;color:var(--rv-muted);cursor:pointer;white-space:nowrap}
+.rv-gruppe button:hover,.rv-knopf:hover{color:var(--rv-ink)}
+.rv-gruppe button[aria-pressed=true]{background:var(--rv-panel);color:var(--rv-ink);box-shadow:0 1px 2px rgb(0 0 0/.12),0 0 0 1px var(--rv-line)}
+.rv-knopf{border:1px solid var(--rv-line);background:var(--rv-panel)}
+.rv-knopf[aria-pressed=true]{border-color:var(--rv-accent);color:var(--rv-accent)}
+.rv-knopf kbd,.rv-hinweis kbd{font:12px ui-monospace,Menlo,monospace;padding:0 5px;border:1px solid var(--rv-line);border-radius:5px;color:var(--rv-muted)}
+.rv-modushinweis{flex-basis:100%;margin:0;color:var(--rv-accent)}
+[data-panel-toggle]{display:none}
+
+/* Bühne */
+.rv-arbeit{display:block}
+.rv-buehne{min-height:calc(100dvh - var(--rv-leiste));transition:background-color .2s}
+.rv-rahmen{--site-top:var(--rv-leiste);margin-inline:auto;background:var(--rv-panel);overflow:clip}
+.rv-buehne[data-breite=mobil] .rv-rahmen{width:390px;max-width:calc(100% - 32px);margin-block:24px;border-radius:28px;overflow:clip;box-shadow:0 0 0 1px var(--rv-line),0 18px 40px -18px rgb(0 0 0/.35)}
+.rv-buehne[data-breite=tablet] .rv-rahmen{width:768px;max-width:calc(100% - 32px);margin-block:24px;border-radius:18px;overflow:clip;box-shadow:0 0 0 1px var(--rv-line),0 18px 40px -18px rgb(0 0 0/.35)}
+.rv-buehne[data-breite=mobil] .site,.rv-buehne[data-breite=tablet] .site{min-height:0}
+
+/* Markieren */
+.rv-buehne.markiermodus,.rv-buehne.markiermodus *{cursor:crosshair!important}
+.rv-buehne.markiermodus a::before{pointer-events:none!important}
+.rv [data-rv-hover]{outline:2px dashed var(--rv-accent)!important;outline-offset:2px}
+.rv .rv-blitz{animation:rv-blitz 1.6s ease-out}
+@keyframes rv-blitz{0%,55%{outline:3px solid var(--rv-accent);outline-offset:4px}100%{outline:3px solid transparent;outline-offset:4px}}
+
+/* Panel */
+.rv-panel{position:fixed;z-index:40;right:0;bottom:0;left:0;max-height:72dvh;overflow:auto;padding:18px max(16px,env(safe-area-inset-right,0px)) calc(24px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));background:var(--rv-panel);border-top:1px solid var(--rv-line);box-shadow:0 -18px 40px -24px rgb(0 0 0/.4)}
+.rv-panel-kopf{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.rv-panel h2{margin:0;font-size:17px;font-weight:650}
+.rv-status{margin:0;color:var(--rv-muted);font-size:13px;text-align:right}
+.rv-status[data-art=ok]{color:light-dark(#1f7a3d,#6fd08f)}
+.rv-status[data-art=fehler]{color:var(--rv-accent)}
+.rv-hinweis{margin:8px 0 0;color:var(--rv-muted)}
+.rv-bauteile{margin:16px 0 0;padding:0;list-style:none;display:grid;gap:10px}
+.rv-bauteil{padding:12px;border:1px solid var(--rv-line);border-radius:12px}
+.rv-bauteil[data-wahl=passt]{border-color:light-dark(#9fc9ab,#2d5a3a)}
+.rv-bauteil[data-wahl=aendern]{border-color:light-dark(#e0b77a,#6a4d1f)}
+.rv-runde1{margin-top:8px;font-size:13px;color:var(--rv-muted)}
+.rv-runde1 summary{cursor:pointer}
+.rv-runde1 p{margin:6px 0 0;padding-left:10px;border-left:2px solid var(--rv-line);white-space:pre-wrap}
+.rv-umsetzung{margin:8px 0 0;font-size:13px}
+.rv-umsetzung strong{font-weight:650}
+.rv-bt-kopf{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.rv-bt-kopf h3{margin:0;font-size:14px;font-weight:650}
+.rv-zeigen{flex:none;padding:2px 8px;border:1px solid var(--rv-line);border-radius:7px;background:transparent;color:var(--rv-muted);font-size:12px;cursor:pointer}
+.rv-zeigen:hover{color:var(--rv-ink);border-color:var(--rv-muted)}
+.rv-bt-text{margin:4px 0 0;color:var(--rv-muted);font-size:13px}
+.rv-wahl{display:flex;flex-wrap:wrap;gap:4px;margin:10px 0 0;padding:0;border:0}
+.rv-wahl legend{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.rv-wahl label{position:relative;display:inline-flex;align-items:center;min-height:30px;padding:3px 10px;border-radius:8px;background:var(--rv-chip);color:var(--rv-muted);font-size:13px;cursor:pointer}
+.rv-wahl input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.rv-wahl label:has(input:checked){background:var(--rv-ink);color:var(--rv-panel)}
+.rv-wahl label:has(input:focus-visible){outline:2px solid var(--rv-accent);outline-offset:2px}
+.rv textarea{display:block;width:100%;min-height:58px;margin-top:8px;padding:8px 10px;border:1px solid var(--rv-line);border-radius:9px;background:var(--rv-bg);font-size:14px;line-height:1.4;resize:vertical}
+.rv textarea::placeholder{color:var(--rv-muted)}
+.rv-block{margin-top:22px;padding-top:16px;border-top:1px solid var(--rv-line)}
+.rv-block h3{margin:0;font-size:14px;font-weight:650}
+.rv-block>p{margin:4px 0 0;color:var(--rv-muted);font-size:13px}
+.rv-formular{margin-top:10px;padding:12px;border:1px solid var(--rv-accent);border-radius:12px}
+.rv-formular p{margin:0;font-size:13px}
+.rv-zeile{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.rv-primar{min-height:32px;padding:4px 12px;border:0;border-radius:8px;background:var(--rv-ink);color:var(--rv-panel);cursor:pointer}
+.rv-sekundar{min-height:32px;padding:4px 12px;border:1px solid var(--rv-line);border-radius:8px;background:transparent;color:var(--rv-ink);cursor:pointer}
+.rv-markierungen{margin:10px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+.rv-markierungen li{padding:10px 12px;border-radius:10px;background:var(--rv-chip)}
+.rv-markierungen .rv-m-ziel{margin:0;color:var(--rv-muted);font-size:12px}
+.rv-markierungen .rv-m-text{margin:4px 0 0;white-space:pre-wrap}
+.rv-leer{color:var(--rv-muted);font-size:13px}
+.rv-export textarea{min-height:160px;font:12px/1.45 ui-monospace,Menlo,monospace}
+.rv details summary{margin-top:8px;color:var(--rv-muted);cursor:pointer}
+
+@media (min-width:1180px){
+  .rv-arbeit{margin-right:var(--rv-panelbreite)}
+  .rv-panel{top:calc(var(--rv-leiste) + env(safe-area-inset-top,0px));left:auto;width:var(--rv-panelbreite);max-height:none;border-top:0;border-left:1px solid var(--rv-line);box-shadow:none}
+  .rv-panel[hidden]{display:block!important}
+}
+@media (max-width:1179px){
+  [data-panel-toggle]{display:inline-flex}
+  .rv-buehne{padding-bottom:64px}
+}
+@media (max-width:640px){
+  .rv-leiste{position:static}
+  .rv-titel{flex-basis:100%}
+  .rv-leiste-innen{gap:6px 8px}
+  .rv-gruppe button,.rv-knopf{padding:4px 8px}
+}
+
+/* Weiches Scrollen auch in der Review-Fassung (die Regel der Website hängt an html:has und wird beim Einbetten entfernt) */
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}

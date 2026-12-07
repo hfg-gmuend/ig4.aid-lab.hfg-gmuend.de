@@ -2,3 +2,4 @@
 .security-review/
 .venv/
 __pycache__/
+/entwurf/ausgabe/
