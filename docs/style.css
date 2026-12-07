@@ -232,7 +232,7 @@ html:has(.site){background:#ffffff}
 .voraussetzungen a:hover{color:var(--ink)}
 .voraussetzungen a span:not(.visually-hidden){border-bottom:1px solid transparent;transition:border-color .15s}
 .voraussetzungen a:hover span:not(.visually-hidden){border-color:var(--underline)}
-.voraussetzungen .logo{width:18px;height:18px}
+.voraussetzungen .logo{position:relative;top:1px;width:18px;height:18px}
 .voraussetzungen .logo-leer .icon{width:11px;height:11px}
 
 /* Live-Kerne als Karten mit Vorschaubild */

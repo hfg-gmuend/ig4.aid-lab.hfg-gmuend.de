@@ -521,6 +521,8 @@ def main():
                     vorschauen[canonical(u)] = {**wert, "geholt": date.today().isoformat()}
 
     fehlend = sorted(h for h in seiten if h not in icons)
+    # Hosts, die die Quelle nicht mehr verlinkt, fallen aus dem Manifest
+    icons = {h: e for h, e in icons.items() if h in seiten}
     # Dateien, auf die kein Eintrag mehr zeigt (etwa ein Favicon, das ein svgl-Logo ersetzt hat), entfernen
     benutzt = {e["datei"] for e in icons.values()}
     for datei in ICONS.iterdir():
