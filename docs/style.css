@@ -1,0 +1,34 @@
+:root{color:#262e25;background:#f4f2e7;font:16px/1.53 system-ui,sans-serif;--deep:#2d3e2d;--rule:#a8b19f}
+*{box-sizing:border-box}
+body{margin:0}
+.shell{width:min(1120px,100% - 3rem);margin-inline:auto}
+.masthead{border-bottom:1px solid var(--rule)}
+.masthead .shell{min-height:60px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font-weight:680;letter-spacing:-.02em}
+nav{display:flex;flex-wrap:wrap;gap:6px 19px}
+a{color:var(--deep);text-decoration-thickness:1px;text-underline-offset:.2em}
+a:hover{color:#284b39}
+a:focus-visible{outline:2px solid #444d22;outline-offset:3px}
+.hero{padding:clamp(35px,8vw,95px) 0 34px;border-bottom:1px solid var(--rule)}
+.hero p{max-width:49ch;margin:17px 0 0;font-size:1.13rem}
+h1,h2,h3,p,ul{margin:0}
+h1{font-size:clamp(2.65rem,7.3vw,6.1rem);line-height:.98;letter-spacing:-.085em}
+h2{font-size:clamp(1.35rem,3vw,2.1rem);letter-spacing:-.06em;line-height:1.05}
+.tasks{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:20px 0 48px;scroll-margin-top:12px}
+.task{background:#e5e9d8;padding:22px;border-radius:4px}
+.task:nth-child(2){background:#e7e2d2}
+.task:nth-child(3){background:#dce7dc}
+ul{list-style:none;padding:0}
+.task h2{margin-bottom:20px}
+.task li+li{margin-top:14px}
+.task a,.collection a{font-weight:660}
+.task p,.collection p{color:#4d5548;margin-top:3px;font-size:.92rem}
+.catalog{padding-bottom:32px}
+.catalog>header{border-top:2px solid var(--deep);padding:21px 0 27px}
+.catalog>header nav{margin-top:13px;font-size:.93rem}
+.collection{display:grid;grid-template-columns:minmax(160px,.7fr) 2fr;border-top:1px solid var(--rule);padding:15px 0 24px;gap:10px 24px}
+.collection h3{line-height:1.2;font-size:1.16rem}
+.collection li{padding-bottom:10px;margin-bottom:10px;border-bottom:1px dotted var(--rule)}
+.collection li:last-child{border:0;margin:0;padding:0}
+.footer{padding:14px 0 32px;border-top:1px solid var(--rule);font-size:.87rem}
+@media(max-width:722px){.shell{width:calc(100% - 1.6rem)}.masthead .shell{padding:12px 0;align-items:start}.masthead nav{gap:4px 11px}.tasks,.collection{grid-template-columns:1fr}.task{padding:16px}.tasks{padding-bottom:32px}}

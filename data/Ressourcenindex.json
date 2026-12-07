@@ -1,0 +1,6043 @@
+{
+  "stand": "2026-12-07",
+  "reihenfolgePraxisreview": [
+    "GitHub",
+    "X",
+    "Instagram",
+    "Reddit"
+  ],
+  "redaktionellerEinstieg": "Quellen.md",
+  "einschätzungen": "Praxisreview-Vorabbericht.md",
+  "hinweis": "Öffentliche Ziel-URLs aus den Rechercheständen. Die Belegstellen enthalten den inhaltlichen Kontext. Die Plattformreihenfolge folgt Rons Einschätzung der Brauchbarkeit für die Stunde. Rollen sind vorläufig und keine Auswahlentscheidung. Verschiedene Belege oder Spiegel zu einem Projekt können eigene Ziel-URLs haben.",
+  "ressourcen": [
+    {
+      "titel": "Ableton Live MCP",
+      "url": "https://github.com/ulm0/ableton-live-mcp",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 102,
+          "linktext": "Ableton Live MCP"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "A · Einen vorhandenen Entwurf gezielt prüfen und ändern",
+          "zeile": 32,
+          "linktext": "Ableton-MCP und Skill"
+        }
+      ]
+    },
+    {
+      "titel": "Accessibility Agents",
+      "url": "https://github.com/Community-Access/accessibility-agents#readme",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 109,
+          "linktext": "Accessibility Agents"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Arbeitsliste nach Designphasen / Evaluation und Iteration",
+          "zeile": 59,
+          "linktext": "Accessibility Agents"
+        }
+      ]
+    },
+    {
+      "titel": "Autor-Repository",
+      "url": "https://github.com/beamnxw/my_works",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxis und Community",
+          "zeile": 86,
+          "linktext": "Autor-Repository"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "X und Profilsuche",
+          "zeile": 37,
+          "linktext": "Autor-Repository"
+        }
+      ]
+    },
+    {
+      "titel": "Befehle und Testplanung",
+      "url": "https://github.com/Owl-Listener/designer-skills#all-commands",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Methoden, Forschung und Kritik",
+          "zeile": 53,
+          "linktext": "Befehle und Testplanung"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Arbeitsliste nach Designphasen / Evaluation und Iteration",
+          "zeile": 58,
+          "linktext": "Testplan in der Designer Skills Collection"
+        }
+      ]
+    },
+    {
+      "titel": "Claude Design Skills",
+      "url": "https://github.com/Gustavosilveira23/claude-design-skills",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "GitHub · Baupläne, Regeln und wiederverwendbare Belege",
+          "zeile": 84,
+          "linktext": "Claude Design Skills"
+        },
+        {
+          "datei": "Praxisreview-Vorabbericht.md",
+          "abschnitt": "GitHub",
+          "zeile": 21,
+          "linktext": "Gustavo Silveiras Claude Design Skills"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
+          "zeile": 152,
+          "linktext": "Gustavo Silveiras Claude Design Skills"
+        }
+      ],
+      "vorläufigeRollen": [
+        "Ressource zum Personalisieren"
+      ]
+    },
+    {
+      "titel": "Claude Motion Director",
+      "url": "https://github.com/abdullatif06/claude-motion-director",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "Reddit · Was beim Anwenden hilft und wo es hakt",
+          "zeile": 75,
+          "linktext": "Claude Motion Director"
+        },
+        {
+          "datei": "Praxisreview-Vorabbericht.md",
+          "abschnitt": "X",
+          "zeile": 37,
+          "linktext": "Claude Motion Director"
+        },
+        {
+          "datei": "Praxisreview-Vorabbericht.md",
+          "abschnitt": "Reddit",
+          "zeile": 57,
+          "linktext": "Claude Motion Director"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
+          "zeile": 151,
+          "linktext": "Claude Motion Director · Actova"
+        }
+      ],
+      "vorläufigeRollen": [
+        "Videogestützte Ressource",
+        "Kandidat für den späteren Produktfilm-Fall"
+      ]
+    },
+    {
+      "titel": "Community-MCP",
+      "url": "https://github.com/alex-so-3/node-red-mcp-server",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 124,
+          "linktext": "Community-MCP"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Orchestrierung und MCP",
+          "zeile": 66,
+          "linktext": "Community-MCP"
+        }
+      ]
+    },
+    {
+      "titel": "Coordinator",
+      "url": "https://github.com/petekp/coordinator",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "X · Wie Designer:innen Werkzeuge zusammenstellen",
+          "zeile": 55,
+          "linktext": "Coordinator"
+        },
+        {
+          "datei": "Praxisreview-Vorabbericht.md",
+          "abschnitt": "X",
+          "zeile": 33,
+          "linktext": "Coordinator"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
+          "zeile": 153,
+          "linktext": "Coordinator"
+        }
+      ],
+      "vorläufigeRollen": [
+        "Positivbeispiel für b)"
+      ]
+    },
+    {
+      "titel": "cstack-Port",
+      "url": "https://github.com/irg1008/cstack",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Agenten-Stacks und Designkritik",
+          "zeile": 137,
+          "linktext": "cstack-Port"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "GitHub und Agenten-Stacks",
+          "zeile": 76,
+          "linktext": "cstack"
+        }
+      ]
+    },
+    {
+      "titel": "Design Agent Skills",
+      "url": "https://github.com/podo/design-agent-skills#readme",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Methoden, Forschung und Kritik",
+          "zeile": 54,
+          "linktext": "Design Agent Skills"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Collective Brain und verwandte Sammlungen",
+          "zeile": 16,
+          "linktext": "Repository"
+        }
+      ]
+    },
+    {
+      "titel": "Design Crit",
+      "url": "https://github.com/metedata/design-crit",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Agenten-Stacks und Designkritik",
+          "zeile": 141,
+          "linktext": "Design Crit"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "GitHub und Agenten-Stacks / Zwei enger zugeschnittene Alternativen für IG",
+          "zeile": 83,
+          "linktext": "Design Crit"
+        }
+      ]
+    },
+    {
+      "titel": "Design Superskills",
+      "url": "https://github.com/shub-rajput/design-superskills",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "GitHub · Baupläne, Regeln und wiederverwendbare Belege",
+          "zeile": 89,
+          "linktext": "Design Superskills"
+        },
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "GitHub · Baupläne, Regeln und wiederverwendbare Belege / Was hinter einem Design-Stack steckt",
+          "zeile": 96,
+          "linktext": "Design Superskills"
+        },
+        {
+          "datei": "Praxisreview-Vorabbericht.md",
+          "abschnitt": "GitHub",
+          "zeile": 18,
+          "linktext": "Design Superskills von Shubhang Rajput"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
+          "zeile": 149,
+          "linktext": "Design Superskills"
+        }
+      ],
+      "vorläufigeRollen": [
+        "Favorit für a)"
+      ]
+    },
+    {
+      "titel": "Dolly · Produktclips aus Interface-Details",
+      "url": "https://github.com/0xBreadguy/dolly",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Quellenblatt zu den Vorführfällen",
+          "zeile": 13,
+          "linktext": "Dolly"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 112,
+          "linktext": "Dolly · Produktclips aus Interface-Details"
+        }
+      ],
+      "vorläufigeRollen": [
+        "Motion und Medien ausgeben",
+        "Interface-Detail als kurzer Produktclip für Fall C"
+      ]
+    },
+    {
+      "titel": "Design:OS für Blender",
+      "url": "https://jangtrinh.github.io/design-os-3d-blender",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 104,
+          "linktext": "Design:OS für Blender"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "X und Profilsuche",
+          "zeile": 40,
+          "linktext": "Design:OS für Blender"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Konsequenz für die drei Fälle",
+          "zeile": 90,
+          "linktext": "Design:OS"
+        }
+      ]
+    },
+    {
+      "titel": "Designer Skills Collection",
+      "url": "https://github.com/Owl-Listener/designer-skills#readme",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Quellenblatt zu den Vorführfällen",
+          "zeile": 14,
+          "linktext": "Designer Skills Collection"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Methoden, Forschung und Kritik",
+          "zeile": 53,
+          "linktext": "Designer Skills Collection"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Collective Brain und verwandte Sammlungen",
+          "zeile": 15,
+          "linktext": "Repository"
+        }
+      ]
+    },
+    {
+      "titel": "Erweiterung",
+      "url": "https://github.com/ersatzben/maxmsp-mcp",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxis und Community",
+          "zeile": 77,
+          "linktext": "Erweiterung"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Stimmungsbild auf X, Reddit und YouTube",
+          "zeile": 94,
+          "linktext": "Erweiterung"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Beispiele, die mehr Aufmerksamkeit verdienen",
+          "zeile": 143,
+          "linktext": "Max/MSP-MCP"
+        }
+      ]
+    },
+    {
+      "titel": "Externe Agenten",
+      "url": "https://github.com/tonbistudio/sous-chef/blob/master/docs/remote-agents.md",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 116,
+          "linktext": "Externe Agenten"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Gestaltungswerkzeuge",
+          "zeile": 53,
+          "linktext": "Externe Agenten"
+        }
+      ]
+    },
+    {
+      "titel": "FreeCAD MCP",
+      "url": "https://github.com/neka-nat/freecad-mcp",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 110,
+          "linktext": "FreeCAD MCP"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Arbeitsliste nach Designphasen / Prototyping",
+          "zeile": 51,
+          "linktext": "FreeCAD MCP"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Drei Übungen mit zweitem Durchlauf / C. Einen Griff am physischen Interface iterieren",
+          "zeile": 137,
+          "linktext": "FreeCAD MCP"
+        }
+      ]
+    },
+    {
+      "titel": "GitHub-Pages-Fallstudie",
+      "url": "https://mathieufortune.github.io/jewelers-mutual-ai-prototype-case-study.html",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "GitHub · Baupläne, Regeln und wiederverwendbare Belege",
+          "zeile": 82,
+          "linktext": "GitHub-Pages-Fallstudie"
+        },
+        {
+          "datei": "Praxisreview-Vorabbericht.md",
+          "abschnitt": "GitHub",
+          "zeile": 19,
+          "linktext": "Mathieu Fortune"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
+          "zeile": 149,
+          "linktext": "Mathieu Fortunes Fallstudie"
+        }
+      ],
+      "vorläufigeRollen": [
+        "Praxisvorbild für a)"
+      ]
+    },
+    {
+      "titel": "glTF-Validator",
+      "url": "https://github.com/KhronosGroup/glTF-Validator",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 129,
+          "linktext": "glTF-Validator"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "C · Eine Prüfung oder Ausgabe beim nächsten Stand wiederholen",
+          "zeile": 54,
+          "linktext": "Validator"
+        }
+      ]
+    },
+    {
+      "titel": "Google Labs DESIGN.md",
+      "url": "https://github.com/google-labs-code/design.md",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "GitHub · Baupläne, Regeln und wiederverwendbare Belege",
+          "zeile": 87,
+          "linktext": "Google Labs DESIGN.md"
+        },
+        {
+          "datei": "Praxisreview-Vorabbericht.md",
+          "abschnitt": "GitHub",
+          "zeile": 23,
+          "linktext": "Google Labs DESIGN.md"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
+          "zeile": 149,
+          "linktext": "Google Labs DESIGN.md"
+        }
+      ],
+      "vorläufigeRollen": [
+        "Arbeitsgrundlage für a) bis c)"
+      ]
+    },
+    {
+      "titel": "gstack",
+      "url": "https://github.com/garrytan/gstack",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Agenten-Stacks und Designkritik",
+          "zeile": 138,
+          "linktext": "gstack"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "GitHub und Agenten-Stacks",
+          "zeile": 77,
+          "linktext": "gstack von Garry Tan"
+        }
+      ]
+    },
+    {
+      "titel": "Hallmark-Repository",
+      "url": "https://github.com/Nutlope/hallmark#readme",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 98,
+          "linktext": "Hallmark-Repository"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Arbeitsliste nach Designphasen / Entwurf",
+          "zeile": 43,
+          "linktext": "Hallmark"
+        }
+      ]
+    },
+    {
+      "titel": "Handbuch",
+      "url": "https://github.com/samharaway/AI-Research-Codex/blob/main/USING-THE-SYSTEM.md",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "GitHub · Baupläne, Regeln und wiederverwendbare Belege",
+          "zeile": 91,
+          "linktext": "Handbuch"
+        },
+        {
+          "datei": "Praxisreview-Vorabbericht.md",
+          "abschnitt": "GitHub",
+          "zeile": 26,
+          "linktext": "Sam Haraways AI Research Codex"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
+          "zeile": 152,
+          "linktext": "AI Research Codex"
+        }
+      ],
+      "vorläufigeRollen": [
+        "Weiterführende Research-Ressource"
+      ]
+    },
+    {
+      "titel": "Handoff-Skill",
+      "url": "https://github.com/shub-rajput/design-superskills/blob/main/skills/dev-handoff/SKILL.md",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "GitHub · Baupläne, Regeln und wiederverwendbare Belege",
+          "zeile": 89,
+          "linktext": "Handoff-Skill"
+        }
+      ]
+    },
+    {
+      "titel": "herdr-workflow",
+      "url": "https://github.com/henrywang/herdr-workflow",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 118,
+          "linktext": "herdr-workflow"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "Was „Software Factory“ für Design beitragen kann",
+          "zeile": 75,
+          "linktext": "herdr-workflow"
+        }
+      ]
+    },
+    {
+      "titel": "Humbleteam Design Review",
+      "url": "https://github.com/humbleteam/design-review",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "GitHub · Baupläne, Regeln und wiederverwendbare Belege",
+          "zeile": 83,
+          "linktext": "Humbleteam Design Review"
+        },
+        {
+          "datei": "Praxisreview-Vorabbericht.md",
+          "abschnitt": "GitHub",
+          "zeile": 20,
+          "linktext": "Humbleteam Design Review"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
+          "zeile": 150,
+          "linktext": "Humbleteam Design Review"
+        }
+      ],
+      "vorläufigeRollen": [
+        "Möglicher Übergang von a) zu b)"
+      ]
+    },
+    {
+      "titel": "Image-to-3D-Repository",
+      "url": "https://github.com/dreamers-laboratory/image-to-3d-pipeline",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxis und Community",
+          "zeile": 88,
+          "linktext": "Image-to-3D-Repository"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "X und Profilsuche",
+          "zeile": 40,
+          "linktext": "Image-to-3D-Repository"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "B · Zwei Teilaufgaben gleichzeitig voranbringen",
+          "zeile": 41,
+          "linktext": "Image-to-3D-Vergleich"
+        }
+      ]
+    },
+    {
+      "titel": "Inbox",
+      "url": "https://github.com/petekp/inbox",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "X · Wie Designer:innen Werkzeuge zusammenstellen",
+          "zeile": 55,
+          "linktext": "Inbox"
+        }
+      ]
+    },
+    {
+      "titel": "Inoffizieller Community-MCP",
+      "url": "https://github.com/wilsonreal747/vizcom-mcp",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Praxisreview-Vorabbericht.md",
+          "abschnitt": "Reddit",
+          "zeile": 55,
+          "linktext": "Inoffizieller Community-MCP"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
+          "zeile": 157,
+          "linktext": "Inoffizieller Vizcom-MCP"
+        }
+      ],
+      "vorläufigeRollen": [
+        "Ressource für Visualisierung"
+      ]
+    },
+    {
+      "titel": "Installationshinweise",
+      "url": "https://github.com/neka-nat/freecad-mcp/blob/main/docs/installation.md",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 110,
+          "linktext": "Installationshinweise"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Arbeitsliste nach Designphasen / Prototyping",
+          "zeile": 51,
+          "linktext": "Installationshinweise"
+        }
+      ]
+    },
+    {
+      "titel": "Issue zum gen~-Subpatcher",
+      "url": "https://github.com/tiianhk/MaxMSP-MCP-Server/issues/5",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxis und Community",
+          "zeile": 77,
+          "linktext": "Issue zum gen~-Subpatcher"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Stimmungsbild auf X, Reddit und YouTube",
+          "zeile": 94,
+          "linktext": "Issue"
+        }
+      ]
+    },
+    {
+      "titel": "make-font Skill",
+      "url": "https://github.com/arla6ka/design.how/blob/main/skills/make-font/SKILL.md",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxis und Community",
+          "zeile": 87,
+          "linktext": "make-font Skill"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "X und Profilsuche",
+          "zeile": 39,
+          "linktext": "make-font Skill"
+        }
+      ]
+    },
+    {
+      "titel": "Microsoft Playwright-MCP-Repository",
+      "url": "https://github.com/microsoft/playwright-mcp",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 101,
+          "linktext": "Microsoft Playwright-MCP-Repository"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "A · Einen vorhandenen Entwurf gezielt prüfen und ändern",
+          "zeile": 23,
+          "linktext": "Playwright-MCP-Repository"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "A · Einen vorhandenen Entwurf gezielt prüfen und ändern",
+          "zeile": 29,
+          "linktext": "Playwright MCP"
+        }
+      ]
+    },
+    {
+      "titel": "Naksha Studio",
+      "url": "https://github.com/Adityaraj0421/naksha-studio",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "GitHub · Baupläne, Regeln und wiederverwendbare Belege",
+          "zeile": 92,
+          "linktext": "Naksha Studio"
+        },
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "GitHub · Baupläne, Regeln und wiederverwendbare Belege / Was hinter einem Design-Stack steckt",
+          "zeile": 96,
+          "linktext": "Naksha Studio"
+        },
+        {
+          "datei": "Praxisreview-Vorabbericht.md",
+          "abschnitt": "GitHub",
+          "zeile": 27,
+          "linktext": "Naksha Studio"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
+          "zeile": 152,
+          "linktext": "Naksha Studio"
+        }
+      ],
+      "vorläufigeRollen": [
+        "Weiterführende Ressource zu Rollen und Review"
+      ]
+    },
+    {
+      "titel": "NVIDIA SkillSpector",
+      "url": "https://github.com/NVIDIA/SkillSpector",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 128,
+          "linktext": "NVIDIA SkillSpector"
+        }
+      ]
+    },
+    {
+      "titel": "Onlook-Repository",
+      "url": "https://github.com/onlook-dev/onlook",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 100,
+          "linktext": "Onlook-Repository"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "Wo die bisherige Auswahl zu kurz griff / Scootch, Stacki und Onlook",
+          "zeile": 17,
+          "linktext": "Aktuelles Repository"
+        },
+        {
+          "datei": "Praxisreview-Vorabbericht.md",
+          "abschnitt": "GitHub",
+          "zeile": 22,
+          "linktext": "Onlook"
+        }
+      ],
+      "vorläufigeRollen": [
+        "Alternativen und Ergänzungen"
+      ]
+    },
+    {
+      "titel": "OpenPencil",
+      "url": "https://github.com/open-pencil/open-pencil",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "GitHub · Baupläne, Regeln und wiederverwendbare Belege",
+          "zeile": 86,
+          "linktext": "OpenPencil"
+        },
+        {
+          "datei": "Praxisreview-Vorabbericht.md",
+          "abschnitt": "GitHub",
+          "zeile": 22,
+          "linktext": "OpenPencil"
+        }
+      ],
+      "vorläufigeRollen": [
+        "Alternativen und Ergänzungen"
+      ]
+    },
+    {
+      "titel": "Penpot AI Kit",
+      "url": "https://github.com/penpot/penpot-ai-kit",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "GitHub · Baupläne, Regeln und wiederverwendbare Belege",
+          "zeile": 85,
+          "linktext": "Penpot AI Kit"
+        },
+        {
+          "datei": "Praxisreview-Vorabbericht.md",
+          "abschnitt": "GitHub",
+          "zeile": 22,
+          "linktext": "Penpot AI Kit"
+        }
+      ],
+      "vorläufigeRollen": [
+        "Alternativen und Ergänzungen"
+      ]
+    },
+    {
+      "titel": "Penpot MCP",
+      "url": "https://github.com/penpot/penpot/blob/develop/mcp/README.md",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "GitHub · Baupläne, Regeln und wiederverwendbare Belege",
+          "zeile": 85,
+          "linktext": "Penpot MCP"
+        }
+      ]
+    },
+    {
+      "titel": "Plattformen",
+      "url": "https://product-on-purpose.github.io/pm-skills/getting-started/platforms",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Methoden, Forschung und Kritik",
+          "zeile": 55,
+          "linktext": "Plattformen"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Collective Brain und verwandte Sammlungen",
+          "zeile": 17,
+          "linktext": "Plattformen"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Arbeitsliste nach Designphasen / Synthese und Problemdefinition",
+          "zeile": 36,
+          "linktext": "Plattformen"
+        }
+      ]
+    },
+    {
+      "titel": "PM-Skills",
+      "url": "https://product-on-purpose.github.io/pm-skills",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Methoden, Forschung und Kritik",
+          "zeile": 55,
+          "linktext": "PM-Skills"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Collective Brain und verwandte Sammlungen",
+          "zeile": 17,
+          "linktext": "Sammlung"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Arbeitsliste nach Designphasen / Synthese und Problemdefinition",
+          "zeile": 36,
+          "linktext": "Skills und Workflows"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Arbeitsliste nach Designphasen / Evaluation und Iteration",
+          "zeile": 58,
+          "linktext": "PM-Skills"
+        }
+      ]
+    },
+    {
+      "titel": "Projektliste",
+      "url": "https://github.com/weeeha",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "GitHub · Baupläne, Regeln und wiederverwendbare Belege",
+          "zeile": 90,
+          "linktext": "Projektliste"
+        }
+      ]
+    },
+    {
+      "titel": "Repository",
+      "url": "https://github.com/Nutlope/hallmark#how-a-build-runs",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Gestaltungswerkzeuge",
+          "zeile": 47,
+          "linktext": "Repository"
+        }
+      ]
+    },
+    {
+      "titel": "Repository",
+      "url": "https://github.com/jangtrinh/design-os-3d-blender",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 104,
+          "linktext": "Repository"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "A · Einen vorhandenen Entwurf gezielt prüfen und ändern",
+          "zeile": 31,
+          "linktext": "Design:OS und Versionsstand"
+        }
+      ]
+    },
+    {
+      "titel": "Repository",
+      "url": "https://github.com/saniaio/scootch#readme",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 99,
+          "linktext": "Repository"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Gestaltungswerkzeuge",
+          "zeile": 46,
+          "linktext": "Repository"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "Wo die bisherige Auswahl zu kurz griff / Scootch, Stacki und Onlook",
+          "zeile": 15,
+          "linktext": "Repository"
+        }
+      ]
+    },
+    {
+      "titel": "Repository",
+      "url": "https://github.com/tonbistudio/sous-chef#readme",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 116,
+          "linktext": "Repository"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Beispiele, die mehr Aufmerksamkeit verdienen",
+          "zeile": 141,
+          "linktext": "Sous Chef"
+        }
+      ]
+    },
+    {
+      "titel": "Repository",
+      "url": "https://github.com/tonbistudio/sous-chef#run-it",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Gestaltungswerkzeuge",
+          "zeile": 53,
+          "linktext": "Repository"
+        }
+      ]
+    },
+    {
+      "titel": "Review-Quelltext",
+      "url": "https://github.com/Adityaraj0421/naksha-studio/blob/main/commands/design-review.md",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "GitHub · Baupläne, Regeln und wiederverwendbare Belege",
+          "zeile": 92,
+          "linktext": "Review-Quelltext"
+        }
+      ]
+    },
+    {
+      "titel": "Rounds",
+      "url": "https://github.com/krispuckett/rounds",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "X · Wie Designer:innen Werkzeuge zusammenstellen",
+          "zeile": 56,
+          "linktext": "Rounds"
+        },
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "GitHub · Baupläne, Regeln und wiederverwendbare Belege / Wo Herdr und Rex stehen",
+          "zeile": 100,
+          "linktext": "Rounds"
+        },
+        {
+          "datei": "Praxisreview-Vorabbericht.md",
+          "abschnitt": "X",
+          "zeile": 34,
+          "linktext": "Rounds-Repository"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
+          "zeile": 153,
+          "linktext": "Rounds-Repository"
+        }
+      ],
+      "vorläufigeRollen": [
+        "Ressource für visuelle Artefakte und Review"
+      ]
+    },
+    {
+      "titel": "Scenario Agent Skills",
+      "url": "https://github.com/scenario-labs/skills",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 105,
+          "linktext": "Scenario Agent Skills"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "GitHub und Agenten-Stacks",
+          "zeile": 75,
+          "linktext": "Scenario Agent Skills"
+        }
+      ]
+    },
+    {
+      "titel": "Schedule",
+      "url": "https://github.com/langgenius/dify-docs/blob/main/en/self-host/use-dify/nodes/trigger/schedule-trigger.mdx",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 123,
+          "linktext": "Schedule"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Orchestrierung und MCP",
+          "zeile": 65,
+          "linktext": "Schedule"
+        }
+      ]
+    },
+    {
+      "titel": "Skill und Prüfschritte",
+      "url": "https://github.com/benjitaylor/skills/tree/main/stageshow#verify",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 107,
+          "linktext": "Skill und Prüfschritte"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Gestaltungswerkzeuge",
+          "zeile": 49,
+          "linktext": "Skill und Prüfschritte"
+        }
+      ]
+    },
+    {
+      "titel": "Storybook Open Source",
+      "url": "https://github.com/storybookjs/storybook",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "GitHub · Baupläne, Regeln und wiederverwendbare Belege",
+          "zeile": 88,
+          "linktext": "Storybook Open Source"
+        }
+      ]
+    },
+    {
+      "titel": "Super-Design-Skills",
+      "url": "https://github.com/weeeha/Super-Design-Skills",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "GitHub · Baupläne, Regeln und wiederverwendbare Belege",
+          "zeile": 90,
+          "linktext": "Super-Design-Skills"
+        },
+        {
+          "datei": "Praxisreview-Vorabbericht.md",
+          "abschnitt": "GitHub",
+          "zeile": 25,
+          "linktext": "Nick Vyhouskis Super-Design-Skills"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
+          "zeile": 152,
+          "linktext": "Super-Design-Skills"
+        }
+      ],
+      "vorläufigeRollen": [
+        "Weiterführende Ressource"
+      ]
+    },
+    {
+      "titel": "TouchDesigner TDMCP",
+      "url": "https://github.com/TouchDesigner/TDMCP",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 102,
+          "linktext": "TouchDesigner TDMCP"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "A · Einen vorhandenen Entwurf gezielt prüfen und ändern",
+          "zeile": 30,
+          "linktext": "Derivative TDMCP"
+        }
+      ]
+    },
+    {
+      "titel": "tstack",
+      "url": "https://github.com/t3dotgg/tstack",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Agenten-Stacks und Designkritik",
+          "zeile": 139,
+          "linktext": "tstack"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "GitHub und Agenten-Stacks",
+          "zeile": 78,
+          "linktext": "Theo Brownes Skill-Pack"
+        }
+      ]
+    },
+    {
+      "titel": "Video Factory",
+      "url": "https://github.com/LordVayron/video-factory",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 117,
+          "linktext": "Video Factory"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Beispiele, die mehr Aufmerksamkeit verdienen",
+          "zeile": 142,
+          "linktext": "Repository"
+        }
+      ]
+    },
+    {
+      "titel": "Wokwi ESP32-Beispiel",
+      "url": "https://github.com/wokwi/platform-io-esp32-counter-ci",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 130,
+          "linktext": "Wokwi ESP32-Beispiel"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "C · Eine Prüfung oder Ausgabe beim nächsten Stand wiederholen",
+          "zeile": 55,
+          "linktext": "Wokwi-Beispiel am ESP32"
+        }
+      ]
+    },
+    {
+      "titel": "Workflow-CLI",
+      "url": "https://github.com/langgenius/dify-docs/blob/main/en/cli/reference/command-index.mdx",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 123,
+          "linktext": "Workflow-CLI"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Orchestrierung und MCP",
+          "zeile": 65,
+          "linktext": "CLI"
+        }
+      ]
+    },
+    {
+      "titel": "@dextune",
+      "url": "https://x.com/dextune",
+      "plattform": "X",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxis und Community",
+          "zeile": 88,
+          "linktext": "@dextune"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "X und Profilsuche",
+          "zeile": 40,
+          "linktext": "@dextune · Profilsuche"
+        }
+      ]
+    },
+    {
+      "titel": "Arlan Marat: Referenzgestützte Typografie",
+      "url": "https://x.com/arlanmarat/status/2121680853197807819",
+      "plattform": "X",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxis und Community",
+          "zeile": 87,
+          "linktext": "Arlan Marat: Referenzgestützte Typografie"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "X und Profilsuche",
+          "zeile": 39,
+          "linktext": "@arlanmarat · Referenzgestützte Typografie"
+        }
+      ]
+    },
+    {
+      "titel": "beamnxw: 20-Sekunden-Produktfilm",
+      "url": "https://x.com/beamnxw/status/2108616740846420354",
+      "plattform": "X",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxis und Community",
+          "zeile": 86,
+          "linktext": "beamnxw: 20-Sekunden-Produktfilm"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "X und Profilsuche",
+          "zeile": 37,
+          "linktext": "@beamnxw · 20-Sekunden-Produktfilm"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Konsequenz für die drei Fälle",
+          "zeile": 91,
+          "linktext": "Filmfall"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "B · Zwei Teilaufgaben gleichzeitig voranbringen",
+          "zeile": 43,
+          "linktext": "Illustrierter Filmworkflow"
+        }
+      ]
+    },
+    {
+      "titel": "BenjaminUIX: Design-Skills",
+      "url": "https://x.com/benjaminuix/status/2128866421946060836",
+      "plattform": "X",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxis und Community",
+          "zeile": 82,
+          "linktext": "BenjaminUIX: Design-Skills"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "X und Profilsuche",
+          "zeile": 33,
+          "linktext": "@BenjaminUIX · Design-Skills"
+        }
+      ]
+    },
+    {
+      "titel": "Daumantas auf X",
+      "url": "https://x.com/daumantasbanys/status/2022309419317436892",
+      "plattform": "X",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxis und Community",
+          "zeile": 72,
+          "linktext": "Daumantas auf X"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Stimmungsbild auf X, Reddit und YouTube",
+          "zeile": 89,
+          "linktext": "X"
+        }
+      ]
+    },
+    {
+      "titel": "Entwurfsrichtungen",
+      "url": "https://x.com/mengto/status/2117298371887288568",
+      "plattform": "X",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "X · Wie Designer:innen Werkzeuge zusammenstellen",
+          "zeile": 54,
+          "linktext": "Entwurfsrichtungen"
+        }
+      ]
+    },
+    {
+      "titel": "Fund zu Design:OS",
+      "url": "https://x.com/dextune/status/2129682293447115017",
+      "plattform": "X",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxis und Community",
+          "zeile": 88,
+          "linktext": "Fund zu Design:OS"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "X und Profilsuche",
+          "zeile": 40,
+          "linktext": "Design:OS-Post"
+        }
+      ]
+    },
+    {
+      "titel": "Fund zum 3D-Modellvergleich",
+      "url": "https://x.com/dextune/status/2129629443039932467",
+      "plattform": "X",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxis und Community",
+          "zeile": 88,
+          "linktext": "Fund zum 3D-Modellvergleich"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "X und Profilsuche",
+          "zeile": 40,
+          "linktext": "Image-to-3D-Post"
+        }
+      ]
+    },
+    {
+      "titel": "Import- und Posentests",
+      "url": "https://x.com/0xkense1/status/2118717647357395170",
+      "plattform": "X",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxis und Community",
+          "zeile": 83,
+          "linktext": "Import- und Posentests"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "X und Profilsuche",
+          "zeile": 34,
+          "linktext": "Artikel"
+        }
+      ]
+    },
+    {
+      "titel": "Kensei: 3D-Figur für ein Spiel",
+      "url": "https://x.com/0xkense1/status/2129221122101043427",
+      "plattform": "X",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxis und Community",
+          "zeile": 83,
+          "linktext": "Kensei: 3D-Figur für ein Spiel"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "X und Profilsuche",
+          "zeile": 34,
+          "linktext": "@0xKense1 · 3D-Figur für ein Spiel"
+        }
+      ]
+    },
+    {
+      "titel": "Oliver: Stadtmodell in Blender",
+      "url": "https://x.com/oliviscusai/status/2126723475280695684",
+      "plattform": "X",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxis und Community",
+          "zeile": 85,
+          "linktext": "Oliver: Stadtmodell in Blender"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "X und Profilsuche",
+          "zeile": 36,
+          "linktext": "@oliviscusAI · Stadtmodell im Blender-Workflow"
+        }
+      ]
+    },
+    {
+      "titel": "rari: Von Fotos zum 3D-Film",
+      "url": "https://x.com/0xwhrrari/status/2128598893235765752",
+      "plattform": "X",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxis und Community",
+          "zeile": 84,
+          "linktext": "rari: Von Fotos zum 3D-Film"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "X und Profilsuche",
+          "zeile": 35,
+          "linktext": "@0xwhrrari · Foto zu animierter 3D-Szene"
+        }
+      ]
+    },
+    {
+      "titel": "renproton: Werkzeugliste",
+      "url": "https://x.com/renproton/status/2125337633593422101",
+      "plattform": "X",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxis und Community",
+          "zeile": 86,
+          "linktext": "renproton: Werkzeugliste"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "X und Profilsuche",
+          "zeile": 38,
+          "linktext": "@renproton · Werkzeuge für Video"
+        }
+      ]
+    },
+    {
+      "titel": "X-Ausschnitt",
+      "url": "https://x.com/jayneil/status/2036790325268951314",
+      "plattform": "X",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "X · Wie Designer:innen Werkzeuge zusammenstellen",
+          "zeile": 59,
+          "linktext": "X-Ausschnitt"
+        }
+      ]
+    },
+    {
+      "titel": "X-Beitrag",
+      "url": "https://x.com/almonk/status/2128782424326738428",
+      "plattform": "X",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "X · Wie Designer:innen Werkzeuge zusammenstellen",
+          "zeile": 58,
+          "linktext": "X-Beitrag"
+        },
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "GitHub · Baupläne, Regeln und wiederverwendbare Belege / Wo Herdr und Rex stehen",
+          "zeile": 100,
+          "linktext": "Rex Launchfilm"
+        },
+        {
+          "datei": "Praxisreview-Vorabbericht.md",
+          "abschnitt": "X",
+          "zeile": 37,
+          "linktext": "Alasdair Monks Rex-Launchfilm"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
+          "zeile": 154,
+          "linktext": "Alasdair Monks Rex-Launchfilm"
+        }
+      ],
+      "vorläufigeRollen": [
+        "Videogestützte Ressource"
+      ]
+    },
+    {
+      "titel": "X-Beitrag",
+      "url": "https://x.com/chingswy/status/2124846682303341024",
+      "plattform": "X",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "X · Wie Designer:innen Werkzeuge zusammenstellen",
+          "zeile": 61,
+          "linktext": "X-Beitrag"
+        }
+      ]
+    },
+    {
+      "titel": "X-Beitrag",
+      "url": "https://x.com/davidhoang/status/2097056314400907474",
+      "plattform": "X",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "X · Wie Designer:innen Werkzeuge zusammenstellen",
+          "zeile": 57,
+          "linktext": "X-Beitrag"
+        },
+        {
+          "datei": "Praxisreview-Vorabbericht.md",
+          "abschnitt": "X",
+          "zeile": 35,
+          "linktext": "David Hoangs RTS-Ansicht"
+        }
+      ],
+      "vorläufigeRollen": [
+        "Ressource zur Übersicht über Agenten"
+      ]
+    },
+    {
+      "titel": "X-Beitrag",
+      "url": "https://x.com/krispuckett/status/2123811826895036437",
+      "plattform": "X",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "X · Wie Designer:innen Werkzeuge zusammenstellen",
+          "zeile": 56,
+          "linktext": "X-Beitrag"
+        },
+        {
+          "datei": "Praxisreview-Vorabbericht.md",
+          "abschnitt": "X",
+          "zeile": 34,
+          "linktext": "Kris Pucketts Rounds"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
+          "zeile": 153,
+          "linktext": "Kris Pucketts Rounds"
+        }
+      ],
+      "vorläufigeRollen": [
+        "Ressource für visuelle Artefakte und Review"
+      ]
+    },
+    {
+      "titel": "X-Beitrag",
+      "url": "https://x.com/luwistsang/status/2096095444640116766",
+      "plattform": "X",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "X · Wie Designer:innen Werkzeuge zusammenstellen",
+          "zeile": 62,
+          "linktext": "X-Beitrag"
+        }
+      ]
+    },
+    {
+      "titel": "X-Beitrag",
+      "url": "https://x.com/mengto/status/2117298331361915188",
+      "plattform": "X",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "X · Wie Designer:innen Werkzeuge zusammenstellen",
+          "zeile": 54,
+          "linktext": "X-Beitrag"
+        },
+        {
+          "datei": "Praxisreview-Vorabbericht.md",
+          "abschnitt": "X",
+          "zeile": 36,
+          "linktext": "Meng Tos Weave-Fall"
+        }
+      ],
+      "vorläufigeRollen": [
+        "Graph-Beleg mit Integrationspotenzial"
+      ]
+    },
+    {
+      "titel": "X-Beitrag",
+      "url": "https://x.com/petekp/status/2121762656818516109",
+      "plattform": "X",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "X · Wie Designer:innen Werkzeuge zusammenstellen",
+          "zeile": 55,
+          "linktext": "X-Beitrag"
+        },
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "GitHub · Baupläne, Regeln und wiederverwendbare Belege / Wo Herdr und Rex stehen",
+          "zeile": 100,
+          "linktext": "Petrashs Ablauf"
+        },
+        {
+          "datei": "Praxisreview-Vorabbericht.md",
+          "abschnitt": "X",
+          "zeile": 33,
+          "linktext": "Peter Petrashs Herdr-Ablauf"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
+          "zeile": 153,
+          "linktext": "Peter Petrashs Herdr-Ablauf"
+        }
+      ],
+      "vorläufigeRollen": [
+        "Positivbeispiel für b)"
+      ]
+    },
+    {
+      "titel": "X-Beitrag",
+      "url": "https://x.com/toricosha/status/2088629937645437270",
+      "plattform": "X",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "X · Wie Designer:innen Werkzeuge zusammenstellen",
+          "zeile": 63,
+          "linktext": "X-Beitrag"
+        }
+      ]
+    },
+    {
+      "titel": "X-Interview",
+      "url": "https://x.com/designerfund/status/2087557332054032414",
+      "plattform": "X",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "X · Wie Designer:innen Werkzeuge zusammenstellen",
+          "zeile": 60,
+          "linktext": "X-Interview"
+        }
+      ]
+    },
+    {
+      "titel": "Instagram-Reel",
+      "url": "https://www.instagram.com/femkedotdesign/reel/DgamjuMvEEG",
+      "plattform": "Instagram",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "Instagram · Sichtbare Arbeit an Stil, Motion und Interfaces",
+          "zeile": 44,
+          "linktext": "Instagram-Reel"
+        },
+        {
+          "datei": "Praxisreview-Vorabbericht.md",
+          "abschnitt": "Instagram",
+          "zeile": 48,
+          "linktext": "Femkes Review-Notiz in Replit"
+        }
+      ],
+      "vorläufigeRollen": [
+        "Ressourcen"
+      ]
+    },
+    {
+      "titel": "Instagram-Reel",
+      "url": "https://www.instagram.com/imjesseshow/reel/DfpO55xFGKY",
+      "plattform": "Instagram",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "Instagram · Sichtbare Arbeit an Stil, Motion und Interfaces",
+          "zeile": 43,
+          "linktext": "Instagram-Reel"
+        },
+        {
+          "datei": "Praxisreview-Vorabbericht.md",
+          "abschnitt": "Instagram",
+          "zeile": 48,
+          "linktext": "Jesse Showalter · Framer"
+        }
+      ],
+      "vorläufigeRollen": [
+        "Ressourcen"
+      ]
+    },
+    {
+      "titel": "Instagram-Reel",
+      "url": "https://www.instagram.com/janm_ux/reel/Dgfh61eurvG",
+      "plattform": "Instagram",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "Instagram · Sichtbare Arbeit an Stil, Motion und Interfaces",
+          "zeile": 42,
+          "linktext": "Instagram-Reel"
+        },
+        {
+          "datei": "Praxisreview-Vorabbericht.md",
+          "abschnitt": "Instagram",
+          "zeile": 47,
+          "linktext": "Jan Mráz · Tripo-Asset"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
+          "zeile": 156,
+          "linktext": "Jan Mráz · Tripo-Asset"
+        }
+      ],
+      "vorläufigeRollen": [
+        "In Claude Code integrierbare 3D-Ressource"
+      ]
+    },
+    {
+      "titel": "Instagram-Reel",
+      "url": "https://www.instagram.com/keanu.visuals/reel/DgkFFdPx3VA",
+      "plattform": "Instagram",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "Instagram · Sichtbare Arbeit an Stil, Motion und Interfaces",
+          "zeile": 45,
+          "linktext": "Instagram-Reel"
+        }
+      ]
+    },
+    {
+      "titel": "Instagram-Reel",
+      "url": "https://www.instagram.com/marina_uiux/reel/Df23h5qIJbM",
+      "plattform": "Instagram",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "Instagram · Sichtbare Arbeit an Stil, Motion und Interfaces",
+          "zeile": 39,
+          "linktext": "Instagram-Reel"
+        },
+        {
+          "datei": "Praxisreview-Vorabbericht.md",
+          "abschnitt": "Instagram",
+          "zeile": 45,
+          "linktext": "Marina Budarina · Higgsfield und Website"
+        }
+      ],
+      "vorläufigeRollen": [
+        "Ressourcendemos oder Eingabeschritt für a)"
+      ]
+    },
+    {
+      "titel": "Instagram-Reel",
+      "url": "https://www.instagram.com/marina_uiux/reel/DfhPUKOIPUR",
+      "plattform": "Instagram",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "Instagram · Sichtbare Arbeit an Stil, Motion und Interfaces",
+          "zeile": 38,
+          "linktext": "Instagram-Reel"
+        }
+      ]
+    },
+    {
+      "titel": "Instagram-Reel",
+      "url": "https://www.instagram.com/marina_uiux/reel/DgSQEmYIDI4",
+      "plattform": "Instagram",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "Instagram · Sichtbare Arbeit an Stil, Motion und Interfaces",
+          "zeile": 40,
+          "linktext": "Instagram-Reel"
+        },
+        {
+          "datei": "Praxisreview-Vorabbericht.md",
+          "abschnitt": "Instagram",
+          "zeile": 45,
+          "linktext": "Dreamina und CapCut"
+        }
+      ],
+      "vorläufigeRollen": [
+        "Ressourcendemos oder Eingabeschritt für a)"
+      ]
+    },
+    {
+      "titel": "Instagram-Reel",
+      "url": "https://www.instagram.com/marina_uiux/reel/DgZ_2w1o5Me",
+      "plattform": "Instagram",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "Instagram · Sichtbare Arbeit an Stil, Motion und Interfaces",
+          "zeile": 41,
+          "linktext": "Instagram-Reel"
+        },
+        {
+          "datei": "Praxisreview-Vorabbericht.md",
+          "abschnitt": "Instagram",
+          "zeile": 46,
+          "linktext": "Marina Budarina · Weave aus Figma Design"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
+          "zeile": 155,
+          "linktext": "Marina Budarina · Weave aus Figma"
+        }
+      ],
+      "vorläufigeRollen": [
+        "Echte Integrationsoption"
+      ]
+    },
+    {
+      "titel": "Instagram-Reel",
+      "url": "https://www.instagram.com/punitchawlaofficial/reel/DghyWLhTNFB",
+      "plattform": "Instagram",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "Instagram · Sichtbare Arbeit an Stil, Motion und Interfaces",
+          "zeile": 46,
+          "linktext": "Instagram-Reel"
+        },
+        {
+          "datei": "Praxisreview-Vorabbericht.md",
+          "abschnitt": "Instagram",
+          "zeile": 49,
+          "linktext": "Punit Chawla · Figma-Canvas im Gespräch"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
+          "zeile": 155,
+          "linktext": "Punit Chawla · Figma-Canvas im Gespräch"
+        }
+      ],
+      "vorläufigeRollen": [
+        "Visueller Einstiegspunkt"
+      ]
+    },
+    {
+      "titel": "Code-Prototypen im Designteam",
+      "url": "https://www.reddit.com/r/UXDesign/comments/1w07p57/designers_who_are_building_directly_in_code_now",
+      "plattform": "Reddit",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxis und Community",
+          "zeile": 78,
+          "linktext": "Code-Prototypen im Designteam"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Stimmungsbild auf X, Reddit und YouTube",
+          "zeile": 95,
+          "linktext": "Diskussion"
+        }
+      ]
+    },
+    {
+      "titel": "Gegenstimmen",
+      "url": "https://www.reddit.com/r/UXResearch/comments/1xmr0zj/ai_summarizes_my_research_interviews_in_seconds_i",
+      "plattform": "Reddit",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "Reddit · Was beim Anwenden hilft und wo es hakt",
+          "zeile": 70,
+          "linktext": "Gegenstimmen"
+        }
+      ]
+    },
+    {
+      "titel": "Grained auf Reddit",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1xphb90/everyone_builds_software_with_claude_code_i",
+      "plattform": "Reddit",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxis und Community",
+          "zeile": 76,
+          "linktext": "Grained auf Reddit"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Stimmungsbild auf X, Reddit und YouTube",
+          "zeile": 93,
+          "linktext": "Reddit"
+        }
+      ]
+    },
+    {
+      "titel": "Kaffeemühlengehäuse",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1xzq8gu/claude_code_designed_a_3d_printed_case_for_my",
+      "plattform": "Reddit",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "Reddit · Was beim Anwenden hilft und wo es hakt",
+          "zeile": 74,
+          "linktext": "Kaffeemühlengehäuse"
+        },
+        {
+          "datei": "Praxisreview-Vorabbericht.md",
+          "abschnitt": "Reddit",
+          "zeile": 56,
+          "linktext": "OpenSCAD-Kaffeemühlengehäuse"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
+          "zeile": 157,
+          "linktext": "OpenSCAD-Kaffeemühlengehäuse"
+        }
+      ],
+      "vorläufigeRollen": [
+        "Ressource für parametrisierbares CAD"
+      ]
+    },
+    {
+      "titel": "Originalpost",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1wswg22/i_built_an_opensource_claude_code_skill_that",
+      "plattform": "Reddit",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "Reddit · Was beim Anwenden hilft und wo es hakt",
+          "zeile": 75,
+          "linktext": "Originalpost"
+        },
+        {
+          "datei": "Praxisreview-Vorabbericht.md",
+          "abschnitt": "Reddit",
+          "zeile": 57,
+          "linktext": "Actova-Praxisbericht"
+        }
+      ],
+      "vorläufigeRollen": [
+        "Kandidat für den späteren Produktfilm-Fall"
+      ]
+    },
+    {
+      "titel": "Originalpost",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1wug6s8/im_a_designer_who_cant_code_heres_the_claude_code",
+      "plattform": "Reddit",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "Reddit · Was beim Anwenden hilft und wo es hakt",
+          "zeile": 69,
+          "linktext": "Originalpost"
+        },
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "GitHub · Baupläne, Regeln und wiederverwendbare Belege / Wo Herdr und Rex stehen",
+          "zeile": 100,
+          "linktext": "Moralia"
+        }
+      ]
+    },
+    {
+      "titel": "r/IndustrialDesign",
+      "url": "https://www.reddit.com/r/IndustrialDesign/comments/1oy40us/lets_chit_chat_about_vizcom",
+      "plattform": "Reddit",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "Reddit · Was beim Anwenden hilft und wo es hakt",
+          "zeile": 73,
+          "linktext": "r/IndustrialDesign"
+        },
+        {
+          "datei": "Praxisreview-Vorabbericht.md",
+          "abschnitt": "Reddit",
+          "zeile": 55,
+          "linktext": "Vizcom im Industrial Design"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
+          "zeile": 157,
+          "linktext": "Vizcom im Industrial Design"
+        }
+      ],
+      "vorläufigeRollen": [
+        "Ressource für Visualisierung"
+      ]
+    },
+    {
+      "titel": "r/UXDesign",
+      "url": "https://www.reddit.com/r/UXDesign/comments/1ss4g2z/anyone_here_working_at_a_firm_that_has_adopted_ai",
+      "plattform": "Reddit",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "Reddit · Was beim Anwenden hilft und wo es hakt",
+          "zeile": 76,
+          "linktext": "r/UXDesign"
+        }
+      ]
+    },
+    {
+      "titel": "r/UXDesign",
+      "url": "https://www.reddit.com/r/UXDesign/comments/1x9q5ic/how_is_it_going_for_designers_actually_using_ai",
+      "plattform": "Reddit",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "Reddit · Was beim Anwenden hilft und wo es hakt",
+          "zeile": 72,
+          "linktext": "r/UXDesign"
+        }
+      ]
+    },
+    {
+      "titel": "r/UXDesign",
+      "url": "https://www.reddit.com/r/UXDesign/comments/1y8ieak/handoff_of_vibe_coded_prototypes",
+      "plattform": "Reddit",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "Reddit · Was beim Anwenden hilft und wo es hakt",
+          "zeile": 71,
+          "linktext": "r/UXDesign"
+        }
+      ]
+    },
+    {
+      "titel": "Reddit-Bericht",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1wrz8fu/i_cant_code_but_i_vibecoded_a_live_ai_party",
+      "plattform": "Reddit",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxis und Community",
+          "zeile": 75,
+          "linktext": "Reddit-Bericht"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Stimmungsbild auf X, Reddit und YouTube",
+          "zeile": 92,
+          "linktext": "Reddit"
+        }
+      ]
+    },
+    {
+      "titel": "Reddit-Diskussion",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1r748to/built_this_video_with_claude_remotion_figma_mcp",
+      "plattform": "Reddit",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxis und Community",
+          "zeile": 72,
+          "linktext": "Reddit-Diskussion"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Stimmungsbild auf X, Reddit und YouTube",
+          "zeile": 89,
+          "linktext": "Reddit"
+        }
+      ]
+    },
+    {
+      "titel": "Selbstbewegendes Schachbrett",
+      "url": "https://www.reddit.com/r/vibecoding/comments/1vekmep/i_used_claude_code_and_codex_to_build_a_physical",
+      "plattform": "Reddit",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxis und Community",
+          "zeile": 74,
+          "linktext": "Selbstbewegendes Schachbrett"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Stimmungsbild auf X, Reddit und YouTube",
+          "zeile": 91,
+          "linktext": "Selbstbericht"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Beispiele, die mehr Aufmerksamkeit verdienen",
+          "zeile": 144,
+          "linktext": "OpenSCAD-Praxisbericht"
+        }
+      ]
+    },
+    {
+      "titel": "Synthese-Thread",
+      "url": "https://www.reddit.com/r/UXResearch/comments/1vd7joq/do_you_use_ai_for_data_analysissynthesis_and_how",
+      "plattform": "Reddit",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "Reddit · Was beim Anwenden hilft und wo es hakt",
+          "zeile": 70,
+          "linktext": "Synthese-Thread"
+        }
+      ]
+    },
+    {
+      "titel": "USB-Displayständer",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1wye4ix/i_just_wanted_to_try_the_new_claude_code_mods_i",
+      "plattform": "Reddit",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "Reddit · Was beim Anwenden hilft und wo es hakt",
+          "zeile": 74,
+          "linktext": "USB-Displayständer"
+        }
+      ]
+    },
+    {
+      "titel": "AccessAbility",
+      "url": "https://ausstellung.hfg-gmuend.de/s-2323/projekte/accessability",
+      "plattform": "HfG",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
+          "zeile": 35,
+          "linktext": "AccessAbility"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "HfG-Portfolio und Modulbezug",
+          "zeile": 76,
+          "linktext": "Projekt"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Drei Übungen mit zweitem Durchlauf / C. Einen Griff am physischen Interface iterieren",
+          "zeile": 137,
+          "linktext": "HfG-Vorbild AccessAbility"
+        }
+      ]
+    },
+    {
+      "titel": "BEN",
+      "url": "https://portfolio.hfg-gmuend.de/w-2425/projekte/ben-better-evidence-news",
+      "plattform": "HfG",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
+          "zeile": 34,
+          "linktext": "BEN"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "HfG-Portfolio und Modulbezug",
+          "zeile": 75,
+          "linktext": "Projekt mit eingebettetem Canvas-Clip"
+        }
+      ]
+    },
+    {
+      "titel": "Bubblify",
+      "url": "https://ausstellung.hfg-gmuend.de/s-2626/projekte/bubblify",
+      "plattform": "HfG",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
+          "zeile": 40,
+          "linktext": "Bubblify"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "HfG-Portfolio und Modulbezug",
+          "zeile": 81,
+          "linktext": "Projekt und GIFs"
+        }
+      ]
+    },
+    {
+      "titel": "Der Engländer",
+      "url": "https://portfolio.hfg-gmuend.de/s-2525/projekte/der-englaender",
+      "plattform": "HfG",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Quellenblatt zu den Vorführfällen",
+          "zeile": 13,
+          "linktext": "Der Engländer"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
+          "zeile": 32,
+          "linktext": "Der Engländer"
+        }
+      ]
+    },
+    {
+      "titel": "Discord Redesign",
+      "url": "https://portfolio.hfg-gmuend.de/s-2222/projekte/discord-redesign",
+      "plattform": "HfG",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
+          "zeile": 33,
+          "linktext": "Discord Redesign"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "HfG-Portfolio und Modulbezug",
+          "zeile": 74,
+          "linktext": "Projekt"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Drei Übungen mit zweitem Durchlauf / A. Von Interviewbelegen zu einer testbaren Interaktion",
+          "zeile": 113,
+          "linktext": "HfG-Vorbild Discord Redesign"
+        }
+      ]
+    },
+    {
+      "titel": "Einsteins Theorie der Lichtteilchen",
+      "url": "https://portfolio.hfg-gmuend.de/s-2525/projekte/digitale-exponate",
+      "plattform": "HfG",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
+          "zeile": 38,
+          "linktext": "Einsteins Theorie der Lichtteilchen"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "HfG-Portfolio und Modulbezug",
+          "zeile": 79,
+          "linktext": "Projekt"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Beispiele, die mehr Aufmerksamkeit verdienen",
+          "zeile": 143,
+          "linktext": "Exponat der HfG"
+        }
+      ]
+    },
+    {
+      "titel": "EUREKA",
+      "url": "https://portfolio.hfg-gmuend.de/s-2424/projekte/eureka",
+      "plattform": "HfG",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
+          "zeile": 30,
+          "linktext": "EUREKA"
+        }
+      ]
+    },
+    {
+      "titel": "Gier in Märchen",
+      "url": "https://portfolio.hfg-gmuend.de/s-2121/projekte/gier-in-maerchen-interaktiver-raumfilm",
+      "plattform": "HfG",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
+          "zeile": 37,
+          "linktext": "Gier in Märchen"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "HfG-Portfolio und Modulbezug",
+          "zeile": 78,
+          "linktext": "Projekt mit Trailer und Raumfilm"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Drei Übungen mit zweitem Durchlauf / B. Einen Prototyp in einem kurzen Projektfilm erklären",
+          "zeile": 125,
+          "linktext": "HfG-Vorbild Gier in Märchen"
+        }
+      ]
+    },
+    {
+      "titel": "Harvest Share",
+      "url": "https://ausstellung.hfg-gmuend.de/s-2626/projekte/harvest-share",
+      "plattform": "HfG",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
+          "zeile": 28,
+          "linktext": "Harvest Share"
+        }
+      ]
+    },
+    {
+      "titel": "HfG Escape Room",
+      "url": "https://ausstellung.hfg-gmuend.de/w-2021/projekte/hfg-escape-room",
+      "plattform": "HfG",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
+          "zeile": 41,
+          "linktext": "HfG Escape Room"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "Sechs öffentliche HfG-Bezüge",
+          "zeile": 64,
+          "linktext": "Projekt"
+        }
+      ]
+    },
+    {
+      "titel": "Interaktive Installation",
+      "url": "https://ausstellung.hfg-gmuend.de/s-2121/projekte/interaktive-installation",
+      "plattform": "HfG",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
+          "zeile": 42,
+          "linktext": "Interaktive Installation"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "Sechs öffentliche HfG-Bezüge",
+          "zeile": 66,
+          "linktext": "Projekt"
+        }
+      ]
+    },
+    {
+      "titel": "Likegeil",
+      "url": "https://ausstellung.hfg-gmuend.de/s-2121/projekte/likegeil",
+      "plattform": "HfG",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
+          "zeile": 44,
+          "linktext": "Likegeil"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "Sechs öffentliche HfG-Bezüge",
+          "zeile": 68,
+          "linktext": "Projekt"
+        }
+      ]
+    },
+    {
+      "titel": "Lou",
+      "url": "https://portfolio.hfg-gmuend.de/w-2324/projekte/lou",
+      "plattform": "HfG",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
+          "zeile": 29,
+          "linktext": "Lou"
+        }
+      ]
+    },
+    {
+      "titel": "LYS",
+      "url": "https://ausstellung.hfg-gmuend.de/w-2425/projekte/lys-interactions-shaped-around-you",
+      "plattform": "HfG",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
+          "zeile": 43,
+          "linktext": "LYS"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "Sechs öffentliche HfG-Bezüge",
+          "zeile": 67,
+          "linktext": "Projekt"
+        }
+      ]
+    },
+    {
+      "titel": "MemoryScapes im Ausstellungsarchiv",
+      "url": "https://ausstellung.hfg-gmuend.de/w-2324/projekte/memoryscapes",
+      "plattform": "HfG",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
+          "zeile": 39,
+          "linktext": "MemoryScapes im Ausstellungsarchiv"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "Sechs öffentliche HfG-Bezüge",
+          "zeile": 65,
+          "linktext": "Ausstellungsarchiv"
+        }
+      ]
+    },
+    {
+      "titel": "MIO",
+      "url": "https://portfolio.hfg-gmuend.de/s-2626/projekte/coffee-vending-machine",
+      "plattform": "HfG",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
+          "zeile": 36,
+          "linktext": "MIO"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "HfG-Portfolio und Modulbezug",
+          "zeile": 77,
+          "linktext": "Projekt"
+        }
+      ]
+    },
+    {
+      "titel": "Modul Technologien, S. 30",
+      "url": "https://www.hfg-gmuend.de/assets/downloads/Bachelor/liste-ig-hfg-moduldatenba.pdf#page=30",
+      "plattform": "HfG",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
+          "zeile": 25,
+          "linktext": "Modul Technologien, S. 30"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "HfG-Portfolio und Modulbezug",
+          "zeile": 70,
+          "linktext": "Modul Technologien, S. 30"
+        }
+      ]
+    },
+    {
+      "titel": "Orbis.ai",
+      "url": "https://portfolio.hfg-gmuend.de/w-2526/projekte/orbis",
+      "plattform": "HfG",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
+          "zeile": 31,
+          "linktext": "Orbis.ai"
+        }
+      ]
+    },
+    {
+      "titel": "OrderUP",
+      "url": "https://portfolio.hfg-gmuend.de/s-2424/projekte/orderup-digitales-bestellinterface-fuer-restaurants",
+      "plattform": "HfG",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Quellenblatt zu den Vorführfällen",
+          "zeile": 11,
+          "linktext": "OrderUP"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
+          "zeile": 27,
+          "linktext": "OrderUP"
+        }
+      ]
+    },
+    {
+      "titel": "Portfolio-Eintrag",
+      "url": "https://portfolio.hfg-gmuend.de/w-2324/projekte/memoryscapes",
+      "plattform": "HfG",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
+          "zeile": 39,
+          "linktext": "Portfolio-Eintrag"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Konsequenz für die drei Fälle",
+          "zeile": 90,
+          "linktext": "MemoryScapes"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "HfG-Portfolio und Modulbezug",
+          "zeile": 80,
+          "linktext": "Projekt"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Beispiele, die mehr Aufmerksamkeit verdienen",
+          "zeile": 144,
+          "linktext": "MemoryScapes"
+        }
+      ]
+    },
+    {
+      "titel": "Portfoliofilter für IG4",
+      "url": "https://portfolio.hfg-gmuend.de/projekte/studiengang:ig/semesterjahr:4",
+      "plattform": "HfG",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
+          "zeile": 24,
+          "linktext": "Portfoliofilter für IG4"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "HfG-Portfolio und Modulbezug",
+          "zeile": 70,
+          "linktext": "Semesterfilter"
+        }
+      ]
+    },
+    {
+      "titel": "Programmschaubild",
+      "url": "https://ausstellung.hfg-gmuend.de/media/pages/semesters/s-2121/projects/interaktive-installation/9b1919a74b-1790759152/flowchart-730x.jpg",
+      "plattform": "HfG",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
+          "zeile": 42,
+          "linktext": "Programmschaubild"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "Sechs öffentliche HfG-Bezüge",
+          "zeile": 66,
+          "linktext": "Programmschaubild"
+        }
+      ]
+    },
+    {
+      "titel": "Reizüberflutung / Stimera",
+      "url": "https://portfolio.hfg-gmuend.de/s-2424/projekte/reizueberflutung",
+      "plattform": "HfG",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
+          "zeile": 45,
+          "linktext": "Reizüberflutung / Stimera"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "Sechs öffentliche HfG-Bezüge",
+          "zeile": 69,
+          "linktext": "Projekt"
+        }
+      ]
+    },
+    {
+      "titel": "Sommersemester 2026, IG4",
+      "url": "https://ausstellung.hfg-gmuend.de/s-2626/projekte/semester:ig4",
+      "plattform": "HfG",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
+          "zeile": 24,
+          "linktext": "Sommersemester 2026, IG4"
+        }
+      ]
+    },
+    {
+      "titel": "Studien- und Prüfungsordnung, S. 21",
+      "url": "https://www.hfg-gmuend.de/assets/downloads/Bachelor/stupo_ba_2026.09.30.pdf#page=21",
+      "plattform": "HfG",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
+          "zeile": 25,
+          "linktext": "Studien- und Prüfungsordnung, S. 21"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "HfG-Portfolio und Modulbezug",
+          "zeile": 70,
+          "linktext": "Studien- und Prüfungsordnung, S. 21"
+        }
+      ]
+    },
+    {
+      "titel": "Versuchsaufbau",
+      "url": "https://portfolio.hfg-gmuend.de/media/pages/semesters/s-2626/projects/coffee-vending-machine/af8d83d9de-1790759151/usertest-400x300.jpg",
+      "plattform": "HfG",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
+          "zeile": 36,
+          "linktext": "Versuchsaufbau"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "HfG-Portfolio und Modulbezug",
+          "zeile": 77,
+          "linktext": "Versuchsaufbau"
+        }
+      ]
+    },
+    {
+      "titel": "Willpower",
+      "url": "https://ausstellung.hfg-gmuend.de/s-2626/projekte/will",
+      "plattform": "HfG",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Quellenblatt zu den Vorführfällen",
+          "zeile": 11,
+          "linktext": "Willpower"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
+          "zeile": 26,
+          "linktext": "Willpower"
+        }
+      ]
+    },
+    {
+      "titel": "Controller-Funktion",
+      "url": "https://www.youtube-nocookie.com/embed/V0bAMFFSkZ8",
+      "plattform": "Video",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
+          "zeile": 35,
+          "linktext": "Controller-Funktion"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "HfG-Portfolio und Modulbezug",
+          "zeile": 76,
+          "linktext": "Controller-Funktion"
+        }
+      ]
+    },
+    {
+      "titel": "Finalvideo",
+      "url": "https://www.youtube.com/watch?v=5k8wO-C0J2c",
+      "plattform": "Video",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
+          "zeile": 39,
+          "linktext": "Finalvideo"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "Sechs öffentliche HfG-Bezüge",
+          "zeile": 65,
+          "linktext": "Finalvideo"
+        }
+      ]
+    },
+    {
+      "titel": "Gastwirtschaften-Kapitel",
+      "url": "https://vimeo.com/1101860894",
+      "plattform": "Video",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
+          "zeile": 32,
+          "linktext": "Gastwirtschaften-Kapitel"
+        }
+      ]
+    },
+    {
+      "titel": "Hirokazu Yokohara: Blender-Szene mit KI",
+      "url": "https://www.youtube.com/watch?v=kCuoHpv-uZY",
+      "plattform": "Video",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxis und Community",
+          "zeile": 80,
+          "linktext": "Hirokazu Yokohara: Blender-Szene mit KI"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "YouTube",
+          "zeile": 22,
+          "linktext": "Hirokazu Yokohara · Creating a high-quality Blender scene with AI"
+        }
+      ]
+    },
+    {
+      "titel": "Kapellen-Kapitel",
+      "url": "https://vimeo.com/1101860807",
+      "plattform": "Video",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
+          "zeile": 32,
+          "linktext": "Kapellen-Kapitel"
+        }
+      ]
+    },
+    {
+      "titel": "Making-of",
+      "url": "https://www.youtube-nocookie.com/embed/iFF61eQsLzs",
+      "plattform": "Video",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
+          "zeile": 39,
+          "linktext": "Making-of"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "HfG-Portfolio und Modulbezug",
+          "zeile": 80,
+          "linktext": "Making-of"
+        }
+      ]
+    },
+    {
+      "titel": "Max/MSP-Patches, Demo",
+      "url": "https://www.youtube.com/watch?v=ocUqYyPnfG4",
+      "plattform": "Video",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxis und Community",
+          "zeile": 77,
+          "linktext": "Max/MSP-Patches, Demo"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Stimmungsbild auf X, Reddit und YouTube",
+          "zeile": 94,
+          "linktext": "Demo"
+        }
+      ]
+    },
+    {
+      "titel": "Prototypclip",
+      "url": "https://player.vimeo.com/video/1056130148",
+      "plattform": "Video",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
+          "zeile": 43,
+          "linktext": "Prototypclip"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "Sechs öffentliche HfG-Bezüge",
+          "zeile": 67,
+          "linktext": "Prototypclip"
+        }
+      ]
+    },
+    {
+      "titel": "Punit Chawla: AI Slop to Great UX/UI in One Click",
+      "url": "https://www.youtube.com/watch?v=7CroxC7TW_M",
+      "plattform": "Video",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxis und Community",
+          "zeile": 81,
+          "linktext": "Punit Chawla: AI Slop to Great UX/UI in One Click"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "YouTube",
+          "zeile": 23,
+          "linktext": "Punit Chawla · AI Slop to Great UX/UI in One Click"
+        }
+      ]
+    },
+    {
+      "titel": "Punit Chawla: Claude Motion und Figma",
+      "url": "https://www.youtube.com/watch?v=Kjp9GYYihVA",
+      "plattform": "Video",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxis und Community",
+          "zeile": 73,
+          "linktext": "Punit Chawla: Claude Motion und Figma"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Stimmungsbild auf X, Reddit und YouTube",
+          "zeile": 90,
+          "linktext": "YouTube"
+        }
+      ]
+    },
+    {
+      "titel": "Videodemo",
+      "url": "https://player.vimeo.com/video/510859071",
+      "plattform": "Video",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
+          "zeile": 41,
+          "linktext": "Videodemo"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "Sechs öffentliche HfG-Bezüge",
+          "zeile": 64,
+          "linktext": "Videodemo"
+        }
+      ]
+    },
+    {
+      "titel": "Videodemo",
+      "url": "https://www.youtube-nocookie.com/embed/3GA38q30Jwc",
+      "plattform": "Video",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
+          "zeile": 33,
+          "linktext": "Videodemo"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "HfG-Portfolio und Modulbezug",
+          "zeile": 74,
+          "linktext": "Videodemo"
+        }
+      ]
+    },
+    {
+      "titel": "Videoeinbettung",
+      "url": "https://www.youtube-nocookie.com/embed/vSLJ3ms7CPs",
+      "plattform": "Video",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
+          "zeile": 38,
+          "linktext": "Videoeinbettung"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "HfG-Portfolio und Modulbezug",
+          "zeile": 79,
+          "linktext": "Videoeinbettung"
+        }
+      ]
+    },
+    {
+      "titel": "Vollständige Demo",
+      "url": "https://www.youtube.com/watch?t=2265&v=aVDAhJ3PtLg",
+      "plattform": "Video",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "X · Wie Designer:innen Werkzeuge zusammenstellen",
+          "zeile": 59,
+          "linktext": "Vollständige Demo"
+        }
+      ]
+    },
+    {
+      "titel": "YouTube-Video",
+      "url": "https://www.youtube.com/watch?v=6AnBGinCgA4",
+      "plattform": "Video",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxis und Community",
+          "zeile": 76,
+          "linktext": "YouTube-Video"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Stimmungsbild auf X, Reddit und YouTube",
+          "zeile": 93,
+          "linktext": "YouTube"
+        }
+      ]
+    },
+    {
+      "titel": "Zweiter Verlauf",
+      "url": "https://player.vimeo.com/video/572087698",
+      "plattform": "Video",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
+          "zeile": 44,
+          "linktext": "Zweiter Verlauf"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "Sechs öffentliche HfG-Bezüge",
+          "zeile": 68,
+          "linktext": "Zweiter Verlauf"
+        }
+      ]
+    },
+    {
+      "titel": "Activepieces",
+      "url": "https://www.activepieces.com/",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 122,
+          "linktext": "Activepieces"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Orchestrierung und MCP",
+          "zeile": 64,
+          "linktext": "Activepieces"
+        }
+      ]
+    },
+    {
+      "titel": "Admin-API",
+      "url": "https://nodered.org/docs/api/admin",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Orchestrierung und MCP",
+          "zeile": 66,
+          "linktext": "Admin-API"
+        }
+      ]
+    },
+    {
+      "titel": "Aesthetic Taste and Its Limits, UC Berkeley",
+      "url": "https://www.ischool.berkeley.edu/programs/mims/projects/2026/aesthetic-taste-and-its-limits-breakdowns-prompt-mediated-design-user",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Methoden, Forschung und Kritik",
+          "zeile": 59,
+          "linktext": "Aesthetic Taste and Its Limits, UC Berkeley"
+        }
+      ]
+    },
+    {
+      "titel": "Agent Wikis",
+      "url": "https://agentwikis.com/",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Methoden, Forschung und Kritik",
+          "zeile": 62,
+          "linktext": "Agent Wikis"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Gestaltungswerkzeuge",
+          "zeile": 51,
+          "linktext": "Agent Wikis"
+        }
+      ]
+    },
+    {
+      "titel": "Agenten-Plugins",
+      "url": "https://docs.apify.com/agents/plugins",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 126,
+          "linktext": "Agenten-Plugins"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Orchestrierung und MCP",
+          "zeile": 68,
+          "linktext": "Plugins"
+        }
+      ]
+    },
+    {
+      "titel": "Agenten-Plugins",
+      "url": "https://docs.composio.dev/docs/agent-plugins",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 127,
+          "linktext": "Agenten-Plugins"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Orchestrierung und MCP",
+          "zeile": 69,
+          "linktext": "Plugins"
+        }
+      ]
+    },
+    {
+      "titel": "Agenten-Quickstart",
+      "url": "https://kestra.io/docs/claude-code-quickstart",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 119,
+          "linktext": "Agenten-Quickstart"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Orchestrierung und MCP",
+          "zeile": 61,
+          "linktext": "Agenten-Quickstart"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "C · Eine Prüfung oder Ausgabe beim nächsten Stand wiederholen",
+          "zeile": 49,
+          "linktext": "Kestra-Quickstart"
+        }
+      ]
+    },
+    {
+      "titel": "AI Kit",
+      "url": "https://motion.dev/ai-kit",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 103,
+          "linktext": "AI Kit"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Gestaltungswerkzeuge",
+          "zeile": 50,
+          "linktext": "AI Kit"
+        }
+      ]
+    },
+    {
+      "titel": "AI Party Wall, Projektdokumentation",
+      "url": "https://vania-novikau.me/ai-party-wall",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxis und Community",
+          "zeile": 75,
+          "linktext": "AI Party Wall, Projektdokumentation"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Stimmungsbild auf X, Reddit und YouTube",
+          "zeile": 92,
+          "linktext": "Projektdokumentation"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Beispiele, die mehr Aufmerksamkeit verdienen",
+          "zeile": 143,
+          "linktext": "AI Party Wall"
+        }
+      ]
+    },
+    {
+      "titel": "AlGhamdi, Interview-Synthese mit Claude Code",
+      "url": "https://doi.org/10.1177/16094069261462093",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Methoden, Forschung und Kritik",
+          "zeile": 58,
+          "linktext": "AlGhamdi, Interview-Synthese mit Claude Code"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Arbeitsliste nach Designphasen / Synthese und Problemdefinition",
+          "zeile": 35,
+          "linktext": "Studie"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Stimmungsbild auf X, Reddit und YouTube",
+          "zeile": 97,
+          "linktext": "Studie"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Beispiele, die mehr Aufmerksamkeit verdienen",
+          "zeile": 145,
+          "linktext": "Studie zur thematischen Analyse"
+        }
+      ]
+    },
+    {
+      "titel": "Anschlüsse",
+      "url": "https://docs.lottiefiles.com/en/creator-mcp/connect",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 108,
+          "linktext": "Anschlüsse"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Arbeitsliste nach Designphasen / Prototyping",
+          "zeile": 50,
+          "linktext": "Anschlüsse"
+        }
+      ]
+    },
+    {
+      "titel": "Apify",
+      "url": "https://apify.com/",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 126,
+          "linktext": "Apify"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Orchestrierung und MCP",
+          "zeile": 68,
+          "linktext": "Apify"
+        }
+      ]
+    },
+    {
+      "titel": "Bebilderter Bericht von Ishii",
+      "url": "https://note.com/toricosha/n/nf63b88356bdf",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "X · Wie Designer:innen Werkzeuge zusammenstellen",
+          "zeile": 63,
+          "linktext": "Bebilderter Bericht von Ishii"
+        }
+      ]
+    },
+    {
+      "titel": "Bild-zu-Video",
+      "url": "https://higgsfield.ai/ai-video",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "Urteil für die Stunde / Wie Higgsfield in die Auswahl passt",
+          "zeile": 21,
+          "linktext": "Bild-zu-Video"
+        }
+      ]
+    },
+    {
+      "titel": "Bitnoise",
+      "url": "https://bitnoise.pl/insights/rebuilding-bitnoise-webiste-with-claude-code-and-figma-mcp",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Quellenblatt zu den Vorführfällen",
+          "zeile": 11,
+          "linktext": "Bitnoise"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxis und Community",
+          "zeile": 68,
+          "linktext": "Bitnoise: Relaunch mit Claude Code und Figma MCP"
+        }
+      ]
+    },
+    {
+      "titel": "Canvas",
+      "url": "https://kestra.io/docs/ui/flows",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Orchestrierung und MCP",
+          "zeile": 61,
+          "linktext": "Canvas"
+        }
+      ]
+    },
+    {
+      "titel": "City Importer",
+      "url": "https://conceptstudio3d.gumroad.com/l/concept-studio-osm",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxis und Community",
+          "zeile": 85,
+          "linktext": "City Importer"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "X und Profilsuche",
+          "zeile": 36,
+          "linktext": "City Importer"
+        }
+      ]
+    },
+    {
+      "titel": "CLI-Workflows",
+      "url": "https://docs.composio.dev/docs/cli/workflows",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Orchestrierung und MCP",
+          "zeile": 69,
+          "linktext": "CLI-Workflows"
+        }
+      ]
+    },
+    {
+      "titel": "Client-Beispiele",
+      "url": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server/mcp-client-examples",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Orchestrierung und MCP",
+          "zeile": 67,
+          "linktext": "Client-Beispiele"
+        }
+      ]
+    },
+    {
+      "titel": "Codex MCP",
+      "url": "https://developers.openai.com/codex/mcp",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 120,
+          "linktext": "Codex MCP"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "A · Einen vorhandenen Entwurf gezielt prüfen und ändern",
+          "zeile": 23,
+          "linktext": "Offizielle Codex-Dokumentation zu MCP"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Wann Herdr, Kestra oder Windmill den Aufwand rechtfertigen",
+          "zeile": 154,
+          "linktext": "Codex MCP"
+        }
+      ]
+    },
+    {
+      "titel": "Collective Brain Skills",
+      "url": "https://collectivebrain.de/en/skills",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Methoden, Forschung und Kritik",
+          "zeile": 52,
+          "linktext": "Collective Brain Skills"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Gestaltungswerkzeuge",
+          "zeile": 52,
+          "linktext": "Collective Brain"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Collective Brain und verwandte Sammlungen",
+          "zeile": 14,
+          "linktext": "Katalog"
+        }
+      ]
+    },
+    {
+      "titel": "Composio",
+      "url": "https://composio.dev/",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 127,
+          "linktext": "Composio"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Orchestrierung und MCP",
+          "zeile": 69,
+          "linktext": "Composio"
+        }
+      ]
+    },
+    {
+      "titel": "Connect",
+      "url": "https://docs.composio.dev/docs/composio-connect",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 127,
+          "linktext": "Connect"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Orchestrierung und MCP",
+          "zeile": 69,
+          "linktext": "Connect"
+        }
+      ]
+    },
+    {
+      "titel": "Core Nodes",
+      "url": "https://nodered.org/docs/user-guide/nodes",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Orchestrierung und MCP",
+          "zeile": 66,
+          "linktext": "Core Nodes"
+        }
+      ]
+    },
+    {
+      "titel": "Dateien",
+      "url": "https://kestra.io/docs/scripts/input-output-files",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Orchestrierung und MCP",
+          "zeile": 61,
+          "linktext": "Dateien"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "C · Eine Prüfung oder Ausgabe beim nächsten Stand wiederholen",
+          "zeile": 54,
+          "linktext": "Kestra-Dateiausgabe"
+        }
+      ]
+    },
+    {
+      "titel": "Design Handoff Spec",
+      "url": "https://collectivebrain.de/en/skills/design-design-handoff",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Methoden, Forschung und Kritik",
+          "zeile": 52,
+          "linktext": "Design Handoff Spec"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Arbeitsliste nach Designphasen / Übergabe und Präsentation",
+          "zeile": 65,
+          "linktext": "Design Handoff Spec"
+        }
+      ]
+    },
+    {
+      "titel": "Design-to-Code",
+      "url": "https://developers.figma.com/docs/figma-mcp-server/tools-and-prompts#design-to-code",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 96,
+          "linktext": "Design-to-Code"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Arbeitsliste nach Designphasen / Prototyping",
+          "zeile": 49,
+          "linktext": "Figma Design-to-Code"
+        }
+      ]
+    },
+    {
+      "titel": "Designing with AI",
+      "url": "https://www.raphaeld.tech/designing-with-ai",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "Entlang des Produktlebenszyklus",
+          "zeile": 109,
+          "linktext": "Designing with AI"
+        }
+      ]
+    },
+    {
+      "titel": "Detektor",
+      "url": "https://impeccable.style/docs/detector",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Gestaltungswerkzeuge",
+          "zeile": 48,
+          "linktext": "Detektor"
+        }
+      ]
+    },
+    {
+      "titel": "Dify",
+      "url": "https://dify.ai/de",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 123,
+          "linktext": "Dify"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Orchestrierung und MCP",
+          "zeile": 65,
+          "linktext": "Dify"
+        }
+      ]
+    },
+    {
+      "titel": "Double Diamond des Design Council",
+      "url": "https://www.designcouncil.org.uk/resources/framework-for-innovation",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Methoden, Forschung und Kritik",
+          "zeile": 51,
+          "linktext": "Double Diamond des Design Council"
+        }
+      ]
+    },
+    {
+      "titel": "Education und Kontingente",
+      "url": "https://developers.figma.com/docs/figma-mcp-server/plans-access-and-permissions",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 96,
+          "linktext": "Education und Kontingente"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Arbeitsliste nach Designphasen / Entwurf",
+          "zeile": 42,
+          "linktext": "Education und Kontingente"
+        }
+      ]
+    },
+    {
+      "titel": "Einrichtung",
+      "url": "https://motion.dev/docs/ai-kit-install",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Gestaltungswerkzeuge",
+          "zeile": 50,
+          "linktext": "Einrichtung"
+        }
+      ]
+    },
+    {
+      "titel": "Figma MCP",
+      "url": "https://developers.figma.com/docs/figma-mcp-server",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Quellenblatt zu den Vorführfällen",
+          "zeile": 12,
+          "linktext": "Figma MCP"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 96,
+          "linktext": "Figma MCP"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "GitHub und Agenten-Stacks / Zwei enger zugeschnittene Alternativen für IG",
+          "zeile": 82,
+          "linktext": "Figma MCP"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "A · Einen vorhandenen Entwurf gezielt prüfen und ändern",
+          "zeile": 29,
+          "linktext": "Figma MCP"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Arbeitsliste nach Designphasen / Entwurf",
+          "zeile": 42,
+          "linktext": "Figma MCP"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Arbeitsliste nach Designphasen / Übergabe und Präsentation",
+          "zeile": 65,
+          "linktext": "Figma MCP"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Wann Herdr, Kestra oder Windmill den Aufwand rechtfertigen",
+          "zeile": 151,
+          "linktext": "Figma MCP"
+        }
+      ]
+    },
+    {
+      "titel": "Figma-Plugin",
+      "url": "https://higgsfield.ai/plugins/figma",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "Urteil für die Stunde / Wie Higgsfield in die Auswahl passt",
+          "zeile": 21,
+          "linktext": "Figma-Plugin"
+        }
+      ]
+    },
+    {
+      "titel": "Figma-Prototyp",
+      "url": "https://www.figma.com/proto/eDfioSCPk69clkMftWNCuq/BEN-App?node-id=1620-30425&page-id=1620%3A28444&starting-point-node-id=1620%3A30463",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / HfG-Kontext und Projektbelege",
+          "zeile": 34,
+          "linktext": "Figma-Prototyp"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "HfG-Portfolio und Modulbezug",
+          "zeile": 75,
+          "linktext": "Figma-Prototyp"
+        }
+      ]
+    },
+    {
+      "titel": "Figma-Workflows für Produktdesign",
+      "url": "https://www.figma.com/resource-library/claude-skills-for-product-designers",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Agenten-Stacks und Designkritik",
+          "zeile": 140,
+          "linktext": "Figma-Workflows für Produktdesign"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "GitHub und Agenten-Stacks / Zwei enger zugeschnittene Alternativen für IG",
+          "zeile": 82,
+          "linktext": "Figma-Workflows für Produktdesign"
+        }
+      ]
+    },
+    {
+      "titel": "Firecrawl MCP",
+      "url": "https://docs.firecrawl.dev/mcp-server",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 97,
+          "linktext": "Firecrawl MCP"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Arbeitsliste nach Designphasen / Recherche",
+          "zeile": 29,
+          "linktext": "MCP-Dokumentation"
+        }
+      ]
+    },
+    {
+      "titel": "Framer MCP",
+      "url": "https://www.framer.com/mcp",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Praxisreview-Vorabbericht.md",
+          "abschnitt": "Instagram",
+          "zeile": 48,
+          "linktext": "Framer MCP"
+        }
+      ],
+      "vorläufigeRollen": [
+        "Ressourcen"
+      ]
+    },
+    {
+      "titel": "Fu et al., Usefulness and Novelty",
+      "url": "https://doi.org/10.1145/3772318.3791329",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Methoden, Forschung und Kritik",
+          "zeile": 61,
+          "linktext": "Fu et al., Usefulness and Novelty"
+        }
+      ]
+    },
+    {
+      "titel": "Git Worktrees",
+      "url": "https://git-scm.com/docs/git-worktree",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "B · Zwei Teilaufgaben gleichzeitig voranbringen",
+          "zeile": 41,
+          "linktext": "Git Worktrees"
+        }
+      ]
+    },
+    {
+      "titel": "Hallmark",
+      "url": "https://www.usehallmark.com/",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 98,
+          "linktext": "Hallmark"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Gestaltungswerkzeuge",
+          "zeile": 47,
+          "linktext": "Hallmark"
+        }
+      ]
+    },
+    {
+      "titel": "Herdr",
+      "url": "https://herdr.dev/tui/docs/agents",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Quellenblatt zu den Vorführfällen",
+          "zeile": 14,
+          "linktext": "Herdr"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 118,
+          "linktext": "Herdr TUI Agents"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Wann Herdr, Kestra oder Windmill den Aufwand rechtfertigen",
+          "zeile": 152,
+          "linktext": "Herdr Agents"
+        }
+      ]
+    },
+    {
+      "titel": "Herdr Core",
+      "url": "https://herdr.dev/core",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 118,
+          "linktext": "Herdr Core"
+        },
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "GitHub · Baupläne, Regeln und wiederverwendbare Belege / Wo Herdr und Rex stehen",
+          "zeile": 100,
+          "linktext": "Herdr Core"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "B · Zwei Teilaufgaben gleichzeitig voranbringen",
+          "zeile": 36,
+          "linktext": "Herdr Core"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "B · Zwei Teilaufgaben gleichzeitig voranbringen",
+          "zeile": 40,
+          "linktext": "Herdr Core"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "B · Zwei Teilaufgaben gleichzeitig voranbringen",
+          "zeile": 42,
+          "linktext": "Herdr Core"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "B · Zwei Teilaufgaben gleichzeitig voranbringen",
+          "zeile": 43,
+          "linktext": "Herdr Core"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "B · Zwei Teilaufgaben gleichzeitig voranbringen",
+          "zeile": 45,
+          "linktext": "Herdr Core"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "Was „Software Factory“ für Design beitragen kann",
+          "zeile": 75,
+          "linktext": "Herdr Core"
+        }
+      ]
+    },
+    {
+      "titel": "Herdr TUI Agent Automation",
+      "url": "https://herdr.dev/tui/docs/agent-automation",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "B · Zwei Teilaufgaben gleichzeitig voranbringen",
+          "zeile": 36,
+          "linktext": "Herdr TUI Agent Automation"
+        }
+      ]
+    },
+    {
+      "titel": "Herdr-App auf Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50298436",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 118,
+          "linktext": "Herdr-App auf Hacker News"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "B · Zwei Teilaufgaben gleichzeitig voranbringen",
+          "zeile": 36,
+          "linktext": "Diskussion zum App-Start auf Hacker News"
+        }
+      ]
+    },
+    {
+      "titel": "HN-Diskussion zu parallelen Arbeitskopien",
+      "url": "https://news.ycombinator.com/item?id=44116872",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxis und Community",
+          "zeile": 90,
+          "linktext": "HN-Diskussion zu parallelen Arbeitskopien"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "Was „Software Factory“ für Design beitragen kann",
+          "zeile": 77,
+          "linktext": "HN-Praxisdiskussion"
+        }
+      ]
+    },
+    {
+      "titel": "Howard Laws",
+      "url": "https://howardlaws.design/rapid-prototyping-with-claude-code",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Quellenblatt zu den Vorführfällen",
+          "zeile": 12,
+          "linktext": "Howard Laws"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxis und Community",
+          "zeile": 71,
+          "linktext": "Howard Laws: Prototyping mit Claude Code"
+        }
+      ]
+    },
+    {
+      "titel": "Human-Block",
+      "url": "https://docs.sim.ai/workflows/blocks/human-in-the-loop",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 121,
+          "linktext": "Human-Block"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Orchestrierung und MCP",
+          "zeile": 62,
+          "linktext": "Human-Block"
+        }
+      ]
+    },
+    {
+      "titel": "HyperFrames",
+      "url": "https://hyperframes.heygen.com/guides/rendering",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Quellenblatt zu den Vorführfällen",
+          "zeile": 13,
+          "linktext": "HyperFrames"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 111,
+          "linktext": "Lokaler Render"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Konsequenz für die drei Fälle",
+          "zeile": 91,
+          "linktext": "HyperFrames"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Drei Übungen mit zweitem Durchlauf / B. Einen Prototyp in einem kurzen Projektfilm erklären",
+          "zeile": 125,
+          "linktext": "Rendering"
+        }
+      ]
+    },
+    {
+      "titel": "HyperFrames",
+      "url": "https://hyperframes.heygen.com/quickstart",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 111,
+          "linktext": "HyperFrames"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Arbeitsliste nach Designphasen / Übergabe und Präsentation",
+          "zeile": 66,
+          "linktext": "HyperFrames"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Wann Herdr, Kestra oder Windmill den Aufwand rechtfertigen",
+          "zeile": 151,
+          "linktext": "HyperFrames"
+        }
+      ]
+    },
+    {
+      "titel": "Impeccable",
+      "url": "https://impeccable.style/",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 98,
+          "linktext": "Impeccable"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Gestaltungswerkzeuge",
+          "zeile": 48,
+          "linktext": "Impeccable"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Konsequenz für die drei Fälle",
+          "zeile": 89,
+          "linktext": "Impeccable"
+        }
+      ]
+    },
+    {
+      "titel": "Impeccable-Dokumentation",
+      "url": "https://impeccable.style/docs",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 98,
+          "linktext": "Impeccable-Dokumentation"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Gestaltungswerkzeuge",
+          "zeile": 48,
+          "linktext": "Dokumentation"
+        }
+      ]
+    },
+    {
+      "titel": "Instanz-MCP",
+      "url": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 125,
+          "linktext": "Instanz-MCP"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Orchestrierung und MCP",
+          "zeile": 67,
+          "linktext": "Instanz-MCP"
+        }
+      ]
+    },
+    {
+      "titel": "Integrationen für Agenten",
+      "url": "https://higgsfield.ai/enterprise-help-center/platform/integrations",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "Urteil für die Stunde / Wie Higgsfield in die Auswahl passt",
+          "zeile": 21,
+          "linktext": "Integrationen für Agenten"
+        }
+      ]
+    },
+    {
+      "titel": "Kaori Emery: TeamTeach",
+      "url": "https://www.kaoriemeryux.com/design-system-to-claude-ai",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxis und Community",
+          "zeile": 69,
+          "linktext": "Kaori Emery: TeamTeach"
+        }
+      ]
+    },
+    {
+      "titel": "Kapitel und Beschreibung",
+      "url": "https://designtubes.com/watch/Kjp9GYYihVA",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxis und Community",
+          "zeile": 73,
+          "linktext": "Kapitel und Beschreibung"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Stimmungsbild auf X, Reddit und YouTube",
+          "zeile": 90,
+          "linktext": "Kapitel"
+        }
+      ]
+    },
+    {
+      "titel": "Karina Dandia: AI & Design Process",
+      "url": "https://www.karinadandia.com/ai-workflows",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxis und Community",
+          "zeile": 70,
+          "linktext": "Karina Dandia: AI & Design Process"
+        }
+      ]
+    },
+    {
+      "titel": "Kestra",
+      "url": "https://kestra.io/",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 119,
+          "linktext": "Kestra"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Orchestrierung und MCP",
+          "zeile": 61,
+          "linktext": "Kestra"
+        }
+      ]
+    },
+    {
+      "titel": "Kestra MCP",
+      "url": "https://kestra.io/docs/develop-with-ai/kestra-mcp-server",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 119,
+          "linktext": "Kestra MCP"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Orchestrierung und MCP",
+          "zeile": 61,
+          "linktext": "Instanz-MCP"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "C · Eine Prüfung oder Ausgabe beim nächsten Stand wiederholen",
+          "zeile": 49,
+          "linktext": "Kestra Instanz-MCP"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Wann Herdr, Kestra oder Windmill den Aufwand rechtfertigen",
+          "zeile": 153,
+          "linktext": "Kestra MCP"
+        }
+      ]
+    },
+    {
+      "titel": "Kestra Medien-Blueprint",
+      "url": "https://kestra.io/blueprints/media-transcode-cdn-pipeline",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 131,
+          "linktext": "Kestra Medien-Blueprint"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "C · Eine Prüfung oder Ausgabe beim nächsten Stand wiederholen",
+          "zeile": 56,
+          "linktext": "Kestra Medien-Blueprint"
+        }
+      ]
+    },
+    {
+      "titel": "Kestra Parallel",
+      "url": "https://kestra.io/plugins/core/flow/io.kestra.plugin.core.flow.parallel",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 131,
+          "linktext": "Kestra Parallel"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "C · Eine Prüfung oder Ausgabe beim nächsten Stand wiederholen",
+          "zeile": 53,
+          "linktext": "Kestra Parallel"
+        }
+      ]
+    },
+    {
+      "titel": "Kestra Pause und Resume",
+      "url": "https://kestra.io/docs/how-to-guides/pause-resume",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Quellenblatt zu den Vorführfällen",
+          "zeile": 13,
+          "linktext": "Kestra Pause und Resume"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 119,
+          "linktext": "Kestra-Freigabe"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Orchestrierung und MCP",
+          "zeile": 61,
+          "linktext": "Freigabe"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Konsequenz für die drei Fälle",
+          "zeile": 91,
+          "linktext": "Kestra-Freigabe"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "C · Eine Prüfung oder Ausgabe beim nächsten Stand wiederholen",
+          "zeile": 56,
+          "linktext": "Kestra Pause und Resume"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Wann Herdr, Kestra oder Windmill den Aufwand rechtfertigen",
+          "zeile": 153,
+          "linktext": "Freigabe"
+        }
+      ]
+    },
+    {
+      "titel": "Khronos Render Fidelity",
+      "url": "https://github.khronos.org/glTF-Render-Fidelity/about",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 129,
+          "linktext": "Khronos Render Fidelity"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "C · Eine Prüfung oder Ausgabe beim nächsten Stand wiederholen",
+          "zeile": 54,
+          "linktext": "Öffentlicher Khronos-Vergleich"
+        }
+      ]
+    },
+    {
+      "titel": "Libretto auf Hacker News",
+      "url": "https://news.ycombinator.com/item?id=47780971",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxis und Community",
+          "zeile": 89,
+          "linktext": "Libretto auf Hacker News"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "Was „Software Factory“ für Design beitragen kann",
+          "zeile": 76,
+          "linktext": "Libretto auf Hacker News"
+        }
+      ]
+    },
+    {
+      "titel": "Linear Design Refresh",
+      "url": "https://linear.app/now/behind-the-latest-design-refresh",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "X · Wie Designer:innen Werkzeuge zusammenstellen",
+          "zeile": 60,
+          "linktext": "Linear Design Refresh"
+        }
+      ]
+    },
+    {
+      "titel": "Linear Designers im Interview",
+      "url": "https://stateofaidesign.com/cases/linear",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "Entlang des Produktlebenszyklus",
+          "zeile": 104,
+          "linktext": "Linear Designers im Interview"
+        }
+      ]
+    },
+    {
+      "titel": "Live Mode",
+      "url": "https://impeccable.style/live-mode",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Gestaltungswerkzeuge",
+          "zeile": 48,
+          "linktext": "Live Mode"
+        }
+      ]
+    },
+    {
+      "titel": "Lizenz-FAQ",
+      "url": "https://www.remotion.dev/docs/license/faq",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 115,
+          "linktext": "Lizenz-FAQ"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Arbeitsliste nach Designphasen / Übergabe und Präsentation",
+          "zeile": 66,
+          "linktext": "Remotion-Lizenz"
+        }
+      ]
+    },
+    {
+      "titel": "Lokale Entwicklung mit KI",
+      "url": "https://www.windmill.dev/docs/misc/guides/local_dev_with_ai",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Orchestrierung und MCP",
+          "zeile": 63,
+          "linktext": "Lokale Entwicklung mit KI"
+        }
+      ]
+    },
+    {
+      "titel": "LottieFiles Creator MCP",
+      "url": "https://docs.lottiefiles.com/en/creator-mcp",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 108,
+          "linktext": "LottieFiles Creator MCP"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Arbeitsliste nach Designphasen / Prototyping",
+          "zeile": 50,
+          "linktext": "Creator MCP"
+        }
+      ]
+    },
+    {
+      "titel": "Mastra Factory",
+      "url": "https://mastra.ai/blog/announcing-mastra-factory-beta",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxis und Community",
+          "zeile": 90,
+          "linktext": "Mastra Factory"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "Was „Software Factory“ für Design beitragen kann",
+          "zeile": 77,
+          "linktext": "Mastra Factory"
+        }
+      ]
+    },
+    {
+      "titel": "MCP",
+      "url": "https://docs.apify.com/mcp",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 126,
+          "linktext": "MCP"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Orchestrierung und MCP",
+          "zeile": 68,
+          "linktext": "MCP"
+        }
+      ]
+    },
+    {
+      "titel": "MCP-Dokumentation",
+      "url": "https://agentwikis.com/for-agents",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Methoden, Forschung und Kritik",
+          "zeile": 62,
+          "linktext": "MCP-Dokumentation"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Gestaltungswerkzeuge",
+          "zeile": 51,
+          "linktext": "MCP-Dokumentation"
+        }
+      ]
+    },
+    {
+      "titel": "MCP-Publishing",
+      "url": "https://docs.dify.ai/en/cloud/use-dify/publish/publish-mcp",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 123,
+          "linktext": "MCP-Publishing"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Orchestrierung und MCP",
+          "zeile": 65,
+          "linktext": "MCP-Publishing"
+        }
+      ]
+    },
+    {
+      "titel": "MCP-Tool-Trigger",
+      "url": "https://www.activepieces.com/pieces/mcp",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 122,
+          "linktext": "MCP-Tool-Trigger"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Orchestrierung und MCP",
+          "zeile": 64,
+          "linktext": "MCP-Trigger"
+        }
+      ]
+    },
+    {
+      "titel": "Methodik",
+      "url": "https://stateofaidesign.com/about",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "Was die Stichprobe hergibt",
+          "zeile": 32,
+          "linktext": "Methodik"
+        }
+      ]
+    },
+    {
+      "titel": "Mit Claude Code",
+      "url": "https://hyperframes.heygen.com/guides/with-claude-code",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 111,
+          "linktext": "Mit Claude Code"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Drei Übungen mit zweitem Durchlauf / B. Einen Prototyp in einem kurzen Projektfilm erklären",
+          "zeile": 125,
+          "linktext": "HyperFrames mit Claude Code"
+        }
+      ]
+    },
+    {
+      "titel": "Mit Codex",
+      "url": "https://hyperframes.heygen.com/guides/with-codex",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 111,
+          "linktext": "Mit Codex"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Drei Übungen mit zweitem Durchlauf / B. Einen Prototyp in einem kurzen Projektfilm erklären",
+          "zeile": 125,
+          "linktext": "HyperFrames mit Codex"
+        }
+      ]
+    },
+    {
+      "titel": "model-viewer",
+      "url": "https://modelviewer.dev/docs/index.html",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 129,
+          "linktext": "model-viewer"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "C · Eine Prüfung oder Ausgabe beim nächsten Stand wiederholen",
+          "zeile": 54,
+          "linktext": "Webviewer"
+        }
+      ]
+    },
+    {
+      "titel": "Moralia",
+      "url": "https://moralia.app/",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "Reddit · Was beim Anwenden hilft und wo es hakt",
+          "zeile": 69,
+          "linktext": "Moralia"
+        }
+      ]
+    },
+    {
+      "titel": "Motion",
+      "url": "https://motion.dev/",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 103,
+          "linktext": "Motion"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Gestaltungswerkzeuge",
+          "zeile": 50,
+          "linktext": "Motion"
+        }
+      ]
+    },
+    {
+      "titel": "n8n",
+      "url": "https://n8n.io/",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 125,
+          "linktext": "n8n"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Orchestrierung und MCP",
+          "zeile": 67,
+          "linktext": "n8n"
+        }
+      ]
+    },
+    {
+      "titel": "Node-RED",
+      "url": "https://nodered.org/",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 124,
+          "linktext": "Node-RED"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Orchestrierung und MCP",
+          "zeile": 66,
+          "linktext": "Node-RED"
+        }
+      ]
+    },
+    {
+      "titel": "Offene Studienmaterialien",
+      "url": "https://osf.io/ajpcw",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Methoden, Forschung und Kritik",
+          "zeile": 58,
+          "linktext": "Offene Studienmaterialien"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Arbeitsliste nach Designphasen / Synthese und Problemdefinition",
+          "zeile": 35,
+          "linktext": "Material"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Drei Übungen mit zweitem Durchlauf / A. Von Interviewbelegen zu einer testbaren Interaktion",
+          "zeile": 113,
+          "linktext": "Studienmaterial"
+        }
+      ]
+    },
+    {
+      "titel": "Offizielle Kommandozeilendokumentation",
+      "url": "https://files.openscad.org/documentation/manual/Using_OpenSCAD_in_a_command_line_environment.html",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Praxisreview-Vorabbericht.md",
+          "abschnitt": "Reddit",
+          "zeile": 56,
+          "linktext": "Offizielle Kommandozeilendokumentation"
+        }
+      ],
+      "vorläufigeRollen": [
+        "Ressource für parametrisierbares CAD"
+      ]
+    },
+    {
+      "titel": "Offizieller Tripo Studio MCP",
+      "url": "https://www.tripo3d.ai/product-doc/studio/mcp/mcp-guide",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Praxisreview-Vorabbericht.md",
+          "abschnitt": "Instagram",
+          "zeile": 47,
+          "linktext": "Offizieller Tripo Studio MCP"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
+          "zeile": 156,
+          "linktext": "Offizieller Tripo Studio MCP"
+        }
+      ],
+      "vorläufigeRollen": [
+        "In Claude Code integrierbare 3D-Ressource"
+      ]
+    },
+    {
+      "titel": "One Tool, One Taste?",
+      "url": "https://arxiv.org/abs/2609.38183",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Methoden, Forschung und Kritik",
+          "zeile": 60,
+          "linktext": "One Tool, One Taste?"
+        }
+      ]
+    },
+    {
+      "titel": "Onlook",
+      "url": "https://www.onlook.com/",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 100,
+          "linktext": "Onlook"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "Wo die bisherige Auswahl zu kurz griff / Scootch, Stacki und Onlook",
+          "zeile": 17,
+          "linktext": "Produktseite"
+        }
+      ]
+    },
+    {
+      "titel": "OpenSCAD",
+      "url": "https://openscad.org/downloads.html",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 110,
+          "linktext": "OpenSCAD"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Arbeitsliste nach Designphasen / Prototyping",
+          "zeile": 51,
+          "linktext": "OpenSCAD"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Drei Übungen mit zweitem Durchlauf / C. Einen Griff am physischen Interface iterieren",
+          "zeile": 137,
+          "linktext": "OpenSCAD"
+        }
+      ]
+    },
+    {
+      "titel": "Paper MCP",
+      "url": "https://paper.design/docs/mcp",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Praxisreview-Vorabbericht.md",
+          "abschnitt": "GitHub",
+          "zeile": 22,
+          "linktext": "Paper MCP"
+        }
+      ],
+      "vorläufigeRollen": [
+        "Alternativen und Ergänzungen"
+      ]
+    },
+    {
+      "titel": "Paul Mill: HyperFrames und Remotion im Praxistest",
+      "url": "https://paulmill.com/en/blog/hyperframes-vs-remotion",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxis und Community",
+          "zeile": 79,
+          "linktext": "Paul Mill: HyperFrames und Remotion im Praxistest"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Stimmungsbild auf X, Reddit und YouTube",
+          "zeile": 97,
+          "linktext": "Praxistest HyperFrames und Remotion"
+        }
+      ]
+    },
+    {
+      "titel": "Plattform-MCP",
+      "url": "https://docs.sim.ai/mcp/overview",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 121,
+          "linktext": "Plattform-MCP"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Orchestrierung und MCP",
+          "zeile": 62,
+          "linktext": "Plattform-MCP"
+        }
+      ]
+    },
+    {
+      "titel": "Plattform-MCP",
+      "url": "https://www.activepieces.com/docs/mcp/overview",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 122,
+          "linktext": "Plattform-MCP"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Orchestrierung und MCP",
+          "zeile": 64,
+          "linktext": "MCP-Übersicht"
+        }
+      ]
+    },
+    {
+      "titel": "Playwright MCP",
+      "url": "https://playwright.dev/docs/getting-started-mcp",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Quellenblatt zu den Vorführfällen",
+          "zeile": 12,
+          "linktext": "Playwright MCP"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 109,
+          "linktext": "Playwright MCP"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "GitHub und Agenten-Stacks / Zwei enger zugeschnittene Alternativen für IG",
+          "zeile": 82,
+          "linktext": "Playwright MCP"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Konsequenz für die drei Fälle",
+          "zeile": 89,
+          "linktext": "Playwright MCP"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "A · Einen vorhandenen Entwurf gezielt prüfen und ändern",
+          "zeile": 25,
+          "linktext": "Microsoft zu Playwright MCP"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Arbeitsliste nach Designphasen / Evaluation und Iteration",
+          "zeile": 57,
+          "linktext": "Playwright MCP"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Drei Übungen mit zweitem Durchlauf / A. Von Interviewbelegen zu einer testbaren Interaktion",
+          "zeile": 113,
+          "linktext": "Playwright MCP"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Beispiele, die mehr Aufmerksamkeit verdienen",
+          "zeile": 145,
+          "linktext": "Playwright MCP"
+        }
+      ]
+    },
+    {
+      "titel": "Playwright Trace Viewer",
+      "url": "https://playwright.dev/docs/trace-viewer-intro",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 101,
+          "linktext": "Playwright Trace Viewer"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "B · Zwei Teilaufgaben gleichzeitig voranbringen",
+          "zeile": 40,
+          "linktext": "Playwright Trace Viewer"
+        }
+      ]
+    },
+    {
+      "titel": "Portfolio-Eintrag",
+      "url": "https://works.budarina.design/",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "Instagram · Sichtbare Arbeit an Stil, Motion und Interfaces",
+          "zeile": 38,
+          "linktext": "Portfolio-Eintrag"
+        }
+      ]
+    },
+    {
+      "titel": "Praxisbericht von Brandon Botha",
+      "url": "https://brandonbotha.net/",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "Entlang des Produktlebenszyklus",
+          "zeile": 107,
+          "linktext": "Praxisbericht von Brandon Botha"
+        }
+      ]
+    },
+    {
+      "titel": "Preise und Credits",
+      "url": "https://www.scenario.com/pricing",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "GitHub und Agenten-Stacks",
+          "zeile": 75,
+          "linktext": "Preise und Credits"
+        }
+      ]
+    },
+    {
+      "titel": "Prism-Lernpfad",
+      "url": "https://prism.designed.org/videos/paths/using-ai-across-the-ux-research-workflow",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Methoden, Forschung und Kritik",
+          "zeile": 57,
+          "linktext": "Prism-Lernpfad"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Collective Brain und verwandte Sammlungen",
+          "zeile": 18,
+          "linktext": "Prism-Lernpfad"
+        }
+      ]
+    },
+    {
+      "titel": "Projekt-FAQ",
+      "url": "https://videofactory-tv.vercel.app/",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 117,
+          "linktext": "Projekt-FAQ"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Beispiele, die mehr Aufmerksamkeit verdienen",
+          "zeile": 142,
+          "linktext": "Projekt-FAQ"
+        }
+      ]
+    },
+    {
+      "titel": "Projektübersicht der Hochschule",
+      "url": "https://www.ischool.berkeley.edu/programs/mims/projects/2026",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Methoden, Forschung und Kritik",
+          "zeile": 59,
+          "linktext": "Projektübersicht der Hochschule"
+        }
+      ]
+    },
+    {
+      "titel": "ProofShot auf Hacker News",
+      "url": "https://news.ycombinator.com/item?id=47499672",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxis und Community",
+          "zeile": 89,
+          "linktext": "ProofShot auf Hacker News"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "Was „Software Factory“ für Design beitragen kann",
+          "zeile": 76,
+          "linktext": "ProofShot auf Hacker News"
+        }
+      ]
+    },
+    {
+      "titel": "pstack",
+      "url": "https://cursor.com/marketplace/cursor/pstack",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Agenten-Stacks und Designkritik",
+          "zeile": 137,
+          "linktext": "pstack"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "GitHub und Agenten-Stacks",
+          "zeile": 76,
+          "linktext": "Lauren Tans Cursor-Paket"
+        }
+      ]
+    },
+    {
+      "titel": "Refero-Beispielsammlung",
+      "url": "https://styles.refero.design/ai-agents/design-md-examples",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Praxisreview-Vorabbericht.md",
+          "abschnitt": "GitHub",
+          "zeile": 23,
+          "linktext": "Refero-Beispielsammlung"
+        }
+      ],
+      "vorläufigeRollen": [
+        "Arbeitsgrundlage für a) bis c)"
+      ]
+    },
+    {
+      "titel": "Remotion-Skills",
+      "url": "https://www.remotion.dev/docs/agents/skills",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 115,
+          "linktext": "Remotion-Skills"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Arbeitsliste nach Designphasen / Übergabe und Präsentation",
+          "zeile": 66,
+          "linktext": "Remotion-Skills"
+        }
+      ]
+    },
+    {
+      "titel": "Research Planning",
+      "url": "https://collectivebrain.de/en/skills/design-user-research",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Methoden, Forschung und Kritik",
+          "zeile": 52,
+          "linktext": "Research Planning"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Arbeitsliste nach Designphasen / Recherche",
+          "zeile": 28,
+          "linktext": "User Research Planning"
+        }
+      ]
+    },
+    {
+      "titel": "Research Synthesis",
+      "url": "https://collectivebrain.de/en/skills/design-research-synthesis",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Methoden, Forschung und Kritik",
+          "zeile": 52,
+          "linktext": "Research Synthesis"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Arbeitsliste nach Designphasen / Synthese und Problemdefinition",
+          "zeile": 35,
+          "linktext": "Synthese-Skill"
+        }
+      ]
+    },
+    {
+      "titel": "Review und Synthese",
+      "url": "https://designerfund.com/blog/ai-design-linear",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "X · Wie Designer:innen Werkzeuge zusammenstellen",
+          "zeile": 60,
+          "linktext": "Review und Synthese"
+        }
+      ]
+    },
+    {
+      "titel": "Rex Agent Skill",
+      "url": "https://www.superlogical.com/rex/docs/automate/agent-skill",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "GitHub · Baupläne, Regeln und wiederverwendbare Belege / Wo Herdr und Rex stehen",
+          "zeile": 100,
+          "linktext": "Rex Agent Skill"
+        }
+      ]
+    },
+    {
+      "titel": "Rex-Produktfilm",
+      "url": "https://www.superlogical.com/rex",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "X · Wie Designer:innen Werkzeuge zusammenstellen",
+          "zeile": 58,
+          "linktext": "Rex-Produktfilm"
+        }
+      ]
+    },
+    {
+      "titel": "Scenario Academy",
+      "url": "https://learn.scenario.com/mcp/scenario-skills-and-explorations/article",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 105,
+          "linktext": "Scenario Academy"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "GitHub und Agenten-Stacks",
+          "zeile": 75,
+          "linktext": "Academy zum Skill-Paket"
+        }
+      ]
+    },
+    {
+      "titel": "Schedule",
+      "url": "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.scheduletrigger",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 125,
+          "linktext": "Schedule"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Orchestrierung und MCP",
+          "zeile": 67,
+          "linktext": "Schedule"
+        }
+      ]
+    },
+    {
+      "titel": "Schedule",
+      "url": "https://www.activepieces.com/pieces/schedule",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Orchestrierung und MCP",
+          "zeile": 64,
+          "linktext": "Schedule"
+        }
+      ]
+    },
+    {
+      "titel": "Schedules",
+      "url": "https://docs.apify.com/actors/running/schedules",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Orchestrierung und MCP",
+          "zeile": 68,
+          "linktext": "Schedules"
+        }
+      ]
+    },
+    {
+      "titel": "Schreiben auf den Canvas",
+      "url": "https://developers.figma.com/docs/figma-mcp-server/write-to-canvas",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 96,
+          "linktext": "Schreiben auf den Canvas"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Arbeitsliste nach Designphasen / Entwurf",
+          "zeile": 42,
+          "linktext": "Schreibzugriff"
+        }
+      ]
+    },
+    {
+      "titel": "Scootch",
+      "url": "https://www.scootch.dev/",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 99,
+          "linktext": "Scootch"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Gestaltungswerkzeuge",
+          "zeile": 46,
+          "linktext": "Scootch"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Konsequenz für die drei Fälle",
+          "zeile": 89,
+          "linktext": "Scootch"
+        },
+        {
+          "datei": "Praxisreview-Vorabbericht.md",
+          "abschnitt": "GitHub",
+          "zeile": 22,
+          "linktext": "Scootch"
+        }
+      ],
+      "vorläufigeRollen": [
+        "Alternativen und Ergänzungen"
+      ]
+    },
+    {
+      "titel": "Selbstbetrieb",
+      "url": "https://kestra.io/docs/installation/docker-compose",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 119,
+          "linktext": "Selbstbetrieb"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Wann Herdr, Kestra oder Windmill den Aufwand rechtfertigen",
+          "zeile": 153,
+          "linktext": "Selbstbetrieb"
+        }
+      ]
+    },
+    {
+      "titel": "Sim",
+      "url": "https://www.sim.ai/",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 121,
+          "linktext": "Sim"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Orchestrierung und MCP",
+          "zeile": 62,
+          "linktext": "Sim"
+        }
+      ]
+    },
+    {
+      "titel": "Smithery zur Umstellung",
+      "url": "https://www.smithery.ai/future",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 101,
+          "linktext": "Smithery zur Umstellung"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "A · Einen vorhandenen Entwurf gezielt prüfen und ändern",
+          "zeile": 25,
+          "linktext": "Smithery zur Umstellung"
+        }
+      ]
+    },
+    {
+      "titel": "Sous Chef",
+      "url": "https://souschefcooks.com/",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 116,
+          "linktext": "Sous Chef"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Gestaltungswerkzeuge",
+          "zeile": 53,
+          "linktext": "Sous Chef"
+        }
+      ]
+    },
+    {
+      "titel": "Spexi Request Capture",
+      "url": "https://www.alejandraanderson.com/work/spexi-ai-assisted-product-development",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "Entlang des Produktlebenszyklus",
+          "zeile": 106,
+          "linktext": "Spexi Request Capture"
+        }
+      ]
+    },
+    {
+      "titel": "Stacki",
+      "url": "https://stacki.build/docs/introduction",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 100,
+          "linktext": "Stacki"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "Wo die bisherige Auswahl zu kurz griff / Scootch, Stacki und Onlook",
+          "zeile": 16,
+          "linktext": "Einführung"
+        },
+        {
+          "datei": "Praxisreview-Vorabbericht.md",
+          "abschnitt": "GitHub",
+          "zeile": 22,
+          "linktext": "Stacki"
+        }
+      ],
+      "vorläufigeRollen": [
+        "Alternativen und Ergänzungen"
+      ]
+    },
+    {
+      "titel": "Stacki MCP",
+      "url": "https://www.stacki.build/docs/stacki-mcp",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 100,
+          "linktext": "Stacki MCP"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "Wo die bisherige Auswahl zu kurz griff / Scootch, Stacki und Onlook",
+          "zeile": 16,
+          "linktext": "Stacki MCP"
+        }
+      ]
+    },
+    {
+      "titel": "Stageshow",
+      "url": "https://benji.org/stageshow",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 107,
+          "linktext": "Stageshow"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Gestaltungswerkzeuge",
+          "zeile": 49,
+          "linktext": "Stageshow"
+        }
+      ]
+    },
+    {
+      "titel": "Statisches Storybook veröffentlichen",
+      "url": "https://storybook.js.org/docs/sharing/publish-storybook",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Praxisreview-Vorabbericht.md",
+          "abschnitt": "GitHub",
+          "zeile": 24,
+          "linktext": "Statisches Storybook veröffentlichen"
+        }
+      ],
+      "vorläufigeRollen": [
+        "Starker Kandidat für Dokumentation in b) oder c)"
+      ]
+    },
+    {
+      "titel": "Storybook MCP",
+      "url": "https://storybook.js.org/docs/10/ai/mcp/overview",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "GitHub · Baupläne, Regeln und wiederverwendbare Belege",
+          "zeile": 88,
+          "linktext": "Storybook MCP"
+        },
+        {
+          "datei": "Praxisreview-Vorabbericht.md",
+          "abschnitt": "GitHub",
+          "zeile": 24,
+          "linktext": "Storybook MCP"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
+          "zeile": 150,
+          "linktext": "Storybook MCP"
+        }
+      ],
+      "vorläufigeRollen": [
+        "Starker Kandidat für Dokumentation in b) oder c)"
+      ]
+    },
+    {
+      "titel": "Strattie",
+      "url": "https://www.olaide.design/case-studies/strattie/index.html",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "Entlang des Produktlebenszyklus",
+          "zeile": 108,
+          "linktext": "Strattie"
+        }
+      ]
+    },
+    {
+      "titel": "Stripe ProtoDash",
+      "url": "https://stateofaidesign.com/cases/stripe",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "GitHub · Baupläne, Regeln und wiederverwendbare Belege / Was hinter einem Design-Stack steckt",
+          "zeile": 96,
+          "linktext": "Stripe ProtoDash"
+        },
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "Entlang des Produktlebenszyklus",
+          "zeile": 105,
+          "linktext": "Stripe ProtoDash"
+        }
+      ]
+    },
+    {
+      "titel": "StrongDM Software Factory",
+      "url": "https://factory.strongdm.ai/",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxis und Community",
+          "zeile": 90,
+          "linktext": "StrongDM Software Factory"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "Was „Software Factory“ für Design beitragen kann",
+          "zeile": 77,
+          "linktext": "StrongDM"
+        }
+      ]
+    },
+    {
+      "titel": "Studio",
+      "url": "https://www.torico-sha.com/",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "X · Wie Designer:innen Werkzeuge zusammenstellen",
+          "zeile": 63,
+          "linktext": "Studio"
+        }
+      ]
+    },
+    {
+      "titel": "Sulat mit unabhängigem Nachbau-Ausschnitt",
+      "url": "https://news.sulat.com/2026/12/05/rex-launch-video",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Praxisreview-Vorabbericht.md",
+          "abschnitt": "X",
+          "zeile": 37,
+          "linktext": "Sulat mit unabhängigem Nachbau-Ausschnitt"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
+          "zeile": 154,
+          "linktext": "Sulat · unabhängiger Nachbau-Ausschnitt"
+        }
+      ],
+      "vorläufigeRollen": [
+        "Videogestützte Ressource"
+      ]
+    },
+    {
+      "titel": "Tarife",
+      "url": "https://www.firecrawl.dev/pricing",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 97,
+          "linktext": "Tarife"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Arbeitsliste nach Designphasen / Recherche",
+          "zeile": 29,
+          "linktext": "Tarife"
+        }
+      ]
+    },
+    {
+      "titel": "TUI-Installation",
+      "url": "https://herdr.dev/tui/docs/install",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 118,
+          "linktext": "TUI-Installation"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Wann Herdr, Kestra oder Windmill den Aufwand rechtfertigen",
+          "zeile": 152,
+          "linktext": "Installation"
+        }
+      ]
+    },
+    {
+      "titel": "UX Tools Directory",
+      "url": "https://ux.tools/tools",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Methoden, Forschung und Kritik",
+          "zeile": 56,
+          "linktext": "UX Tools Directory"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Collective Brain und verwandte Sammlungen",
+          "zeile": 18,
+          "linktext": "UX Tools Directory"
+        }
+      ]
+    },
+    {
+      "titel": "Vignette",
+      "url": "https://vignette.pete.design/",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "X · Wie Designer:innen Werkzeuge zusammenstellen",
+          "zeile": 55,
+          "linktext": "Vignette"
+        }
+      ]
+    },
+    {
+      "titel": "Vizcom-Dokumentation",
+      "url": "https://docs.vizcom.com/",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Praxisreview-Vorabbericht.md",
+          "abschnitt": "Reddit",
+          "zeile": 55,
+          "linktext": "Vizcom-Dokumentation"
+        }
+      ],
+      "vorläufigeRollen": [
+        "Ressource für Visualisierung"
+      ]
+    },
+    {
+      "titel": "Volltext bei der University of Washington",
+      "url": "https://faculty.washington.edu/wobbrock/pubs/chi-26.01.pdf",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Methoden, Forschung und Kritik",
+          "zeile": 61,
+          "linktext": "Volltext bei der University of Washington"
+        }
+      ]
+    },
+    {
+      "titel": "Weave über MCP",
+      "url": "https://help.weavy.ai/en/articles/16202764-running-weave-tools-and-models-from-external-agents-mcp",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Praxisreview-Vorabbericht.md",
+          "abschnitt": "Instagram",
+          "zeile": 46,
+          "linktext": "Weave über MCP"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Praxisfavoriten aus dem Review",
+          "zeile": 155,
+          "linktext": "Weave über Figma MCP"
+        }
+      ],
+      "vorläufigeRollen": [
+        "Echte Integrationsoption"
+      ]
+    },
+    {
+      "titel": "Weave-Graph",
+      "url": "https://app.weavy.ai/flow/6yKBise7YHoG20h7oJCHIE",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "X · Wie Designer:innen Werkzeuge zusammenstellen",
+          "zeile": 54,
+          "linktext": "Weave-Graph"
+        },
+        {
+          "datei": "Praxisreview-Vorabbericht.md",
+          "abschnitt": "X",
+          "zeile": 36,
+          "linktext": "Weave-Graph"
+        }
+      ],
+      "vorläufigeRollen": [
+        "Graph-Beleg mit Integrationspotenzial"
+      ]
+    },
+    {
+      "titel": "Weave-Tools in Figma",
+      "url": "https://help.figma.com/hc/en-us/articles/40779260614935-Use-Weave-tools-in-Figma",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Praxisreview-Vorabbericht.md",
+          "abschnitt": "Instagram",
+          "zeile": 46,
+          "linktext": "Weave-Tools in Figma"
+        }
+      ],
+      "vorläufigeRollen": [
+        "Echte Integrationsoption"
+      ]
+    },
+    {
+      "titel": "Werkzeugkapitel",
+      "url": "https://stateofaidesign.com/chapters/tools",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "Was die Stichprobe hergibt",
+          "zeile": 32,
+          "linktext": "Werkzeugkapitel"
+        }
+      ]
+    },
+    {
+      "titel": "Werkzeugkatalog",
+      "url": "https://www.activepieces.com/docs/mcp/tools",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Orchestrierung und MCP",
+          "zeile": 64,
+          "linktext": "Werkzeugkatalog"
+        }
+      ]
+    },
+    {
+      "titel": "Windmill",
+      "url": "https://www.windmill.dev/",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 120,
+          "linktext": "Windmill"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Orchestrierung und MCP",
+          "zeile": 63,
+          "linktext": "Windmill"
+        }
+      ]
+    },
+    {
+      "titel": "Windmill",
+      "url": "https://www.windmill.dev/docs/flows/flow_approval",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Quellenblatt zu den Vorführfällen",
+          "zeile": 14,
+          "linktext": "Windmill"
+        },
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 120,
+          "linktext": "Windmill-Freigabe"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Orchestrierung und MCP",
+          "zeile": 63,
+          "linktext": "Freigabe"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "C · Eine Prüfung oder Ausgabe beim nächsten Stand wiederholen",
+          "zeile": 53,
+          "linktext": "Windmill Freigaben"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Wann Herdr, Kestra oder Windmill den Aufwand rechtfertigen",
+          "zeile": 154,
+          "linktext": "Freigabe"
+        }
+      ]
+    },
+    {
+      "titel": "Windmill Ergebnisdarstellung",
+      "url": "https://www.windmill.dev/docs/core_concepts/rich_display_rendering",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 131,
+          "linktext": "Windmill Ergebnisdarstellung"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "C · Eine Prüfung oder Ausgabe beim nächsten Stand wiederholen",
+          "zeile": 53,
+          "linktext": "Windmill Ergebnisse"
+        }
+      ]
+    },
+    {
+      "titel": "Windmill Flow Branches",
+      "url": "https://www.windmill.dev/docs/flows/flow_branches",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 131,
+          "linktext": "Windmill Flow Branches"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "C · Eine Prüfung oder Ausgabe beim nächsten Stand wiederholen",
+          "zeile": 53,
+          "linktext": "Windmill Branches"
+        }
+      ]
+    },
+    {
+      "titel": "Windmill Flow-Quickstart",
+      "url": "https://www.windmill.dev/docs/getting_started/flows_quickstart",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "C · Eine Prüfung oder Ausgabe beim nächsten Stand wiederholen",
+          "zeile": 49,
+          "linktext": "Windmill Flow-Quickstart"
+        }
+      ]
+    },
+    {
+      "titel": "Windmill MCP",
+      "url": "https://www.windmill.dev/docs/core_concepts/mcp",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 120,
+          "linktext": "Windmill MCP"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Orchestrierung und MCP",
+          "zeile": 63,
+          "linktext": "MCP"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Wann Herdr, Kestra oder Windmill den Aufwand rechtfertigen",
+          "zeile": 154,
+          "linktext": "Windmill MCP"
+        }
+      ]
+    },
+    {
+      "titel": "Windmill-Tarife",
+      "url": "https://www.windmill.dev/pricing",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 120,
+          "linktext": "Windmill-Tarife"
+        },
+        {
+          "datei": "../KI-Workflows für Interaktionsgestaltung.md",
+          "abschnitt": "Wann Herdr, Kestra oder Windmill den Aufwand rechtfertigen",
+          "zeile": 154,
+          "linktext": "Tarife"
+        }
+      ]
+    },
+    {
+      "titel": "Wokwi-Szenarien",
+      "url": "https://docs.wokwi.com/wokwi-ci/automation-scenarios",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 130,
+          "linktext": "Wokwi-Szenarien"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "B · Zwei Teilaufgaben gleichzeitig voranbringen",
+          "zeile": 42,
+          "linktext": "Wokwi-Szenarien"
+        }
+      ]
+    },
+    {
+      "titel": "Workflow-MCP",
+      "url": "https://docs.sim.ai/workflows/deployment/mcp",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 121,
+          "linktext": "Workflow-MCP"
+        },
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Orchestrierung und MCP",
+          "zeile": 62,
+          "linktext": "Workflow-MCP"
+        }
+      ]
+    },
+    {
+      "titel": "Zeittrigger",
+      "url": "https://docs.sim.ai/workflows/triggers/schedule",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Slack-Quellencheck.md",
+          "abschnitt": "Orchestrierung und MCP",
+          "zeile": 62,
+          "linktext": "Zeittrigger"
+        }
+      ]
+    },
+    {
+      "titel": "Zugang und Kontingent",
+      "url": "https://docs.wokwi.com/wokwi-ci/getting-started",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 130,
+          "linktext": "Zugang und Kontingent"
+        },
+        {
+          "datei": "Workflow-Studie-Iteration-3.md",
+          "abschnitt": "C · Eine Prüfung oder Ausgabe beim nächsten Stand wiederholen",
+          "zeile": 55,
+          "linktext": "Wokwi CI"
+        }
+      ]
+    },
+    {
+      "titel": "Zusammenfassung der Herausgeber",
+      "url": "https://designerfund.cc/blog/ai-in-design-2026",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Praxischeck-AI-Design.md",
+          "abschnitt": "Was die Stichprobe hergibt",
+          "zeile": 32,
+          "linktext": "Zusammenfassung der Herausgeber"
+        }
+      ]
+    },
+    {
+      "titel": "ElevenLabs · Voiceover und Soundeffekte",
+      "url": "https://elevenlabs.io/docs/eleven-creative/mcp",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 113,
+          "linktext": "ElevenLabs · Voiceover und Soundeffekte"
+        }
+      ],
+      "vorläufigeRollen": [
+        "Optionales Audiomaterial für Produktclips"
+      ]
+    },
+    {
+      "titel": "Editroom · Agentischer Schnitt auf dem Mac",
+      "url": "https://github.com/robbietilton/Editroom",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 114,
+          "linktext": "Editroom · Agentischer Schnitt auf dem Mac"
+        }
+      ],
+      "vorläufigeRollen": [
+        "Editierbare Timeline für einen Videoentwurf"
+      ]
+    },
+    {
+      "titel": "Experimenteller Wokwi-MCP",
+      "url": "https://docs.wokwi.com/wokwi-ci/mcp-support",
+      "plattform": "Web",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 130,
+          "linktext": "Experimenteller Wokwi-MCP"
+        }
+      ],
+      "vorläufigeRollen": [
+        "Ressource zur Simulation von Mikrocontroller-Projekten"
+      ]
+    },
+    {
+      "titel": "Scenario for Blender",
+      "url": "https://github.com/scenario-labs/blender-plugin",
+      "plattform": "GitHub",
+      "belegstellen": [
+        {
+          "datei": "Quellen.md",
+          "abschnitt": "Katalog / Werkzeugdokumentation",
+          "zeile": 106,
+          "linktext": "Scenario for Blender"
+        }
+      ]
+    }
+  ]
+}
