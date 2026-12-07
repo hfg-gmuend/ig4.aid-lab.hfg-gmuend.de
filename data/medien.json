@@ -9,8 +9,11 @@
       "geholt": "2026-12-07",
       "darstellung": {
         "art": "akzent",
-        "grund": "#4a3e60"
-      }
+        "grund": "#4a3e60",
+        "glyphe": "hell",
+        "skala": 64
+      },
+      "herkunft": "favicon"
     },
     "apify.com": {
       "datei": "medien/icons/apify-com.svg",
@@ -19,8 +22,10 @@
       "bytes": 774,
       "geholt": "2026-12-07",
       "darstellung": {
-        "art": "weiss"
-      }
+        "art": "weiss",
+        "skala": 59
+      },
+      "herkunft": "favicon"
     },
     "arxiv.org": {
       "datei": "medien/icons/arxiv-org.svg",
@@ -29,8 +34,10 @@
       "bytes": 4298,
       "geholt": "2026-12-07",
       "darstellung": {
-        "art": "tinte"
-      }
+        "art": "tinte",
+        "skala": 52
+      },
+      "herkunft": "favicon"
     },
     "benji.org": {
       "datei": "medien/icons/benji-org.png",
@@ -39,8 +46,10 @@
       "bytes": 1371,
       "geholt": "2026-12-07",
       "darstellung": {
-        "art": "tinte"
-      }
+        "art": "tinte",
+        "skala": 100
+      },
+      "herkunft": "favicon"
     },
     "bitnoise.pl": {
       "datei": "medien/icons/bitnoise-pl.png",
@@ -50,8 +59,14 @@
       "geholt": "2026-12-07",
       "darstellung": {
         "art": "flaeche",
-        "grund": "#ffffff"
-      }
+        "grund": "#ffffff",
+        "skala": 63,
+        "versatz": [
+          -4,
+          0
+        ]
+      },
+      "herkunft": "favicon"
     },
     "collectivebrain.de": {
       "datei": "medien/icons/collectivebrain-de.svg",
@@ -60,8 +75,10 @@
       "bytes": 963,
       "geholt": "2026-12-07",
       "darstellung": {
-        "art": "weiss"
-      }
+        "art": "weiss",
+        "skala": 52
+      },
+      "herkunft": "favicon"
     },
     "composio.dev": {
       "datei": "medien/icons/composio-dev.svg",
@@ -70,18 +87,24 @@
       "bytes": 1546,
       "geholt": "2026-12-07",
       "darstellung": {
-        "art": "weiss"
-      }
+        "art": "akzent",
+        "grund": "#31aaff",
+        "glyphe": "dunkel",
+        "skala": 52
+      },
+      "herkunft": "favicon"
     },
     "cursor.com": {
-      "datei": "medien/icons/cursor-com.png",
-      "quelle": "https://cursor.com/favicon.ico",
-      "sha256": "409d7e25fea0c73f2836a3a47429dd31bb7caabe9a79b136d55da0add75aff56",
-      "bytes": 3677,
+      "datei": "medien/icons/cursor-com.svg",
+      "quelle": "https://svgl.app/library/cursor_light.svg",
+      "herkunft": "svgl",
+      "marke": "Cursor",
+      "sha256": "c483c02f78eb2619778fdd959e72a9adfac4844854472cd2653d4cbfd60e4d71",
+      "bytes": 793,
       "geholt": "2026-12-07",
       "darstellung": {
-        "art": "flaeche",
-        "grund": "#14120b"
+        "art": "tinte",
+        "skala": 52
       }
     },
     "designcouncil.org.uk": {
@@ -92,17 +115,26 @@
       "geholt": "2026-12-07",
       "darstellung": {
         "art": "flaeche",
-        "grund": "#dc1319"
-      }
+        "grund": "#dc1319",
+        "skala": 63,
+        "versatz": [
+          1,
+          -12
+        ]
+      },
+      "herkunft": "favicon"
     },
     "developers.figma.com": {
-      "datei": "medien/icons/developers-figma-com.png",
-      "quelle": "https://developers.figma.com/img/favicon.ico",
-      "sha256": "605ebc260f58214738b34d445ee11386155199aee8f53cc476629a7dd7c9f2ee",
-      "bytes": 1514,
+      "datei": "medien/icons/developers-figma-com.svg",
+      "quelle": "https://svgl.app/library/figma.svg",
+      "herkunft": "svgl",
+      "marke": "Figma",
+      "sha256": "5bcdea3417293412845b8298fe357fce3b192e8ff112d9b3fef315bc5cd127f6",
+      "bytes": 1087,
       "geholt": "2026-12-07",
       "darstellung": {
-        "art": "weiss"
+        "art": "weiss",
+        "skala": 52
       }
     },
     "dify.ai": {
@@ -113,29 +145,38 @@
       "geholt": "2026-12-07",
       "darstellung": {
         "art": "flaeche",
-        "grund": "#fefeff"
-      }
+        "grund": "#ffffff",
+        "skala": 88
+      },
+      "herkunft": "favicon"
     },
     "docs.firecrawl.dev": {
-      "datei": "medien/icons/docs-firecrawl-dev.png",
-      "quelle": "https://docs.firecrawl.dev/mintlify-assets/_mintlify/favicons/firecrawl/XqnL63rz4lpKQF4P/_generated/favicon/android-chrome-192x192.png",
-      "sha256": "9fa223622695996f4d7322ca97abdec7878ea29df4113d62f47bfd46e92e6930",
-      "bytes": 2217,
+      "datei": "medien/icons/docs-firecrawl-dev.svg",
+      "quelle": "https://svgl.app/library/firecrawl.svg",
+      "herkunft": "svgl",
+      "marke": "Firecrawl",
+      "sha256": "f5ecdf6ffce04ed6bc2fac2ed409f566bf5ea98c687b8d405942de1556174c9b",
+      "bytes": 1017,
       "geholt": "2026-12-07",
       "darstellung": {
-        "art": "flaeche",
-        "grund": "#ffffff"
+        "art": "akzent",
+        "grund": "#fa5d19",
+        "glyphe": "hell",
+        "skala": 52
       }
     },
     "docs.lottiefiles.com": {
-      "datei": "medien/icons/docs-lottiefiles-com.png",
-      "quelle": "https://docs.lottiefiles.com/favicon.ico",
-      "sha256": "191145746e081c27f28895f0bf23baf470af0b6823bedde33a4ebd15020a6cdc",
-      "bytes": 2882,
+      "datei": "medien/icons/docs-lottiefiles-com.svg",
+      "quelle": "https://svgl.app/library/lottiefiles.svg",
+      "herkunft": "svgl",
+      "marke": "LottieFiles",
+      "sha256": "27b842fc07666aab518bcdb728c9ee5a9c4195f91d357c659137bf69163036b9",
+      "bytes": 1237,
       "geholt": "2026-12-07",
       "darstellung": {
         "art": "flaeche",
-        "grund": "#02ddb4"
+        "grund": "#01ddb3",
+        "skala": 83
       }
     },
     "docs.wokwi.com": {
@@ -145,8 +186,10 @@
       "bytes": 4972,
       "geholt": "2026-12-07",
       "darstellung": {
-        "art": "tinte"
-      }
+        "art": "tinte",
+        "skala": 52
+      },
+      "herkunft": "favicon"
     },
     "doi.org": {
       "datei": "medien/icons/doi-org.png",
@@ -155,8 +198,10 @@
       "bytes": 5132,
       "geholt": "2026-12-07",
       "darstellung": {
-        "art": "voll"
-      }
+        "art": "voll",
+        "skala": 100
+      },
+      "herkunft": "favicon"
     },
     "elevenlabs.io": {
       "datei": "medien/icons/elevenlabs-io.svg",
@@ -166,27 +211,35 @@
       "geholt": "2026-12-07",
       "darstellung": {
         "art": "flaeche",
-        "grund": "#000000"
-      }
+        "grund": "#000000",
+        "skala": 119
+      },
+      "herkunft": "favicon"
     },
     "figma.com": {
       "datei": "medien/icons/figma-com.svg",
-      "quelle": "https://static.figma.com/app/icon/2/favicon.svg",
-      "sha256": "e6227b7dbc49c86da6f4ccfa02ba439428106b0ca627a0a33ea6ad1e09f335b3",
-      "bytes": 864,
+      "quelle": "https://svgl.app/library/figma.svg",
+      "herkunft": "svgl",
+      "marke": "Figma",
+      "sha256": "5bcdea3417293412845b8298fe357fce3b192e8ff112d9b3fef315bc5cd127f6",
+      "bytes": 1087,
       "geholt": "2026-12-07",
       "darstellung": {
-        "art": "weiss"
+        "art": "weiss",
+        "skala": 52
       }
     },
     "github.com": {
       "datei": "medien/icons/github-com.svg",
-      "quelle": "https://github.githubassets.com/assets/pinned-octocat-093da3e6fa40.svg",
-      "sha256": "e2c39927d004078983910c9017066f4257a1d80a7e2456753d1285938dd858e7",
-      "bytes": 1009,
+      "quelle": "https://svgl.app/library/github_light.svg",
+      "herkunft": "svgl",
+      "marke": "GitHub",
+      "sha256": "64568845c83d5e840e6a1fb7af1939fed14709636427ce9be2fbcdc14ac5e021",
+      "bytes": 997,
       "geholt": "2026-12-07",
       "darstellung": {
-        "art": "tinte"
+        "art": "tinte",
+        "skala": 52
       }
     },
     "github.khronos.org": {
@@ -197,8 +250,11 @@
       "geholt": "2026-12-07",
       "darstellung": {
         "art": "akzent",
-        "grund": "#d33535"
-      }
+        "grund": "#cd3333",
+        "glyphe": "hell",
+        "skala": 55
+      },
+      "herkunft": "favicon"
     },
     "herdr.dev": {
       "datei": "medien/icons/herdr-dev.png",
@@ -207,8 +263,10 @@
       "bytes": 4118,
       "geholt": "2026-12-07",
       "darstellung": {
-        "art": "voll"
-      }
+        "art": "voll",
+        "skala": 100
+      },
+      "herkunft": "favicon"
     },
     "howardlaws.design": {
       "datei": "medien/icons/howardlaws-design.png",
@@ -217,8 +275,10 @@
       "bytes": 2936,
       "geholt": "2026-12-07",
       "darstellung": {
-        "art": "voll"
-      }
+        "art": "voll",
+        "skala": 100
+      },
+      "herkunft": "favicon"
     },
     "hyperframes.heygen.com": {
       "datei": "medien/icons/hyperframes-heygen-com.png",
@@ -228,17 +288,22 @@
       "geholt": "2026-12-07",
       "darstellung": {
         "art": "dunkel",
-        "grund": "#171717"
-      }
+        "grund": "#171717",
+        "skala": 59
+      },
+      "herkunft": "favicon"
     },
     "instagram.com": {
-      "datei": "medien/icons/instagram-com.png",
-      "quelle": "https://static.cdninstagram.com/rsrc.php/yr/r/rzWiSjZRxk5.webp",
-      "sha256": "f93f88b665bbe1c689a09b8844bdeccb5fdc7b435234d68aa250227a7ca272bb",
-      "bytes": 8778,
+      "datei": "medien/icons/instagram-com.svg",
+      "quelle": "https://svgl.app/library/instagram-icon.svg",
+      "herkunft": "svgl",
+      "marke": "Instagram",
+      "sha256": "821d3a84a192e97a1744a140afd871e8a81d8f7b81fdc33cbf54e74f09ee6143",
+      "bytes": 7047,
       "geholt": "2026-12-07",
       "darstellung": {
-        "art": "voll"
+        "art": "voll",
+        "skala": 100
       }
     },
     "ischool.berkeley.edu": {
@@ -248,8 +313,10 @@
       "bytes": 5912,
       "geholt": "2026-12-07",
       "darstellung": {
-        "art": "voll"
-      }
+        "art": "voll",
+        "skala": 100
+      },
+      "herkunft": "favicon"
     },
     "kaoriemeryux.com": {
       "datei": "medien/icons/kaoriemeryux-com.png",
@@ -258,8 +325,10 @@
       "bytes": 3757,
       "geholt": "2026-12-07",
       "darstellung": {
-        "art": "voll"
-      }
+        "art": "voll",
+        "skala": 100
+      },
+      "herkunft": "favicon"
     },
     "karinadandia.com": {
       "datei": "medien/icons/karinadandia-com.png",
@@ -269,8 +338,10 @@
       "geholt": "2026-12-07",
       "darstellung": {
         "art": "flaeche",
-        "grund": "#ebf7fb"
-      }
+        "grund": "#ebf7fb",
+        "skala": 77
+      },
+      "herkunft": "favicon"
     },
     "kestra.io": {
       "datei": "medien/icons/kestra-io.svg",
@@ -279,28 +350,63 @@
       "bytes": 2364,
       "geholt": "2026-12-07",
       "darstellung": {
-        "art": "tinte"
+        "art": "tinte",
+        "skala": 52
+      },
+      "herkunft": "favicon"
+    },
+    "mobbin.com": {
+      "datei": "medien/icons/mobbin-com.svg",
+      "quelle": "https://mobbin.com/mobbin-marketing-pages/images/favicon.svg",
+      "herkunft": "favicon",
+      "sha256": "415b68d054ddea4ea62751f0d744bb12eb85744a7041b957a1dfaf390072ddfd",
+      "bytes": 368,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "flaeche",
+        "grund": "#000000",
+        "skala": 69
+      }
+    },
+    "monid.ai": {
+      "datei": "medien/icons/monid-ai.svg",
+      "quelle": "https://monid.ai/favicon.svg",
+      "herkunft": "favicon",
+      "sha256": "43d28910a78f8c9cd47ed19d6056fc6576eafb1b48a1a39e95101654660a0d24",
+      "bytes": 850,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "flaeche",
+        "grund": "#0016d7",
+        "skala": 83
       }
     },
     "motion.dev": {
       "datei": "medien/icons/motion-dev.svg",
-      "quelle": "https://motion.dev/favicon.svg",
-      "sha256": "01958f3da9eb8e0529fdb561bdd314853f20728fefdddbf4fc2d784160bdfa9d",
-      "bytes": 622,
+      "quelle": "https://svgl.app/library/motion.svg",
+      "herkunft": "svgl",
+      "marke": "Motion",
+      "sha256": "ff0bf6947b386cb13f8ae5705a64f200d19a585af37209d4a0d337881565e174",
+      "bytes": 455,
       "geholt": "2026-12-07",
       "darstellung": {
-        "art": "flaeche",
-        "grund": "#0b0b0c"
+        "art": "tinte",
+        "skala": 52
       }
     },
     "n8n.io": {
-      "datei": "medien/icons/n8n-io.png",
-      "quelle": "https://n8n.io/favicon.ico",
-      "sha256": "adf3d346ea3815cba8103c8856db1763f1117da3623024f29de4c4b38904d197",
-      "bytes": 2114,
+      "datei": "medien/icons/n8n-io.svg",
+      "quelle": "https://svgl.app/library/n8n.svg",
+      "herkunft": "svgl",
+      "marke": "n8n",
+      "sha256": "de2f3496ee97a2f7adeaa65b7e5cab617b425ab37aab4c14c87057a4e2af77f8",
+      "bytes": 1646,
       "geholt": "2026-12-07",
       "darstellung": {
-        "art": "weiss"
+        "art": "akzent",
+        "grund": "#ea4b71",
+        "glyphe": "hell",
+        "skala": 52
       }
     },
     "news.ycombinator.com": {
@@ -311,8 +417,10 @@
       "geholt": "2026-12-07",
       "darstellung": {
         "art": "flaeche",
-        "grund": "#ff6600"
-      }
+        "grund": "#ff6600",
+        "skala": 92
+      },
+      "herkunft": "favicon"
     },
     "nodered.org": {
       "datei": "medien/icons/nodered-org.png",
@@ -321,8 +429,10 @@
       "bytes": 2239,
       "geholt": "2026-12-07",
       "darstellung": {
-        "art": "voll"
-      }
+        "art": "voll",
+        "skala": 100
+      },
+      "herkunft": "favicon"
     },
     "openscad.org": {
       "datei": "medien/icons/openscad-org.png",
@@ -332,18 +442,24 @@
       "geholt": "2026-12-07",
       "darstellung": {
         "art": "dunkel",
-        "grund": "#171717"
-      }
+        "grund": "#171717",
+        "skala": 54
+      },
+      "herkunft": "favicon"
     },
     "paper.design": {
-      "datei": "medien/icons/paper-design.png",
-      "quelle": "https://paper.design/apple-touch-icon.png",
-      "sha256": "b4d47dacc338afe5026053d5b731462569786321a044c45ddaafbe53e91205c5",
-      "bytes": 867,
+      "datei": "medien/icons/paper-design.svg",
+      "quelle": "https://svgl.app/library/paper.svg",
+      "herkunft": "svgl",
+      "marke": "Paper",
+      "sha256": "a3932a51a52f7aa38e1c7b7dfaf6f7ccee6f01d89667534c4997d2e55fd31d4a",
+      "bytes": 165,
       "geholt": "2026-12-07",
       "darstellung": {
-        "art": "flaeche",
-        "grund": "#81acec"
+        "art": "akzent",
+        "grund": "#81adec",
+        "glyphe": "dunkel",
+        "skala": 52
       }
     },
     "paulmill.com": {
@@ -354,17 +470,22 @@
       "geholt": "2026-12-07",
       "darstellung": {
         "art": "flaeche",
-        "grund": "#18318a"
-      }
+        "grund": "#18318a",
+        "skala": 92
+      },
+      "herkunft": "favicon"
     },
     "playwright.dev": {
-      "datei": "medien/icons/playwright-dev.png",
-      "quelle": "https://playwright.dev/img/playwright-logo.ico",
-      "sha256": "896ccfb3e5685e71805993d1a24656b9657c91744454dd44239f3f1912c20a33",
-      "bytes": 3968,
+      "datei": "medien/icons/playwright-dev.svg",
+      "quelle": "https://svgl.app/library/playwright.svg",
+      "herkunft": "svgl",
+      "marke": "Playwright",
+      "sha256": "12d4dc0107deb4e8b9ab5f6e2b0d30034a887bd90ae2e34f342e74a25dd9f0d4",
+      "bytes": 5032,
       "geholt": "2026-12-07",
       "darstellung": {
-        "art": "weiss"
+        "art": "weiss",
+        "skala": 59
       }
     },
     "prism.designed.org": {
@@ -374,8 +495,10 @@
       "bytes": 5422,
       "geholt": "2026-12-07",
       "darstellung": {
-        "art": "weiss"
-      }
+        "art": "weiss",
+        "skala": 55
+      },
+      "herkunft": "favicon"
     },
     "product-on-purpose.github.io": {
       "datei": "medien/icons/product-on-purpose-github-io.svg",
@@ -385,28 +508,38 @@
       "geholt": "2026-12-07",
       "darstellung": {
         "art": "akzent",
-        "grund": "#5c7cfa"
-      }
+        "grund": "#5c7cfa",
+        "glyphe": "hell",
+        "skala": 59
+      },
+      "herkunft": "favicon"
     },
     "reddit.com": {
-      "datei": "medien/icons/reddit-com.png",
-      "quelle": "https://www.redditstatic.com/shreddit/assets/favicon/64x64.png",
-      "sha256": "1c9af108bbd8ddf4212cfa363007448e6ef687554e79a95f5e8cb33bd735889e",
-      "bytes": 4427,
+      "datei": "medien/icons/reddit-com.svg",
+      "quelle": "https://svgl.app/library/reddit.svg",
+      "herkunft": "svgl",
+      "marke": "Reddit",
+      "sha256": "8828c655276d02496250cf8f421b59ced6bb4a93a9894665e5b37a7076b17883",
+      "bytes": 9827,
       "geholt": "2026-12-07",
       "darstellung": {
-        "art": "voll"
+        "art": "voll",
+        "skala": 100
       }
     },
     "remotion.dev": {
-      "datei": "medien/icons/remotion-dev.png",
-      "quelle": "https://www.remotion.dev/img/favicon.png",
-      "sha256": "59e7d2e596d2139f89d4bfbab3ef7c196889d04f5b4efff8ed97bd9f7a3a77a6",
-      "bytes": 1838,
+      "datei": "medien/icons/remotion-dev.svg",
+      "quelle": "https://svgl.app/library/remotion.svg",
+      "herkunft": "svgl",
+      "marke": "Remotion",
+      "sha256": "b2347078552bdc8f93f970b04988c15fb6d6f5563752ed0a2afc3d65b1d7ef40",
+      "bytes": 3687,
       "geholt": "2026-12-07",
       "darstellung": {
         "art": "akzent",
-        "grund": "#0b85f4"
+        "grund": "#0b84f3",
+        "glyphe": "hell",
+        "skala": 72
       }
     },
     "scootch.dev": {
@@ -417,8 +550,10 @@
       "geholt": "2026-12-07",
       "darstellung": {
         "art": "flaeche",
-        "grund": "#abadaa"
-      }
+        "grund": "#abadaa",
+        "skala": 79
+      },
+      "herkunft": "favicon"
     },
     "sim.ai": {
       "datei": "medien/icons/sim-ai.svg",
@@ -428,8 +563,10 @@
       "geholt": "2026-12-07",
       "darstellung": {
         "art": "flaeche",
-        "grund": "#f8f8f8"
-      }
+        "grund": "#f8f8f8",
+        "skala": 88
+      },
+      "herkunft": "favicon"
     },
     "smithery.ai": {
       "datei": "medien/icons/smithery-ai.svg",
@@ -439,8 +576,10 @@
       "geholt": "2026-12-07",
       "darstellung": {
         "art": "flaeche",
-        "grund": "#c3ff00"
-      }
+        "grund": "#c3ff00",
+        "skala": 67
+      },
+      "herkunft": "favicon"
     },
     "souschefcooks.com": {
       "datei": "medien/icons/souschefcooks-com.png",
@@ -449,7 +588,22 @@
       "bytes": 8192,
       "geholt": "2026-12-07",
       "darstellung": {
-        "art": "voll"
+        "art": "voll",
+        "skala": 100
+      },
+      "herkunft": "favicon"
+    },
+    "squint.to": {
+      "datei": "medien/icons/squint-to.svg",
+      "quelle": "https://squint.to/icon.svg?icon.3r23wxflxg7hz.svg",
+      "herkunft": "favicon",
+      "sha256": "2ae8bdf512d9c9d058a0297e678c4ad2a67f656ee2841f2b8d7e51b02fcf60d1",
+      "bytes": 1652,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "flaeche",
+        "grund": "#ffffff",
+        "skala": 92
       }
     },
     "stacki.build": {
@@ -460,17 +614,23 @@
       "geholt": "2026-12-07",
       "darstellung": {
         "art": "akzent",
-        "grund": "#9c75f7"
-      }
+        "grund": "#9c75f7",
+        "glyphe": "hell",
+        "skala": 52
+      },
+      "herkunft": "favicon"
     },
     "storybook.js.org": {
       "datei": "medien/icons/storybook-js-org.svg",
-      "quelle": "https://storybook.js.org/icon.svg",
-      "sha256": "a092bd38c95cda941cb888e811528f70cd2518866bfeef71a0253d9abce0e0aa",
-      "bytes": 1516,
+      "quelle": "https://svgl.app/library/storybook.svg",
+      "herkunft": "svgl",
+      "marke": "Storybook",
+      "sha256": "de5d709c20339ecf7d9ab4c73ae570f6d2680f8dbfe4d17f5db22b834ed5babf",
+      "bytes": 1161,
       "geholt": "2026-12-07",
       "darstellung": {
-        "art": "voll"
+        "art": "voll",
+        "skala": 100
       }
     },
     "usehallmark.com": {
@@ -481,8 +641,10 @@
       "geholt": "2026-12-07",
       "darstellung": {
         "art": "flaeche",
-        "grund": "#fafaf9"
-      }
+        "grund": "#fafaf9",
+        "skala": 85
+      },
+      "herkunft": "favicon"
     },
     "ux.tools": {
       "datei": "medien/icons/ux-tools.svg",
@@ -491,8 +653,10 @@
       "bytes": 270,
       "geholt": "2026-12-07",
       "darstellung": {
-        "art": "tinte"
-      }
+        "art": "tinte",
+        "skala": 69
+      },
+      "herkunft": "favicon"
     },
     "vania-novikau.me": {
       "datei": "medien/icons/vania-novikau-me.svg",
@@ -501,8 +665,10 @@
       "bytes": 30876,
       "geholt": "2026-12-07",
       "darstellung": {
-        "art": "tinte"
-      }
+        "art": "tinte",
+        "skala": 59
+      },
+      "herkunft": "favicon"
     },
     "windmill.dev": {
       "datei": "medien/icons/windmill-dev.svg",
@@ -512,28 +678,36 @@
       "geholt": "2026-12-07",
       "darstellung": {
         "art": "dunkel",
-        "grund": "#171717"
-      }
+        "grund": "#171717",
+        "skala": 52
+      },
+      "herkunft": "favicon"
     },
     "x.com": {
-      "datei": "medien/icons/x-com.png",
-      "quelle": "https://abs.twimg.com/responsive-web/client-web/icon-ios.77d25eba.png",
-      "sha256": "7ded64a71b3ec5a85be9e62df41f63dd3d783b8deb6d7b0816c35f178e10bf46",
-      "bytes": 4204,
+      "datei": "medien/icons/x-com.svg",
+      "quelle": "https://svgl.app/library/x.svg",
+      "herkunft": "svgl",
+      "marke": "X (formerly Twitter)",
+      "sha256": "e88ffa80c72f1a6b99e31b2c2c9c667ce3f19a4c8a45ef8d6c92e90a454d8a00",
+      "bytes": 417,
       "geholt": "2026-12-07",
       "darstellung": {
-        "art": "flaeche",
-        "grund": "#000000"
+        "art": "tinte",
+        "skala": 52
       }
     },
     "youtube.com": {
-      "datei": "medien/icons/youtube-com.png",
-      "quelle": "https://www.youtube.com/s/desktop/f20cf4c8/img/favicon_32x32.png",
-      "sha256": "88091a82b4414f91a7448493f84bd12e3448900bb9ffed0ca488c0b8d32c4104",
-      "bytes": 2279,
+      "datei": "medien/icons/youtube-com.svg",
+      "quelle": "https://svgl.app/library/youtube.svg",
+      "herkunft": "svgl",
+      "marke": "YouTube",
+      "sha256": "419a6bc647bab83c249709bed0ae67c8f44ce42d8dda1be202ab5a3cdb187372",
+      "bytes": 516,
       "geholt": "2026-12-07",
       "darstellung": {
-        "art": "weiss"
+        "art": "flaeche",
+        "grund": "#ff0000",
+        "skala": 150
       }
     }
   },

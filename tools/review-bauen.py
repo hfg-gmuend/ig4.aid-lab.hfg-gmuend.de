@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Setzt die Review-Seite für das Design-Feedback zusammen (Runde 3).
+"""Setzt die Review-Seite für das Design-Feedback zusammen (Runde 4).
 
 Eine Datei mit der Website wie unter docs/, eingebetteten Schriften und Bildern
-sowie dem Feedback-Panel. Das Feedback aus Runde 2 kommt aus .intern/feedback-runde-2/
-(gesichert aus den Sammlungen runde2-bauteile und runde2-markierungen des Artefakts).
+sowie dem Feedback-Panel. Das Feedback der Vorrunde kommt aus .intern/feedback-runde-N/
+(gesichert aus den Sammlungen rundeN-bauteile und rundeN-markierungen des Artefakts).
 Ausgabe unter entwurf/ausgabe/ (nicht veröffentlicht):
 - ig4-design-review.html        Inhalt für das Artefakt (ohne Dokumentgerüst)
 - ig4-design-review-lokal.html  dieselbe Seite als vollständiges Dokument zum lokalen Öffnen
@@ -19,7 +19,8 @@ ROOT = Path(__file__).resolve().parent.parent
 ENTWURF = ROOT / "entwurf"
 AUSGABE = ENTWURF / "ausgabe"
 DOCS = ROOT / "docs"
-VORRUNDE = ROOT / ".intern" / "feedback-runde-2"
+VORRUNDE_NR = 3
+VORRUNDE = ROOT / ".intern" / f"feedback-runde-{VORRUNDE_NR}"
 MIME = {".png": "image/png", ".svg": "image/svg+xml", ".jpg": "image/jpeg", ".woff2": "font/woff2"}
 
 spec = importlib.util.spec_from_file_location("website_bauen", ROOT / "tools" / "website-bauen.py")
@@ -44,7 +45,7 @@ def schriften():
 def vorrunde():
     """Feedback der Vorrunde je Bauteil und je Markierung, mit der Dokument-ID als Schlüssel."""
     ergebnis = {"bauteile": {}, "markierungen": {}}
-    for art, ordner in (("bauteile", "runde2-bauteile"), ("markierungen", "runde2-markierungen")):
+    for art, ordner in (("bauteile", f"runde{VORRUNDE_NR}-bauteile"), ("markierungen", f"runde{VORRUNDE_NR}-markierungen")):
         for datei in sorted((VORRUNDE / ordner).glob("*.json")):
             dok = json.loads(datei.read_text(encoding="utf-8"))
             ergebnis[art][dok.get("id", datei.stem)] = dok.get("data", dok)
@@ -73,7 +74,7 @@ def main():
     leiste = """
 <header class="rv-leiste" data-leiste-rv>
   <div class="rv-leiste-innen">
-    <p class="rv-titel"><strong>IG4 Ressourcen</strong> <span>Review Runde 3</span></p>
+    <p class="rv-titel"><strong>IG4 Ressourcen</strong> <span>Review Runde 4</span></p>
     <div class="rv-gruppe" role="group" aria-label="Breite">
       <button type="button" data-ui="breite" data-wert="mobil" aria-pressed="false">Mobil</button>
       <button type="button" data-ui="breite" data-wert="tablet" aria-pressed="false">Tablet</button>
@@ -93,10 +94,10 @@ def main():
     panel = """
 <aside class="rv-panel" id="rv-panel" data-panel aria-labelledby="rv-panel-titel">
   <div class="rv-panel-kopf">
-    <h2 id="rv-panel-titel">Feedback Runde 3</h2>
+    <h2 id="rv-panel-titel">Feedback Runde 4</h2>
     <p class="rv-status" data-speicherstatus role="status"></p>
   </div>
-  <p class="rv-hinweis">Je Bauteil steht, was du in Runde 2 gesagt hast und was umgesetzt ist. Wähle „Passt“ oder „Ändern“ und schreib dazu, was anders werden soll. Die Website reagiert wie veröffentlicht: Tabs, Leiste, Suche und Taste <kbd>/</kbd> funktionieren.</p>
+  <p class="rv-hinweis">Je Bauteil steht, was du in Runde 3 gesagt hast und was umgesetzt ist. Wähle „Passt“ oder „Ändern“ und schreib dazu, was anders werden soll. Die Website reagiert wie veröffentlicht: Tabs, Leiste, Suche und Taste <kbd>/</kbd> funktionieren.</p>
   <ol class="rv-bauteile" data-bauteile></ol>
   <section class="rv-block" aria-labelledby="rv-m-titel">
     <h3 id="rv-m-titel">Markierte Stellen</h3>

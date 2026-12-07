@@ -1,0 +1,7 @@
+Logo AI+D Lab (AI+Design Lab, HfG Schwäbisch Gmünd), unverändert übernommen. Der Builder setzt es inline in den Kopf
+und färbt Schwarz als currentColor ein (hell: Tinte, dunkel: Weiß).
+Quelle: https://aid-lab.hfg-gmuend.de/_astro/aid-logo.CtJZLeQY_1xqzjd.svg (Kopf von https://aid-lab.hfg-gmuend.de/)
+Abgerufen: 2026-12-07, auf Rons Hinweis aus dem Design-Review Runde 3. Marke des AI+D Lab der HfG Schwäbisch Gmünd.
+
+sha256 je Datei:
+8e0c25b88fa2e1ab91baf238f4cffc140aa3fcf9775f63748ef6f9018b9162fa  aid-logo.svg

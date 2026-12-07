@@ -1,23 +1,22 @@
 {
   "use strict";
-  // Runde 3: Bauteile mit Rons Feedback aus Runde 2 (aus #vorrunde) und der Umsetzung.
-  // vor: IDs aus runde2-bauteile, marken: IDs aus runde2-markierungen.
+  // Runde 4: Bauteile mit Rons Feedback aus Runde 3 (aus #vorrunde) und der Umsetzung.
+  // vor: IDs aus runde3-bauteile, marken: IDs aus runde3-markierungen.
   const BAUTEILE = [
-    { id: "gesamt", titel: "Gesamteindruck", ziel: ".kopf", vor: ["gesamt", "sonstiges"], umsetzung: "Charakter unverändert. Alle offenen Punkte aus Runde 2 und deine fünf markierten Stellen sind umgesetzt, Details je Bauteil. Was in Runde 2 passte (Ansichten, Seitenindex, Typografie, Farbe, Bewegung), ist gleich geblieben." },
-    { id: "leiste", titel: "Schwebende Leiste", ziel: ".leiste", vor: ["leiste"], marken: ["5clpuvf400kerw4hadb7"], umsetzung: "Ganz rund wie die Tabs. Icons und Beschriftung sind neutral. Aktiv ist eine helle Pille wie bei den Tabs, nur die aktive Station leuchtet leicht in ihrer Farbe. Alle Ziele sind gleich breit, „Inhalt“ quillt nicht mehr auf." },
-    { id: "suche", titel: "Suche und Filter", ziel: ".suche", vor: ["suche"], umsetzung: "Suchfeld, Tastenhinweis, Leeren-Knopf und Herkunftsfilter sind rund wie die Tabs. Das Verhalten beim Tippen ist unverändert." },
-    { id: "mobil", titel: "Mobilansicht", ziel: ".kopf", breite: "mobil", vor: ["mobil"], marken: ["5clpuvf400kerw4hadb7"], umsetzung: "Tabs, Suche und Leiste nutzen die Breite und stehen 12 px vom Rand. Die Tabs teilen sich die Breite, die Leiste hat fünf gleich breite Ziele. Die drei Stationen stehen in den Einstiegen als Zeilen untereinander." },
-    { id: "scrollen", titel: "Weiches Scrollen und Sprungziele", ziel: ".seitenindex", breite: "voll", vor: ["katalogkopf"], marken: ["mkrc6s6cn3rn8s7tejii", "lc0l07yunf1q1yqpwqba"], umsetzung: "Alle Sprünge scrollen weich: Seitenindex, Leiste, Inhalt, Tags, Vertiefungen und Tabs, jetzt auch hier im Artefakt. Der Review-Fassung fehlte bisher die Regel dafür. Katalogbereiche und Stationen landen auf derselben Linie, 88 px unter der Oberkante, auch die letzte Station. Mit „Bewegung reduzieren“ im System springt die Seite weiterhin direkt." },
-    { id: "icons", titel: "Favicons und Farbe", ziel: "#bereich-methoden-forschung-und-kritik", vor: ["icons", "eintrag"], umsetzung: "Wie bei der Referenz sitzt jedes Favicon in einem Kreis in seiner Farbe. Ein Skript misst jedes Icon und wählt die Darstellung: 17 mit eigener Fläche, 10 füllend, 5 als weiße Glyphe auf der Markenfarbe, 7 schwarz auf Weiß oder weiß auf Dunkelgrau je nach Modus (GitHub, Wokwi, Kestra …), 9 auf Weiß, 3 auf Dunkel. Wokwi und drei weitere SVGs schalteten im Dunkelmodus auf Weiß und verschwanden auf dem hellen Kreis. Das ist behoben." },
-    { id: "einstiege", titel: "Vertiefungen in den Einstiegen", ziel: "#material-ordnen .deeper", vor: ["einstiege"], marken: ["ki6devcg0f5vw6bkokr7"], umsetzung: "Die Beschreibung steht in einer eigenen Spalte mit begrenzter Zeilenlänge. „Im Katalog“ steht rechts auf Höhe des Titels. Text und Verweis laufen nicht mehr ineinander." },
-    { id: "wege", titel: "Drei Stationen auf einen Blick (neu)", ziel: ".wege", vor: [], umsetzung: "Neu oben in den Einstiegen: die drei Stationen mit Kachel und den Werkzeugen der Vorführung, ein Klick scrollt zur Station. Für das Ende der Stunde öffnet index.html#einstiege mit Tabs und allen drei Wegen im Bild, auch bei 1280 × 720." },
-    { id: "leer", titel: "Keine Treffer", ziel: "[data-leer]", aktion: "leer", vor: [], marken: ["77h6znobmvohouyopo33"], umsetzung: "Statt des Satzes eine kleine Zeichnung in den Farben der Seite: leere Katalogzeilen und eine Lupe mit ratlosem Gesicht, die sich langsam bewegt. Darunter „Suche zurücksetzen“. Für Screenreader steht der Satz weiter da, die Leiste meldet „Keine Treffer“." },
-    { id: "fuss", titel: "Fußzeile", ziel: "#fuss", vor: ["fuss", "hfg"], umsetzung: "Deutlich mehr Abstand zwischen den Zeilen (18 statt 6 px). „Workflow-Werkstatt“ und der doppelte HfG-Link sind raus: Studiengang, Labor und HfG stehen in einer Zeile, darunter Impressum und Datenschutz, dann die Lizenzen. Die HfG-Rubrik bleibt von der Website genommen." },
+    { id: "gesamt", titel: "Gesamteindruck", ziel: ".kopf", vor: ["gesamt"], umsetzung: "Alle offenen Punkte aus Runde 3 und beide markierten Stellen sind umgesetzt. Was passte (Leiste, Mobil, Scrollen, Vertiefungen), ist unverändert." },
+    { id: "marke", titel: "AI+D-Logo im Kopf (neu)", ziel: ".kopf", vor: [], marken: ["872qngfz135hngcxi879"], umsetzung: "Statt des generischen Zeichens steht das Logo des AI+D Lab, unverändert von aid-lab.hfg-gmuend.de übernommen. Es ist einfarbig und folgt dem Farbmodus: Tinte im Hellen, Weiß im Dunkeln. Ein eigenes SVG der HfG hat die Gamedesign-Seite nicht, sie nutzt eine Textmarke." },
+    { id: "suche", titel: "Suche mit Filterknopf und Vorschlägen", ziel: ".suche-zeile", aktion: "vorschlaege", vor: ["suche"], umsetzung: "Rechts neben der Suche sitzt ein runder Filterknopf wie in deinem Bild. Ein Klick darauf oder ins leere Suchfeld öffnet ein Feld mit Herkunft und häufigen Begriffen. Begriffe stehen dort nur mit mindestens zwei Treffern, etwa Figma, Kestra, MCP, Skill, Blender und 3D. Weil die Suche oben schwebt, sind die Filter so jederzeit erreichbar. Beim Tippen verschwindet das Feld, Esc schließt es. Ist ein Filter aktiv, zeigt der Knopf einen Punkt. Die Herkunft-Chips unter der Suche bleiben." },
+    { id: "icons", titel: "Logos von svgl.app und Größen", ziel: "#bereich-praxis-und-community", vor: ["icons"], umsetzung: "Reihenfolge wie gewünscht: zuerst ein SVG von svgl.app (16 Hosts, etwa GitHub, X, Instagram, Reddit, YouTube, Figma, Storybook, Playwright, Remotion, n8n), sonst das Favicon (38), sonst ein Platzhalter (3). Das Skript misst jetzt jede Glyphe und skaliert sie auf dieselbe Größe im Kreis. Reddit und Instagram sind nicht mehr zu groß. Farbige Glyphen stehen wie Heroku in der Referenz auf ihrer Markenfarbe, bei hellen Marken wie GoCardless mit dunkler Glyphe." },
+    { id: "texte", titel: "Beschreibungen pstack und tstack", ziel: "#quelle-pstack", vor: [], marken: ["5gzo1ehbkyzl606gl353"], umsetzung: "Der Satz stammte aus dem Slack-Quellencheck: Dort waren nur die Kurznamen genannt, und die Recherche hatte ihre Zuordnungsvermutung in die Notiz geschrieben. Jetzt beschreiben die Notizen die Pakete selbst, belegt durch plugin.json und README. Der Hinweis auf die Zuordnung steht nur noch intern in Quellen.md." },
+    { id: "neu", titel: "Squint, Mobbin und Monid (neu)", ziel: "#quelle-squint", vor: [], umsetzung: "Alle drei stehen unter Werkzeugdokumentation, geprüft auf Startseite, MCP-Seite und Preisen. Squint und Mobbin stehen bei Paper, Monid bei Composio. Kosten und Grenzen stehen dabei: Mobbin-MCP nur in Pro und Team, Monid zahlt pro Aufruf." },
+    { id: "leer", titel: "Keine Treffer", ziel: "[data-leer]", aktion: "leer", vor: ["leer"], umsetzung: "Die Lupe ist jetzt das Lucide-Icon „search“ ohne Gesicht. Die blassen Katalogzeilen und die langsame Bewegung bleiben." },
+    { id: "wege", titel: "Wegweiser beim Überfahren", ziel: ".wege", vor: ["wege"], umsetzung: "Beim Überfahren wird die Karte leicht abgedunkelt und in ihrer Stationsfarbe getönt. Dazu gibt es ein schwächeres Leuchten in derselben Farbe." },
+    { id: "leuchten", titel: "Leuchten der aktiven Station", ziel: ".leiste", vor: ["fuss"], umsetzung: "Deine Notiz unter „Fußzeile“ habe ich auf die Leiste bezogen, die dort über der Fußzeile schwebt. Die aktive Station ist jetzt eine neutrale Pille mit weißem Icon im Dunkeln und nur noch einem schwachen Leuchten. Der grüne Statuspunkt in der Fußzeile leuchtet ebenfalls schwächer." },
     { id: "sonstiges", titel: "Sonstiges und Wünsche", ziel: null, ohneWahl: true, vor: [], umsetzung: "" },
   ];
   const WAHL = [["passt", "Passt"], ["aendern", "Ändern"], ["offen", "Offen"]];
-  const SAMMLUNG = "runde3-bauteile";
-  const MARKIERUNGEN = "runde3-markierungen";
+  const SAMMLUNG = "runde4-bauteile";
+  const MARKIERUNGEN = "runde4-markierungen";
 
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
@@ -32,14 +31,14 @@
 
   // ── Ansicht: Breite und Farbmodus ────────────────────
   const ui = { breite: "voll", modus: "system" };
-  try { Object.assign(ui, JSON.parse(localStorage.getItem("ig4-review3-ui") || "{}")); } catch (e) {}
+  try { Object.assign(ui, JSON.parse(localStorage.getItem("ig4-review4-ui") || "{}")); } catch (e) {}
 
   function anwenden() {
     buehne.dataset.breite = ui.breite;
     if (ui.modus === "system") site.removeAttribute("data-theme");
     else site.setAttribute("data-theme", ui.modus === "hell" ? "light" : "dark");
     for (const b of $$("[data-ui]")) b.setAttribute("aria-pressed", String(ui[b.dataset.ui] === b.dataset.wert));
-    try { localStorage.setItem("ig4-review3-ui", JSON.stringify(ui)); } catch (e) {}
+    try { localStorage.setItem("ig4-review4-ui", JSON.stringify(ui)); } catch (e) {}
   }
   for (const b of $$("[data-ui]")) b.addEventListener("click", () => { ui[b.dataset.ui] = b.dataset.wert; anwenden(); });
 
@@ -80,8 +79,8 @@
 
   // ── Speicher: Artefakt-Datenbank, sonst lokal ───────
   const lokal = {
-    lesen() { try { return JSON.parse(localStorage.getItem("ig4-review3-feedback") || "{}"); } catch (e) { return {}; } },
-    schreiben(d) { try { localStorage.setItem("ig4-review3-feedback", JSON.stringify(d)); return true; } catch (e) { return false; } },
+    lesen() { try { return JSON.parse(localStorage.getItem("ig4-review4-feedback") || "{}"); } catch (e) { return {}; } },
+    schreiben(d) { try { localStorage.setItem("ig4-review4-feedback", JSON.stringify(d)); return true; } catch (e) { return false; } },
   };
   let db = null;
   const daten = { bauteile: {}, markierungen: [] };
@@ -123,6 +122,15 @@
       const z = element("button", "rv-zeigen", "Zeigen");
       z.type = "button";
       z.addEventListener("click", () => {
+        if (b.aktion === "vorschlaege") {
+          if (location.hash !== "#katalog") location.hash = "katalog";
+          setTimeout(() => {
+            zeigen(b.ziel, { breite: b.breite });
+            const knopf = $("[data-filter-knopf]", site);
+            if (knopf.getAttribute("aria-expanded") !== "true") knopf.click();
+          }, 120);
+          return;
+        }
         if (b.aktion === "leer") {
           // Leeren Zustand vorführen: Suchbegriff ohne Treffer eintragen.
           if (location.hash !== "#katalog") location.hash = "katalog";
@@ -141,7 +149,7 @@
     for (const k of b.marken || []) if (vorrunde.markierungen?.[k]?.notiz) notizen.push(`Markierte Stelle: ${vorrunde.markierungen[k].notiz}`);
     if (notizen.length) {
       const d = element("details", "rv-runde1");
-      d.append(element("summary", null, "Dein Feedback aus Runde 2"));
+      d.append(element("summary", null, "Dein Feedback aus Runde 3"));
       for (const n of [...new Set(notizen)]) d.append(element("p", null, n));
       li.append(d);
     }
@@ -300,7 +308,7 @@
 
   // ── Export als Text ──────────────────────────────────
   function exportText() {
-    const zeilen = ["# IG4 Design-Review · Runde 3", ""];
+    const zeilen = ["# IG4 Design-Review · Runde 4", ""];
     for (const b of BAUTEILE) {
       const d = daten.bauteile[b.id] || {};
       if (!d.notiz && (!d.wahl || d.wahl === "offen")) continue;

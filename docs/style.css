@@ -82,7 +82,7 @@ html:has(.site){background:#ffffff}
 
 /* ── Kopf ────────────────────────────────────────────── */
 .kopf{padding-top:104px}
-.mark{display:block;width:36px;height:36px;color:var(--ink)}
+.mark{display:block;width:auto;height:30px;color:var(--ink)}
 .kopf h1{margin-top:32px;font-size:16px;line-height:24px;color:var(--text)}
 .kopf h1 strong{font-weight:600;color:var(--ink)}
 .lead{margin-top:24px;max-width:48ch;color:var(--muted);line-height:25px}
@@ -97,8 +97,9 @@ html:has(.site){background:#ffffff}
 .ansicht-titel{font-size:14px;line-height:20px;color:var(--muted)}
 .ansicht-lead{margin-top:12px;color:var(--muted);line-height:25px}
 
-/* ── Suche: schwebt oben, bleibt stabil ──────────────── */
-.suche{position:sticky;top:calc(var(--site-top,0px) + 12px);z-index:6;display:flex;align-items:center;gap:10px;height:var(--suche-hoehe);padding:0 7px 0 18px;border-radius:999px;background:var(--bar-bg);-webkit-backdrop-filter:saturate(180%) blur(16px);backdrop-filter:saturate(180%) blur(16px);box-shadow:0 0 0 1px var(--line-strong);transition:box-shadow .2s}
+/* ── Suche: schwebt oben, bleibt stabil. Rechts der Filterknopf, darunter auf Wunsch die Vorschläge ── */
+.suche-zeile{position:sticky;top:calc(var(--site-top,0px) + 12px);z-index:6;display:flex;gap:8px}
+.suche{flex:1;min-width:0;display:flex;align-items:center;gap:10px;height:var(--suche-hoehe);padding:0 7px 0 18px;border-radius:999px;background:var(--bar-bg);-webkit-backdrop-filter:saturate(180%) blur(16px);backdrop-filter:saturate(180%) blur(16px);box-shadow:0 0 0 1px var(--line-strong);transition:box-shadow .2s}
 .suche:focus-within{box-shadow:0 0 0 2px var(--ink)}
 .suche-icon{display:inline-grid;color:var(--muted)}
 .suche input{flex:1;min-width:0;height:100%;padding:0;border:0;background:transparent;color:var(--ink);font-size:16px;outline:none;-webkit-appearance:none;appearance:none}
@@ -106,9 +107,21 @@ html:has(.site){background:#ffffff}
 .suche input::-webkit-search-cancel-button{display:none}
 .suche input:focus-visible{outline:none}
 .kbd-hint{display:inline-grid;place-items:center;min-width:24px;height:24px;margin-right:6px;padding:0 7px;border:1px solid var(--line-strong);border-radius:999px;font:12px/1 var(--mono);color:var(--muted)}
-.suche:focus-within .kbd-hint,.suche[data-gefuellt] .kbd-hint{display:none}
+.suche:focus-within .kbd-hint,.suche-zeile[data-gefuellt] .kbd-hint{display:none}
 .suche-leeren{display:inline-grid;place-items:center;width:34px;height:34px;border:0;border-radius:999px;background:transparent;color:var(--muted);transition:background-color .15s,color .15s}
 .suche-leeren:hover{background:var(--chip);color:var(--ink)}
+.filter-knopf{position:relative;display:inline-grid;place-items:center;flex:none;width:var(--suche-hoehe);height:var(--suche-hoehe);padding:0;border:0;border-radius:50%;background:var(--bar-bg);-webkit-backdrop-filter:saturate(180%) blur(16px);backdrop-filter:saturate(180%) blur(16px);box-shadow:0 0 0 1px var(--line-strong);color:var(--muted);transition:background-color .2s,color .2s,box-shadow .2s}
+.filter-knopf:hover,.filter-knopf[aria-expanded=true]{background:var(--chip);color:var(--ink)}
+.filter-knopf[aria-expanded=true]{box-shadow:0 0 0 1px var(--ink)}
+.filter-knopf .icon{width:18px;height:18px}
+.filter-punkt{position:absolute;top:12px;right:12px;width:8px;height:8px;border-radius:50%;background:var(--ink);box-shadow:0 0 0 2px var(--bg)}
+.vorschlaege{position:absolute;top:calc(100% + 8px);left:0;right:0;max-height:min(60dvh,420px);overflow:auto;padding:16px 18px 18px;border-radius:24px;background:var(--bg);box-shadow:0 0 0 1px var(--line-strong),var(--shadow)}
+.vorschlaege:not([hidden]){animation:vorschlaege-auf .18s cubic-bezier(.2,0,0,1)}
+@keyframes vorschlaege-auf{from{opacity:0;transform:translateY(-4px)}}
+.vorschlaege-titel{font-size:13px;line-height:18px;color:var(--muted)}
+.vorschlaege-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.vorschlaege-chips+.vorschlaege-titel{margin-top:18px}
+.chip-begriff{padding-left:13px}
 
 /* Herkunft */
 .herkunft{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
@@ -119,18 +132,17 @@ html:has(.site){background:#ffffff}
 .chip-bild .icon{width:14px;height:14px}
 .chip-zahl{font:13px var(--mono);font-weight:400}
 .leer{display:grid;place-items:center;gap:20px;padding:36px 0 64px;text-align:center}
-.leer-bild{display:block;width:200px;max-width:52%;height:auto;overflow:visible}
+.leer-bild{position:relative;width:200px;max-width:52%}
+.leer-zeilen{display:block;width:100%;height:auto}
 .leer-zeilen circle,.leer-zeilen rect{fill:var(--chip)}
-.leer-glas{fill:var(--bg);fill-opacity:.88;stroke:var(--muted);stroke-width:5}
-.leer-auge{fill:var(--muted)}
-.leer-mund{fill:none;stroke:var(--muted);stroke-width:2.5;stroke-linecap:round}
-.leer-griff{stroke:var(--muted);stroke-width:10;stroke-linecap:round}
-.leer-lupe{transform-box:view-box;transform-origin:152px 70px}
+/* Lupe aus Lucide, Glas deckt die Zeilen leicht ab */
+.leer-lupe{position:absolute;left:50%;top:10%;width:46%;aspect-ratio:1;color:var(--muted);border-radius:50%;background:radial-gradient(circle at 45.8% 45.8%,color-mix(in srgb,var(--bg) 88%,transparent) 0 30%,transparent 31%)}
+.leer-lupe .icon{width:100%;height:100%;stroke-width:1.6}
 .leer .chip{padding:4px 14px 4px 11px}
 .leer .chip .icon{width:15px;height:15px}
 @media (prefers-reduced-motion:no-preference){
   .leer:not([hidden]) .leer-lupe{animation:lupe 3.6s cubic-bezier(.45,0,.55,1) infinite}
-  @keyframes lupe{0%,100%{transform:translate(0,0) rotate(0)}30%{transform:translate(-34px,4px) rotate(-8deg)}62%{transform:translate(-14px,-6px) rotate(4deg)}}
+  @keyframes lupe{0%,100%{transform:translate(0,0) rotate(0)}30%{transform:translate(-30px,4px) rotate(-8deg)}62%{transform:translate(-12px,-5px) rotate(4deg)}}
 }
 
 /* ── Katalog ─────────────────────────────────────────── */
@@ -143,15 +155,17 @@ html:has(.site){background:#ffffff}
 .collection .intro{flex-basis:100%;margin-top:10px;color:var(--muted);line-height:25px}
 .entries{margin-top:12px}
 
-/* Favicon im Kreis wie auf alasdairmonk.com. Die Darstellung kommt aus data/medien.json (tools/medien-holen.py):
-   voll = eigenes Bild füllt den Kreis, flaeche = Kreis in der Flächenfarbe, akzent = weiße Glyphe auf Markenfarbe,
-   tinte = einfarbig, folgt dem Farbmodus, weiss/dunkel = Glyphe auf festem hellem oder dunklem Kreis. */
-.logo,.chip-bild{--grund:var(--logo-bg)}
+/* Logo im Kreis wie auf alasdairmonk.com. Darstellung, Skala und Versatz kommen aus data/medien.json (tools/medien-holen.py):
+   voll = eigenes Bild füllt den Kreis, flaeche = Kreis in der Flächenfarbe, akzent = Glyphe weiß (bei hellen Marken schwarz)
+   auf Markenfarbe, tinte = einfarbig, folgt dem Farbmodus, weiss/dunkel = Glyphe auf festem hellem oder dunklem Kreis.
+   --skala hält jede Glyphe gleich groß, --dx/--dy setzen sie mittig. */
+.logo{--grund:var(--logo-bg)}
+.chip-bild{--grund:var(--bg)}
 .logo{display:inline-grid;place-items:center;flex:none;width:36px;height:36px;border-radius:50%;background:var(--grund);box-shadow:inset 0 0 0 1px var(--logo-ring);overflow:hidden}
-.logo img,.chip-bild img{display:block;width:56%;height:56%;object-fit:contain}
-.logo-voll img{width:108%;height:108%;max-width:none;object-fit:cover}
-.logo-flaeche img{width:76%;height:76%}
+.logo img,.chip-bild img{display:block;grid-area:1/1;width:var(--skala,56%);height:var(--skala,56%);max-width:none;object-fit:contain;transform:translate(var(--dx,0),var(--dy,0))}
+.logo-voll img,.chip-bild.logo-voll img{width:100%;height:100%;object-fit:cover}
 .logo-akzent img{filter:brightness(0) invert(1)}
+.logo-akzent.glyphe-dunkel img{filter:brightness(0)}
 .logo-tinte{--grund:var(--tinte-bg)}
 .logo-tinte img{filter:var(--tinte-filter)}
 .logo-weiss{--grund:#ffffff}
@@ -190,7 +204,7 @@ html:has(.site){background:#ffffff}
 .wege{margin-top:28px}
 .wege ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 .weg a{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto 1fr;gap:14px 12px;height:100%;padding:14px 14px 16px;border-radius:18px;background:var(--bg);box-shadow:0 0 0 1px var(--line-strong);transition:background-color .2s,box-shadow .2s}
-.weg a:hover{background:var(--hover);box-shadow:0 0 0 1px var(--line-strong),0 10px 28px -16px color-mix(in srgb,var(--st) 70%,transparent)}
+.weg a:hover{background:color-mix(in srgb,var(--st) 7%,var(--chip));box-shadow:0 0 0 1px color-mix(in srgb,var(--st) 28%,var(--line-strong)),0 8px 22px -16px color-mix(in srgb,var(--st) 55%,transparent)}
 .weg .kachel{grid-column:1;grid-row:1}
 .weg-text{grid-column:1/3;grid-row:2;display:grid;align-content:start;gap:2px}
 .weg-marke{font-size:13px;line-height:18px;color:var(--muted)}
@@ -215,14 +229,12 @@ html:has(.site){background:#ffffff}
 .karte{position:relative;display:flex;flex-direction:column;padding:8px 8px 12px;margin:-8px;border-radius:16px;transition:background-color .15s}
 .karte:hover{background:var(--hover)}
 .karte-bild{display:block;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:var(--chip);box-shadow:0 0 0 1px var(--line-strong)}
-.karte-bild img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.2,0,0,1)}
-.karte:hover .karte-bild img{transform:scale(1.025)}
+.karte-bild>img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.2,0,0,1)}
+.karte:hover .karte-bild>img{transform:scale(1.025)}
 .bild-leer{display:grid;place-items:center;height:100%}
 .bild-leer .logo{width:64px;height:64px}
-.bild-leer .logo img{width:36px;height:36px}
 .karte-kopf{display:flex;align-items:center;gap:8px;margin-top:12px}
 .karte-kopf .logo{width:22px;height:22px;flex:none}
-.karte-kopf .logo img{width:14px;height:14px}
 .karte-kopf .logo-leer .icon{width:13px;height:13px}
 .karte a{font-size:15px;line-height:22px;font-weight:500;color:var(--ink)}
 .karte a::before{content:"";position:absolute;inset:0;border-radius:16px}
@@ -271,7 +283,7 @@ html:has(.site){background:#ffffff}
 .leiste-nav a:hover,.leiste-nav button:hover,.leiste-nav [aria-expanded=true]{background:var(--chip);color:var(--ink)}
 .leiste-nav :is(a,button):active .icon{transform:scale(.9)}
 /* Aktiv: neutrale Pille wie bei den Tabs, die Station leuchtet leicht in ihrer Farbe */
-.leiste-nav a[aria-current]{background:color-mix(in srgb,var(--st) 10%,var(--pill-active));color:var(--ink);box-shadow:0 0 0 1px color-mix(in srgb,var(--st) 32%,var(--line-strong)),0 0 24px -2px color-mix(in srgb,var(--st) 70%,transparent)}
+.leiste-nav a[aria-current]{background:var(--pill-active);color:var(--ink);box-shadow:0 0 0 1px var(--line-strong),0 0 14px -5px color-mix(in srgb,var(--st) 45%,transparent)}
 .leiste-notiz{padding:3px 12px;border-radius:999px;background:var(--bar-bg);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);font:12px/16px var(--mono);color:var(--muted)}
 .index-blatt{position:absolute;bottom:calc(100% + 10px);left:50%;width:min(340px,calc(100cqi - 32px));max-height:min(62dvh,540px);overflow:auto;padding:14px 16px 10px 20px;border-radius:18px;background:var(--bg);box-shadow:0 0 0 1px var(--line-strong),var(--shadow);transform:translateX(-50%)}
 @container site (min-width:1060px){.leiste-inhalt{display:none}}
@@ -279,7 +291,7 @@ html:has(.site){background:#ffffff}
 /* ── Fußzeile ────────────────────────────────────────── */
 .fuss{padding:104px 0 40px;font-size:14px;line-height:24px;color:var(--muted)}
 .status{color:var(--text)}
-.status::before{content:"";display:inline-block;width:8px;height:8px;margin:0 10px 1px 1px;vertical-align:middle;border-radius:50%;background:var(--status);box-shadow:0 0 0 3px color-mix(in srgb,var(--status) 22%,transparent)}
+.status::before{content:"";display:inline-block;width:8px;height:8px;margin:0 10px 1px 1px;vertical-align:middle;border-radius:50%;background:var(--status);box-shadow:0 0 0 3px color-mix(in srgb,var(--status) 14%,transparent)}
 .fuss p+p,.fuss-links{margin-top:18px}
 .fuss .fuss-links+p{margin-top:18px}
 .fuss-links{display:flex;flex-wrap:wrap;gap:8px 20px}
@@ -294,7 +306,8 @@ html:has(.site){background:#ffffff}
   .tasks{gap:56px;margin-top:48px}
   .fuss{padding-top:80px}
   /* Bedienleisten nutzen die Breite: 12 px Abstand zum Rand */
-  .ansichten ul,.suche{margin-inline:calc((100% - 100cqi + 24px) / 2)}
+  .ansichten ul,.suche-zeile{margin-inline:calc((100% - 100cqi + 24px) / 2)}
+  .vorschlaege{padding:14px 14px 16px}
   .ansichten ul{display:flex}
   .ansichten li{flex:1}
   .ansichten a{width:100%}
@@ -314,7 +327,6 @@ html:has(.site){background:#ffffff}
   .karte{display:grid;grid-template-columns:112px minmax(0,1fr);column-gap:14px;align-items:start;padding:8px}
   .karte-bild{grid-row:1/4;border-radius:8px}
   .bild-leer .logo{width:40px;height:40px}
-  .bild-leer .logo img{width:22px;height:22px}
   .karte-kopf{margin-top:0}
   .karte-kopf .logo{display:none}
   .karte .host,.karte p{margin-left:0}
@@ -329,6 +341,6 @@ html:has(.site){background:#ffffff}
   .site *,.site *::before,.site *::after{transition-duration:.01ms!important;animation-duration:.01ms!important}
 }
 @media print{
-  .skip-link,.ansichten,.suche,.herkunft,.leiste,.seitenindex,.wege{display:none!important}
+  .skip-link,.ansichten,.suche-zeile,.herkunft,.leiste,.seitenindex,.wege{display:none!important}
   .site [data-ansicht]{display:block!important}
 }

@@ -13,6 +13,7 @@ ffd0e77f7a539819e301f8c29512e22c6f981722ecc82e9d1aaf1a786df47ee8  arrow-up-right
 db405aef670661e5f827abe1fb1b0e7b636766a73ed481ce7f8f089ed74d7e41  circle-play.svg
 868734d9b219b5bc67e0a19be17a5b3f120d581530606d49d5ca075db483aad4  clapperboard.svg
 075bccd9656a447ce93e7d70967e177dd026b98c0c38ac691fbf934c37b75885  file-text.svg
+269c82027e3e9b8f6d61b54c68be42b930cda4cff3cf7d4346678d5943726d66  funnel.svg
 6aa073b10fba4c6dbb0f05851a064ffad6a09e46b097c400cf8f7c1568392301  globe.svg
 f43bf4cd0713e79fcf6c538ccd7a430c7f77408ecb2f9cf2b4945db71213e329  layout-grid.svg
 8b0f4dd68c9fba1da9a61859588a471c933d4debf51b8cddfb2f588e21eb105d  library.svg
@@ -20,3 +21,5 @@ f2edf9cadc6dfb01db380405ce88b9fae1ed1a081371a0deb3790f3244ce753c  search.svg
 d45d99d44d899f5657e57ebe0e2cfee59eb1f0ee1d45c6549cb724f12e65e1b1  signpost.svg
 058c2160ee6223dc3793c4e71951718a3e5052a2640e3cec154c602c1f12ccf1  table-of-contents.svg
 dab701a1c353ae689f19d6763db67d542801e2988a58aa907865894dfd881822  x.svg
+
+Nachträglich entnommen am 2026-12-07: funnel.svg (Filterknopf an der Suche), aus demselben Tarball, Integrität erneut gegen die Registry geprüft.

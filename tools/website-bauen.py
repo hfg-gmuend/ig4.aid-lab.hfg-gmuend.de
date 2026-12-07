@@ -167,7 +167,7 @@ HEXFARBE = re.compile(r"^#[0-9a-f]{6}$")
 
 
 def logo_bild(eintrag, groesse=20, klasse="logo"):
-    """Favicon im Kreis. Die Darstellung aus data/medien.json hält es in Hell und Dunkel sichtbar."""
+    """Logo im Kreis. Darstellung, Skala und Versatz aus data/medien.json halten es in Hell und Dunkel sichtbar und gleich groß."""
     d = eintrag.get("darstellung") or {}
     art = d.get("art")
     if art not in DARSTELLUNGEN:
@@ -175,8 +175,15 @@ def logo_bild(eintrag, groesse=20, klasse="logo"):
     grund = d.get("grund")
     if grund and not HEXFARBE.match(grund):
         raise Fehler(f"{eintrag['datei']}: Grundfarbe „{grund}“ ist keine Hexfarbe.")
-    stil = f' style="--grund:{grund}"' if grund else ""
-    return (f'<span class="{klasse} logo-{art}" aria-hidden="true"{stil}><img src="{attr(eintrag["datei"])}" alt="" '
+    skala, versatz = d.get("skala", 56), d.get("versatz") or [0, 0]
+    if not (isinstance(skala, int) and 30 <= skala <= 150 and all(isinstance(v, int) and abs(v) <= 50 for v in versatz)):
+        raise Fehler(f"{eintrag['datei']}: Skala oder Versatz außerhalb des erwarteten Bereichs.")
+    stil = [f"--grund:{grund}"] if grund else []
+    stil.append(f"--skala:{skala}%")
+    if any(versatz):
+        stil.append(f"--dx:{versatz[0]}%;--dy:{versatz[1]}%")
+    klassen = f"{klasse} logo-{art}" + (" glyphe-dunkel" if d.get("glyphe") == "dunkel" else "")
+    return (f'<span class="{klassen}" aria-hidden="true" style="{";".join(stil)}"><img src="{attr(eintrag["datei"])}" alt="" '
             f'width="{groesse}" height="{groesse}" loading="lazy" decoding="async"></span>')
 
 
@@ -317,6 +324,32 @@ def html_leiste(aufgaben):
     return "".join(punkte)
 
 
+MARKE = TOOLS / "marken" / "aid-logo.svg"
+# Suchvorschläge: Werkzeuge der Vorführung und häufige Themen. Angezeigt nur mit mindestens zwei Treffern.
+VORSCHLAGSBEGRIFFE = ["Figma", "Storybook", "Herdr", "Kestra", "HyperFrames", "MCP", "Skill", "Review", "Motion", "Video", "Blender", "3D"]
+
+
+def html_marke():
+    """AI+D-Logo aus tools/marken inline, Schwarz wird zur Textfarbe (dunkel also Weiß)."""
+    svg = MARKE.read_text(encoding="utf-8").strip()
+    if re.search(r"<script|on\w+=|href=", svg, re.I):
+        raise Fehler("Logo enthält Skript oder Verweise.")
+    svg = svg.replace('"black"', '"currentColor"').replace("\n", "")
+    return svg.replace("<svg", '<svg class="mark" role="img" aria-label="AI+D Lab, HfG Schwäbisch Gmünd" width="121" height="32"', 1)
+
+
+def html_vorschlaege(eintraege):
+    norm = lambda t: t.lower()
+    texte = [norm(" ".join([e["notiz"]] + [l["label"] for l in e["links"]])) for e in eintraege]
+    knoepfe = []
+    for begriff in VORSCHLAGSBEGRIFFE:
+        treffer = sum(1 for t in texte if norm(begriff) in t)
+        if treffer >= 2:
+            knoepfe.append(f'<button type="button" class="chip chip-begriff" data-begriff="{attr(begriff)}">{escape(begriff)}'
+                           f'<span class="chip-zahl">{treffer}</span></button>')
+    return "".join(knoepfe)
+
+
 def html_herkunft(herkunft, medien):
     knoepfe = []
     for p in PLATTFORMEN:
@@ -360,6 +393,8 @@ def baue_seite():
         "@INDEXBLATT@": index_html,
         "@LEISTE@": html_leiste(aufgaben),
         "@WEGE@": html_wege(aufgaben),
+        "@MARKE@": html_marke(),
+        "@VORSCHLAEGE@": html_vorschlaege(eintraege),
         "@HERKUNFTSFILTER@": html_herkunft(herkunft, medien),
         "@AUFGABEN@": "".join(html_aufgabe(a, medien) for a in aufgaben),
         "@KATALOG@": "".join(html_bereich(b, mehrdeutig, medien) for b in bereiche),

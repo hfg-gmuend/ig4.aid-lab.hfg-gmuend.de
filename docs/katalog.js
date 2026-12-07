@@ -14,7 +14,11 @@
   const input = $("#katalogsuche");
   const leeren = $("[data-leeren]");
   const herkunftBox = $("[data-herkunftsfilter]");
-  const herkunftKnoepfe = $$("button[data-herkunft]", herkunftBox);
+  // Herkunft-Knöpfe gibt es zweimal: unter der Suche und im Vorschlagsfeld. Beide schalten denselben Filter.
+  const herkunftKnoepfe = $$("button[data-herkunft]");
+  const filterKnopf = $("[data-filter-knopf]");
+  const filterPunkt = $("[data-filter-punkt]");
+  const vorschlaege = $("[data-vorschlaege]");
   const notiz = $("[data-treffer]");
   const leer = $("[data-leer]");
   const sections = $$(".collection");
@@ -80,6 +84,7 @@
     leer.hidden = shown > 0;
     for (const b of herkunftKnoepfe) b.setAttribute("aria-pressed", String(b.dataset.herkunft === state.origin));
     leeren.hidden = !state.query;
+    filterPunkt.hidden = !state.origin;
     if (state.query) suche.dataset.gefuellt = "";
     else delete suche.dataset.gefuellt;
     notizSetzen();
@@ -97,13 +102,56 @@
     apply(halten);
   }
 
+  // ── Vorschlagsfeld: Herkunft und häufige Begriffe, erreichbar über die schwebende Suche ──
+  function vorschlaegeAuf() {
+    if (!vorschlaege.hidden) return;
+    vorschlaege.hidden = false;
+    filterKnopf.setAttribute("aria-expanded", "true");
+    input.setAttribute("aria-expanded", "true");
+  }
+  function vorschlaegeZu(fokusZurueck) {
+    if (vorschlaege.hidden) return;
+    vorschlaege.hidden = true;
+    filterKnopf.setAttribute("aria-expanded", "false");
+    input.setAttribute("aria-expanded", "false");
+    if (fokusZurueck) fokusZurueck.focus({ preventScroll: true });
+  }
+  filterKnopf.addEventListener("click", () => (vorschlaege.hidden ? vorschlaegeAuf() : vorschlaegeZu()));
+  // Beim ersten Klick ins leere Feld erscheinen die Vorschläge, beim Tippen verschwinden sie.
+  input.addEventListener("focus", () => { if (!input.value) vorschlaegeAuf(); });
+  input.addEventListener("click", () => { if (!input.value) vorschlaegeAuf(); });
+  for (const b of $$("[data-begriff]", vorschlaege)) {
+    b.addEventListener("click", () => {
+      input.value = b.dataset.begriff;
+      state.query = input.value;
+      vorschlaegeZu();
+      apply();
+      input.focus({ preventScroll: true });
+    });
+  }
+  suche.addEventListener("focusout", (event) => {
+    if (!suche.contains(event.relatedTarget)) vorschlaegeZu();
+  });
+  document.addEventListener("pointerdown", (event) => {
+    if (!vorschlaege.hidden && !suche.contains(event.target)) vorschlaegeZu();
+  });
+  suche.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && !vorschlaege.hidden) {
+      event.preventDefault();
+      event.stopPropagation();
+      vorschlaegeZu(event.target === input ? null : filterKnopf);
+    }
+  });
+
   let timer;
   input.addEventListener("input", () => {
+    if (input.value) vorschlaegeZu();
+    else vorschlaegeAuf();
     clearTimeout(timer);
     timer = setTimeout(() => { state.query = input.value; apply(); }, 100);
   });
   input.addEventListener("keydown", (event) => {
-    if (event.key === "Escape" && input.value) {
+    if (event.key === "Escape" && input.value && vorschlaege.hidden) {
       event.preventDefault();
       input.value = "";
       state.query = "";
@@ -111,6 +159,7 @@
     }
   });
   leeren.addEventListener("click", () => { input.value = ""; state.query = ""; apply(); input.focus(); });
+  // Der Filterknopf erscheint nur mit Skript, das Vorschlagsfeld bleibt bis zum Öffnen verborgen.
   for (const b of herkunftKnoepfe) {
     b.addEventListener("click", () => {
       state.origin = state.origin === b.dataset.herkunft ? "" : b.dataset.herkunft;

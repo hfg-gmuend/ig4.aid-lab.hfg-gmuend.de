@@ -247,8 +247,13 @@ def main():
             elif d["art"] == "akzent":
                 kanal = lambda c: c / 12.92 if c <= 0.04045 else ((c + 0.055) / 1.055) ** 2.4
                 lum = sum(f * kanal(int(grund[i:i + 2], 16) / 255) for f, i in ((0.2126, 1), (0.7152, 3), (0.0722, 5)))
-                if 1.05 / (lum + 0.05) < 3:
+                if d.get("glyphe") == "dunkel" and (lum + 0.05) / 0.05 < 7:
+                    fehler.append(f"Favicon {schluessel}: schwarze Glyphe auf {grund} unter 7:1")
+                elif d.get("glyphe") != "dunkel" and 1.05 / (lum + 0.05) < 3:
                     fehler.append(f"Favicon {schluessel}: weiße Glyphe auf {grund} unter 3:1")
+            skala, versatz = d.get("skala"), d.get("versatz") or [0, 0]
+            if not (isinstance(skala, int) and 30 <= skala <= 150) or any(abs(v) > 50 for v in versatz):
+                fehler.append(f"Favicon {schluessel}: Skala {skala} oder Versatz {versatz} außerhalb des Bereichs")
     if ungenutzt:
         fehler.append(f"Mediendateien ohne Verwendung auf der Seite (würden unnötig veröffentlicht): {ungenutzt}")
     fehlende_medien = sorted(a for a in benutzt if a.startswith("medien/") and a not in erwartet)
@@ -286,7 +291,8 @@ def main():
     platzhalter = html.count('class="logo logo-leer"')
     print(f"Bilder: {len(seite.assets) - 2} eingebunden, {platzhalter} Platzhalter ohne Favicon.")
     arten = Counter((e.get("darstellung") or {}).get("art") for e in medien["icons"].values())
-    print(f"Medien: {len(medien['icons'])} Favicons und {len(medien['vorschau'])} Vorschaubilder, Prüfsummen wie data/medien.json, alle benutzt. "
+    herkunft = Counter(e.get("herkunft", "favicon") for e in medien["icons"].values())
+    print(f"Medien: {len(medien['icons'])} Logos ({herkunft['svgl']} svgl, {herkunft['favicon']} Favicons) und {len(medien['vorschau'])} Vorschaubilder, Prüfsummen wie data/medien.json, alle benutzt. "
           f"Darstellung: " + ", ".join(f"{n} {a}" for a, n in arten.most_common()) + ".")
     print(f"Lizenzen: {', '.join(LIZENZEN)} verlinkt und gleich ihrer Quelle. Schriften: {len(schriften)} wie fonts/QUELLEN.txt. "
           f"Lucide: {len(quellen_icons)} Icons wie tools/icons/QUELLEN.txt.")
