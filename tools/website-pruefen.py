@@ -21,7 +21,8 @@ from urllib.parse import urlsplit
 from quellenbasis import DOCS, ROOT, TOOLS, canonical, index_nach_url, lies_index
 
 MEDIEN = ROOT / "data" / "medien.json"
-GRUNDDATEIEN = {"index.html", "style.css", "katalog.js", ".nojekyll"}
+GRUNDDATEIEN = {"index.html", "style.css", "katalog.js", ".nojekyll", "CNAME"}
+DOMAIN = "ig4.aid-lab.hfg-gmuend.de"  # Repository-Name gleich Adresse, wie bei gamedesign.aid-lab.hfg-gmuend.de
 # Lizenzdatei unter docs/lizenzen/ → Quelle, mit der sie übereinstimmen muss
 LIZENZEN = {"lizenzen/inter.txt": DOCS / "fonts" / "OFL-Inter.txt", "lizenzen/lucide.txt": TOOLS / "icons" / "LICENSE-lucide.txt"}
 DARSTELLUNGEN = {"voll": False, "flaeche": True, "akzent": True, "tinte": False, "weiss": False, "dunkel": True}  # Grundfarbe nötig?
@@ -260,6 +261,9 @@ def main():
     if fehlende_medien:
         fehler.append(f"Die Seite benutzt Medien ohne Eintrag in data/medien.json: {fehlende_medien}")
 
+    cname = DOCS / "CNAME"
+    if cname.is_file() and cname.read_text(encoding="utf-8").strip() != DOMAIN:
+        fehler.append(f"docs/CNAME muss genau {DOMAIN} enthalten")
     fremd = sorted(set(dateien) - erwartet)
     fehlt = sorted(erwartet - set(dateien))
     if fremd:

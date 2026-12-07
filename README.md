@@ -60,4 +60,4 @@ Vorbild war [hfg-gmuend/gamedesign.aid-lab.hfg-gmuend.de](https://github.com/hfg
 
 ## Veröffentlichung
 
-Vorgesehenes GitHub-Repository ist `hfg-gmuend/ig4.aid-lab.hfg-gmuend.de`. Der Ordner `docs/` ist als Pages-Quelle vorbereitet (`.nojekyll`, nur relative Pfade). Publishing-Quelle, Repository-Sichtbarkeit, Domain und Freigabe entscheidet Ron separat. [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
+Vorgesehenes GitHub-Repository ist `hfg-gmuend/ig4.aid-lab.hfg-gmuend.de`. Der Ordner `docs/` ist die Pages-Quelle (`main`, `/docs`, `.nojekyll`, nur relative Pfade). `docs/CNAME` enthält die Adresse `ig4.aid-lab.hfg-gmuend.de`, gleich dem Repository-Namen wie bei gamedesign. Publishing-Quelle, Repository-Sichtbarkeit, Domain und Freigabe entscheidet Ron separat. [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
