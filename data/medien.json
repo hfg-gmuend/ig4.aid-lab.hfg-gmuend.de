@@ -146,7 +146,7 @@
       "darstellung": {
         "art": "flaeche",
         "grund": "#ffffff",
-        "skala": 88
+        "skala": 84
       },
       "herkunft": "favicon"
     },
@@ -175,7 +175,7 @@
       "geholt": "2026-12-07",
       "darstellung": {
         "art": "flaeche",
-        "grund": "#01ddb3",
+        "grund": "#00ddb3",
         "skala": 83
       }
     },
@@ -198,10 +198,18 @@
       "bytes": 5132,
       "geholt": "2026-12-07",
       "darstellung": {
-        "art": "voll",
-        "skala": 100
+        "skala": 112,
+        "art": "flaeche",
+        "grund": "#f9b801",
+        "angepasst": true
       },
-      "herkunft": "favicon"
+      "herkunft": "favicon",
+      "anpassung": {
+        "art": "flaeche",
+        "grund": "#f9b801",
+        "skala": 112,
+        "warum": "gelbe Scheibe auf weißem Quadrat: Scheibe füllt den Kreis, kein weißer Rand"
+      }
     },
     "elevenlabs.io": {
       "datei": "medien/icons/elevenlabs-io.svg",
@@ -263,8 +271,8 @@
       "bytes": 4118,
       "geholt": "2026-12-07",
       "darstellung": {
-        "art": "voll",
-        "skala": 100
+        "art": "weiss",
+        "skala": 60
       },
       "herkunft": "favicon"
     },
@@ -275,8 +283,9 @@
       "bytes": 2936,
       "geholt": "2026-12-07",
       "darstellung": {
-        "art": "voll",
-        "skala": 100
+        "art": "flaeche",
+        "grund": "#fefefc",
+        "skala": 69
       },
       "herkunft": "favicon"
     },
@@ -302,8 +311,14 @@
       "bytes": 7047,
       "geholt": "2026-12-07",
       "darstellung": {
-        "art": "voll",
-        "skala": 100
+        "art": "weiss",
+        "skala": 54,
+        "angepasst": true
+      },
+      "anpassung": {
+        "art": "weiss",
+        "skala": 54,
+        "warum": "ganze Kachel, kleiner und mittig (Runde 4)"
       }
     },
     "ischool.berkeley.edu": {
@@ -313,10 +328,18 @@
       "bytes": 5912,
       "geholt": "2026-12-07",
       "darstellung": {
-        "art": "voll",
-        "skala": 100
+        "skala": 100,
+        "art": "flaeche",
+        "grund": "#124ca4",
+        "angepasst": true
       },
-      "herkunft": "favicon"
+      "herkunft": "favicon",
+      "anpassung": {
+        "art": "flaeche",
+        "grund": "#124ca4",
+        "skala": 100,
+        "warum": "blaue Scheibe: Kreis in Scheibenfarbe, kein heller Rand"
+      }
     },
     "kaoriemeryux.com": {
       "datei": "medien/icons/kaoriemeryux-com.png",
@@ -325,8 +348,9 @@
       "bytes": 3757,
       "geholt": "2026-12-07",
       "darstellung": {
-        "art": "voll",
-        "skala": 100
+        "art": "flaeche",
+        "grund": "#eb2f28",
+        "skala": 72
       },
       "herkunft": "favicon"
     },
@@ -339,7 +363,7 @@
       "darstellung": {
         "art": "flaeche",
         "grund": "#ebf7fb",
-        "skala": 77
+        "skala": 84
       },
       "herkunft": "favicon"
     },
@@ -429,8 +453,8 @@
       "bytes": 2239,
       "geholt": "2026-12-07",
       "darstellung": {
-        "art": "voll",
-        "skala": 100
+        "art": "weiss",
+        "skala": 60
       },
       "herkunft": "favicon"
     },
@@ -523,8 +547,16 @@
       "bytes": 9827,
       "geholt": "2026-12-07",
       "darstellung": {
-        "art": "voll",
-        "skala": 100
+        "art": "flaeche",
+        "grund": "#ff4500",
+        "skala": 78,
+        "angepasst": true
+      },
+      "anpassung": {
+        "art": "flaeche",
+        "grund": "#ff4500",
+        "skala": 78,
+        "warum": "etwas kleiner (Runde 4)"
       }
     },
     "remotion.dev": {
@@ -588,8 +620,8 @@
       "bytes": 8192,
       "geholt": "2026-12-07",
       "darstellung": {
-        "art": "voll",
-        "skala": 100
+        "art": "weiss",
+        "skala": 60
       },
       "herkunft": "favicon"
     },
@@ -603,7 +635,7 @@
       "darstellung": {
         "art": "flaeche",
         "grund": "#ffffff",
-        "skala": 92
+        "skala": 84
       }
     },
     "stacki.build": {
@@ -629,8 +661,8 @@
       "bytes": 1161,
       "geholt": "2026-12-07",
       "darstellung": {
-        "art": "voll",
-        "skala": 100
+        "art": "weiss",
+        "skala": 60
       }
     },
     "usehallmark.com": {
@@ -705,9 +737,14 @@
       "bytes": 516,
       "geholt": "2026-12-07",
       "darstellung": {
-        "art": "flaeche",
-        "grund": "#ff0000",
-        "skala": 150
+        "art": "weiss",
+        "skala": 62,
+        "angepasst": true
+      },
+      "anpassung": {
+        "art": "weiss",
+        "skala": 62,
+        "warum": "ganzes Logo statt nur Abspielknopf (Runde 4)"
       }
     }
   },

@@ -166,6 +166,11 @@ DARSTELLUNGEN = {"voll", "flaeche", "akzent", "tinte", "weiss", "dunkel"}
 HEXFARBE = re.compile(r"^#[0-9a-f]{6}$")
 
 
+def leuchtdichte_hex(farbe):
+    kanal = lambda c: c / 12.92 if c <= 0.04045 else ((c + 0.055) / 1.055) ** 2.4
+    return sum(f * kanal(int(farbe[i:i + 2], 16) / 255) for f, i in ((0.2126, 1), (0.7152, 3), (0.0722, 5)))
+
+
 def logo_bild(eintrag, groesse=20, klasse="logo"):
     """Logo im Kreis. Darstellung, Skala und Versatz aus data/medien.json halten es in Hell und Dunkel sichtbar und gleich groß."""
     d = eintrag.get("darstellung") or {}
@@ -182,7 +187,10 @@ def logo_bild(eintrag, groesse=20, klasse="logo"):
     stil.append(f"--skala:{skala}%")
     if any(versatz):
         stil.append(f"--dx:{versatz[0]}%;--dy:{versatz[1]}%")
-    klassen = f"{klasse} logo-{art}" + (" glyphe-dunkel" if d.get("glyphe") == "dunkel" else "")
+    # Feiner Rand nur dort, wo der Kreis sonst mit der Seite verschwimmt: helle und neutrale Kreise.
+    # Farbige Kreise bleiben randlos (Runde 4: kein heller Saum bei Design Council, doi, Berkeley).
+    mit_rand = art in ("tinte", "weiss", "dunkel") or (grund is not None and leuchtdichte_hex(grund) > 0.75)
+    klassen = f"{klasse} logo-{art}" + (" glyphe-dunkel" if d.get("glyphe") == "dunkel" else "") + (" mit-rand" if mit_rand else "")
     return (f'<span class="{klassen}" aria-hidden="true" style="{";".join(stil)}"><img src="{attr(eintrag["datei"])}" alt="" '
             f'width="{groesse}" height="{groesse}" loading="lazy" decoding="async"></span>')
 

@@ -334,6 +334,8 @@ def hexfarbe(rgb):
 
 
 GLYPHE_ZIEL = 52  # Prozent des Kreisdurchmessers für die längere Seite der Glyphe
+KACHEL_ZIEL = 60  # eckige App-Icons mit eigener Fläche (YouTube, Instagram): ganze Kachel sichtbar
+RUND_SKALA = 84  # runde Logos mit eigener Fläche (Reddit, doi): etwas kleiner im Kreis der eigenen Randfarbe
 
 
 def abdunkeln_bis_weiss_lesbar(rgb):
@@ -357,20 +359,23 @@ def darstellung(datei, arbeit):
     im_kreis = [p for i, p in enumerate(px) if abstand(i) <= radius]
     abdeckung = sum(1 for p in im_kreis if p[3] >= 200) / len(im_kreis)
 
-    def gleichfarbig(menge):
-        mitte = tuple(sum(p[k] for p in menge) / len(menge) for k in range(3))
+    def gleichfarbig(menge, toleranz=0.03):
+        deckend = [p for p in menge if p[3] >= 230]
+        if len(deckend) < (1 - toleranz) * len(menge):
+            return None
+        mitte = tuple(sorted(p[k] for p in deckend)[len(deckend) // 2] for k in range(3))  # Median, robust gegen Glyphenteile
         aus = sum(1 for p in menge if p[3] < 230 or sum((p[k] - mitte[k]) ** 2 for k in range(3)) ** 0.5 >= 30)
-        return mitte if aus / len(menge) <= 0.03 else None
+        return mitte if aus / len(menge) <= toleranz else None
 
-    def masse(ist_glyphe, grenze):
-        """Skala und Versatz, damit die Glyphe GLYPHE_ZIEL Prozent des Kreises einnimmt und mittig steht."""
+    def masse(ist_glyphe, grenze, ziel=GLYPHE_ZIEL):
+        """Skala und Versatz, damit die Glyphe `ziel` Prozent des Kreises einnimmt und mittig steht."""
         punkte = [(i % w, i // w) for i, p in enumerate(px) if ist_glyphe(p)]
         if not punkte:
             return {"skala": 56}
         xs, ys = [x for x, _ in punkte], [y for _, y in punkte]
         breite, hoehe = max(xs) - min(xs) + 1, max(ys) - min(ys) + 1
         anteil = max(breite, hoehe) / seite
-        skala = max(grenze[0], min(grenze[1], round(GLYPHE_ZIEL / anteil)))
+        skala = max(grenze[0], min(grenze[1], round(ziel / anteil)))
         # Versatz der Glyphenmitte gegenüber der Bildmitte, in Prozent der Bildgröße
         dx = round(-((min(xs) + max(xs) + 1) / 2 - w / 2) / w * 100)
         dy = round(-((min(ys) + max(ys) + 1) / 2 - h / 2) / h * 100)
@@ -380,13 +385,33 @@ def darstellung(datei, arbeit):
         return ergebnis
 
     if abdeckung >= 0.9:
+        # Querformat (etwa YouTube): als ganze Kachel kleiner auf Weiß, damit die Form erkennbar bleibt.
+        if abs(w - h) > 0.05 * max(w, h):
+            return {"art": "weiss", **masse(lambda p: p[3] >= 24, (36, 100), KACHEL_ZIEL)}
         kante = [p for i, p in enumerate(px) if min(i % w, i // w, w - 1 - i % w, h - 1 - i // w) < 2]
         ring = [p for i, p in enumerate(px) if radius - 5 <= abstand(i) <= radius]
-        flaeche = gleichfarbig(kante) or gleichfarbig(ring)
-        if not flaeche:
-            return {"art": "voll", "skala": 100}
-        anders = lambda p: p[3] >= 128 and sum((p[k] - flaeche[k]) ** 2 for k in range(3)) ** 0.5 >= 40
-        return {"art": "flaeche", "grund": hexfarbe(flaeche), **masse(anders, (56, 150))}
+        rand = gleichfarbig(kante)
+        innen = gleichfarbig(ring, 0.12)
+        nah = lambda a, b: sum((x - y) ** 2 for x, y in zip(a, b)) ** 0.5 < 40
+        if rand and (not innen or nah(rand, innen)):
+            anders = lambda p: p[3] >= 128 and sum((p[k] - rand[k]) ** 2 for k in range(3)) ** 0.5 >= 40
+            return {"art": "flaeche", "grund": hexfarbe(rand), **masse(anders, (56, 150))}
+        if innen:
+            ecken = [p for i, p in enumerate(px) if abstand(i) > min(w, h) / 2 + 1]
+            ecken_deckend = sum(1 for p in ecken if p[3] >= 128) / max(1, len(ecken))
+            if rand:
+                # Scheibe auf hellem Quadrat (doi): so groß, dass der Rand des Quadrats verschwindet.
+                gleich = lambda p: p[3] >= 200 and nah(p, innen)
+                scheibe = max((abstand(i) for i, p in enumerate(px) if gleich(p)), default=min(w, h) / 2)
+                return {"art": "flaeche", "grund": hexfarbe(innen), "skala": max(100, min(150, round(min(w, h) / 2 / scheibe * 100) + 2))}
+            if ecken_deckend < 0.25:
+                # Runde Scheibe ohne Hintergrund (Reddit, Berkeley): etwas kleiner im Kreis der Scheibenfarbe.
+                return {"art": "flaeche", "grund": hexfarbe(innen), "skala": RUND_SKALA}
+            # Abgerundete Kachel in einer Farbe (ElevenLabs): Kreis in dieser Farbe, Glyphe normiert.
+            anders = lambda p: p[3] >= 128 and not nah(p, innen)
+            return {"art": "flaeche", "grund": hexfarbe(innen), **masse(anders, (56, 150))}
+        # Eckig mit eigener Fläche (Instagram, Herdr, Node-RED, Storybook): ganze Kachel kleiner auf Weiß.
+        return {"art": "weiss", **masse(lambda p: p[3] >= 24, (36, 100), KACHEL_ZIEL)}
 
     sichtbar = lambda p: p[3] >= 128
     gemalt = lambda p: p[3] >= 24  # auch blasse Ebenen (etwa Remotion) zählen zur Größe
@@ -418,9 +443,16 @@ def darstellung(datei, arbeit):
 
 
 def darstellungen_setzen(icons):
+    """Misst jedes Logo. Ein Feld `anpassung` im Eintrag überschreibt die Messung nach Augenmaß (Rons Review, Runde 4)."""
     with tempfile.TemporaryDirectory() as tmp:
         for eintrag in icons.values():
-            eintrag["darstellung"] = darstellung(DOCS / eintrag["datei"], tmp)
+            gemessen = darstellung(DOCS / eintrag["datei"], tmp)
+            anpassung = eintrag.get("anpassung") or {}
+            if anpassung.get("art") and anpassung["art"] != gemessen["art"]:
+                gemessen = {k: v for k, v in gemessen.items() if k in ("skala", "versatz")}
+            eintrag["darstellung"] = {**gemessen, **{k: v for k, v in anpassung.items() if k != "warum"}}
+            if anpassung:
+                eintrag["darstellung"]["angepasst"] = True
     return Counter(e["darstellung"]["art"] for e in icons.values())
 
 

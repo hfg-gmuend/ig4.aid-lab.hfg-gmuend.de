@@ -1,22 +1,19 @@
 {
   "use strict";
-  // Runde 4: Bauteile mit Rons Feedback aus Runde 3 (aus #vorrunde) und der Umsetzung.
-  // vor: IDs aus runde3-bauteile, marken: IDs aus runde3-markierungen.
+  // Runde 5: Bauteile mit Rons Feedback aus Runde 4 (aus #vorrunde) und der Umsetzung.
+  // vor: IDs aus runde4-bauteile, marken: IDs aus runde4-markierungen.
   const BAUTEILE = [
-    { id: "gesamt", titel: "Gesamteindruck", ziel: ".kopf", vor: ["gesamt"], umsetzung: "Alle offenen Punkte aus Runde 3 und beide markierten Stellen sind umgesetzt. Was passte (Leiste, Mobil, Scrollen, Vertiefungen), ist unverändert." },
-    { id: "marke", titel: "AI+D-Logo im Kopf (neu)", ziel: ".kopf", vor: [], marken: ["872qngfz135hngcxi879"], umsetzung: "Statt des generischen Zeichens steht das Logo des AI+D Lab, unverändert von aid-lab.hfg-gmuend.de übernommen. Es ist einfarbig und folgt dem Farbmodus: Tinte im Hellen, Weiß im Dunkeln. Ein eigenes SVG der HfG hat die Gamedesign-Seite nicht, sie nutzt eine Textmarke." },
-    { id: "suche", titel: "Suche mit Filterknopf und Vorschlägen", ziel: ".suche-zeile", aktion: "vorschlaege", vor: ["suche"], umsetzung: "Rechts neben der Suche sitzt ein runder Filterknopf wie in deinem Bild. Ein Klick darauf oder ins leere Suchfeld öffnet ein Feld mit Herkunft und häufigen Begriffen. Begriffe stehen dort nur mit mindestens zwei Treffern, etwa Figma, Kestra, MCP, Skill, Blender und 3D. Weil die Suche oben schwebt, sind die Filter so jederzeit erreichbar. Beim Tippen verschwindet das Feld, Esc schließt es. Ist ein Filter aktiv, zeigt der Knopf einen Punkt. Die Herkunft-Chips unter der Suche bleiben." },
-    { id: "icons", titel: "Logos von svgl.app und Größen", ziel: "#bereich-praxis-und-community", vor: ["icons"], umsetzung: "Reihenfolge wie gewünscht: zuerst ein SVG von svgl.app (16 Hosts, etwa GitHub, X, Instagram, Reddit, YouTube, Figma, Storybook, Playwright, Remotion, n8n), sonst das Favicon (38), sonst ein Platzhalter (3). Das Skript misst jetzt jede Glyphe und skaliert sie auf dieselbe Größe im Kreis. Reddit und Instagram sind nicht mehr zu groß. Farbige Glyphen stehen wie Heroku in der Referenz auf ihrer Markenfarbe, bei hellen Marken wie GoCardless mit dunkler Glyphe." },
-    { id: "texte", titel: "Beschreibungen pstack und tstack", ziel: "#quelle-pstack", vor: [], marken: ["5gzo1ehbkyzl606gl353"], umsetzung: "Der Satz stammte aus dem Slack-Quellencheck: Dort waren nur die Kurznamen genannt, und die Recherche hatte ihre Zuordnungsvermutung in die Notiz geschrieben. Jetzt beschreiben die Notizen die Pakete selbst, belegt durch plugin.json und README. Der Hinweis auf die Zuordnung steht nur noch intern in Quellen.md." },
-    { id: "neu", titel: "Squint, Mobbin und Monid (neu)", ziel: "#quelle-squint", vor: [], umsetzung: "Alle drei stehen unter Werkzeugdokumentation, geprüft auf Startseite, MCP-Seite und Preisen. Squint und Mobbin stehen bei Paper, Monid bei Composio. Kosten und Grenzen stehen dabei: Mobbin-MCP nur in Pro und Team, Monid zahlt pro Aufruf." },
-    { id: "leer", titel: "Keine Treffer", ziel: "[data-leer]", aktion: "leer", vor: ["leer"], umsetzung: "Die Lupe ist jetzt das Lucide-Icon „search“ ohne Gesicht. Die blassen Katalogzeilen und die langsame Bewegung bleiben." },
-    { id: "wege", titel: "Wegweiser beim Überfahren", ziel: ".wege", vor: ["wege"], umsetzung: "Beim Überfahren wird die Karte leicht abgedunkelt und in ihrer Stationsfarbe getönt. Dazu gibt es ein schwächeres Leuchten in derselben Farbe." },
-    { id: "leuchten", titel: "Leuchten der aktiven Station", ziel: ".leiste", vor: ["fuss"], umsetzung: "Deine Notiz unter „Fußzeile“ habe ich auf die Leiste bezogen, die dort über der Fußzeile schwebt. Die aktive Station ist jetzt eine neutrale Pille mit weißem Icon im Dunkeln und nur noch einem schwachen Leuchten. Der grüne Statuspunkt in der Fußzeile leuchtet ebenfalls schwächer." },
+    { id: "gesamt", titel: "Gesamteindruck", ziel: ".kopf", vor: ["gesamt", "sonstiges"], umsetzung: "Die offenen Punkte aus Runde 4 sind umgesetzt. Alles, was passte, ist unverändert. Die Website ist veröffentlicht. Der neue Stand geht erst nach deiner Freigabe online." },
+    { id: "icons", titel: "Logogrößen", ziel: "#bereich-praxis-und-community", vor: ["icons"], umsetzung: "Logos mit eigener Fläche füllen den Kreis nicht mehr. YouTube steht als ganzes Logo auf Weiß und ist wieder erkennbar. Instagram ist kleiner und mittig, Reddit etwas kleiner. Herdr und Node-RED stehen als Kachel auf Weiß. Feste Anpassungen nach Augenmaß stehen nachvollziehbar in data/medien.json (Feld anpassung)." },
+    { id: "rand", titel: "Kein heller Rand an farbigen Kreisen", ziel: "#bereich-methoden-forschung-und-kritik", vor: [], marken: ["bizazyxby6ibmccxvb2z"], umsetzung: "Der feine Rand sitzt nur noch an hellen und neutralen Kreisen. Bei Design Council, doi und Berkeley ist der helle Saum weg. doi füllt den Kreis jetzt mit seiner gelben Scheibe, ohne das weiße Quadrat dahinter." },
+    { id: "chips", titel: "Chips unter „Häufig gesucht“", ziel: ".suche-zeile", aktion: "vorschlaege", vor: ["marke"], umsetzung: "Die Begriffs-Chips haben links wieder dieselbe Luft wie rechts (je 12 px). Vorher griff die Polsterung der Herkunft-Chips mit Logo." },
+    { id: "leuchten", titel: "Leuchten der aktiven Station", ziel: ".leiste", vor: ["leuchten"], umsetzung: "Noch leichter: Das Leuchten hat jetzt 30 statt 45 Prozent Deckkraft und ist kleiner." },
+    { id: "wege", titel: "Wegweiser beim Überfahren", ziel: ".wege", vor: ["wege"], umsetzung: "Gesättigter: Beim Überfahren ist die Karte zu 15 statt 7 Prozent in ihrer Stationsfarbe getönt." },
     { id: "sonstiges", titel: "Sonstiges und Wünsche", ziel: null, ohneWahl: true, vor: [], umsetzung: "" },
   ];
   const WAHL = [["passt", "Passt"], ["aendern", "Ändern"], ["offen", "Offen"]];
-  const SAMMLUNG = "runde4-bauteile";
-  const MARKIERUNGEN = "runde4-markierungen";
+  const SAMMLUNG = "runde5-bauteile";
+  const MARKIERUNGEN = "runde5-markierungen";
 
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
@@ -31,14 +28,14 @@
 
   // ── Ansicht: Breite und Farbmodus ────────────────────
   const ui = { breite: "voll", modus: "system" };
-  try { Object.assign(ui, JSON.parse(localStorage.getItem("ig4-review4-ui") || "{}")); } catch (e) {}
+  try { Object.assign(ui, JSON.parse(localStorage.getItem("ig4-review5-ui") || "{}")); } catch (e) {}
 
   function anwenden() {
     buehne.dataset.breite = ui.breite;
     if (ui.modus === "system") site.removeAttribute("data-theme");
     else site.setAttribute("data-theme", ui.modus === "hell" ? "light" : "dark");
     for (const b of $$("[data-ui]")) b.setAttribute("aria-pressed", String(ui[b.dataset.ui] === b.dataset.wert));
-    try { localStorage.setItem("ig4-review4-ui", JSON.stringify(ui)); } catch (e) {}
+    try { localStorage.setItem("ig4-review5-ui", JSON.stringify(ui)); } catch (e) {}
   }
   for (const b of $$("[data-ui]")) b.addEventListener("click", () => { ui[b.dataset.ui] = b.dataset.wert; anwenden(); });
 
@@ -79,8 +76,8 @@
 
   // ── Speicher: Artefakt-Datenbank, sonst lokal ───────
   const lokal = {
-    lesen() { try { return JSON.parse(localStorage.getItem("ig4-review4-feedback") || "{}"); } catch (e) { return {}; } },
-    schreiben(d) { try { localStorage.setItem("ig4-review4-feedback", JSON.stringify(d)); return true; } catch (e) { return false; } },
+    lesen() { try { return JSON.parse(localStorage.getItem("ig4-review5-feedback") || "{}"); } catch (e) { return {}; } },
+    schreiben(d) { try { localStorage.setItem("ig4-review5-feedback", JSON.stringify(d)); return true; } catch (e) { return false; } },
   };
   let db = null;
   const daten = { bauteile: {}, markierungen: [] };
@@ -149,7 +146,7 @@
     for (const k of b.marken || []) if (vorrunde.markierungen?.[k]?.notiz) notizen.push(`Markierte Stelle: ${vorrunde.markierungen[k].notiz}`);
     if (notizen.length) {
       const d = element("details", "rv-runde1");
-      d.append(element("summary", null, "Dein Feedback aus Runde 3"));
+      d.append(element("summary", null, "Dein Feedback aus Runde 4"));
       for (const n of [...new Set(notizen)]) d.append(element("p", null, n));
       li.append(d);
     }
@@ -308,7 +305,7 @@
 
   // ── Export als Text ──────────────────────────────────
   function exportText() {
-    const zeilen = ["# IG4 Design-Review · Runde 4", ""];
+    const zeilen = ["# IG4 Design-Review · Runde 5", ""];
     for (const b of BAUTEILE) {
       const d = daten.bauteile[b.id] || {};
       if (!d.notiz && (!d.wahl || d.wahl === "offen")) continue;
