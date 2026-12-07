@@ -6,7 +6,7 @@ Der Praxischeck zu KI-gestützten Design-Workflows bündelt die ergänzenden Des
 
 ## Einstiege nach Aufgabe
 
-**Aktueller Stand für die Website.** Die drei Einstiege folgen den Aufgaben A, B und C der Werkstatt. Je Aufgabe stehen zuerst die Live-Kerne der Vorführung und danach Vertiefungen. Ein Live-Kern öffnet die Quelle direkt. Eine Vertiefung führt zum Katalogeintrag mit Einordnung und Begleitlinks, ihre Ziel-URL muss deshalb im Katalog stehen. Der Builder liest diese Tabellen.
+**Aktueller Stand für die Website.** Die drei Einstiege folgen den Aufgaben A, B und C der Werkstatt. Je Aufgabe stehen zuerst die Live-Kerne der Vorführung und danach Vertiefungen. Zeilen mit der Rolle „Voraussetzung“ erscheinen als kurze Zeile „Du brauchst“ unter der Einleitung der Station; ihre Ziele müssen nicht im Katalog stehen, brauchen aber einen Indexeintrag. Belegt am 7. Dezember 2026 aus den Herstellerangaben, siehe `.intern/Kontext.md`. Ein Live-Kern öffnet die Quelle direkt. Eine Vertiefung führt zum Katalogeintrag mit Einordnung und Begleitlinks, ihre Ziel-URL muss deshalb im Katalog stehen. Der Builder liest diese Tabellen.
 
 ### A · Material ordnen
 
@@ -21,6 +21,8 @@ Referenzen, Beobachtungen und vorhandene Entwurfsstände sortieren, bevor der n�
 | Vertiefung | [Paper MCP](https://paper.design/docs/mcp) | Weitere Alternative zum Figma-Anschluss, wenn Paper schon im Projekt ist. |
 | Vertiefung | [Weave aus Figma](https://www.instagram.com/marina_uiux/reel/DgZ_2w1o5Me/) | Einen generierten Materialbaustein direkt am Figma-Canvas erzeugen. |
 | Vertiefung | [Tripo-Asset](https://www.instagram.com/janm_ux/reel/Dgfh61eurvG/) | Aus einem Foto ein 3D-Asset gewinnen und als GLB weitergeben. |
+| Voraussetzung | [Claude Code mit Claude-Abo](https://claude.com/pricing) | Pro, Max oder Ultra, alternativ ein Team-Zugang der Hochschule. |
+| Voraussetzung | [Figma-Konto, Education-Plan reicht](https://developers.figma.com/docs/figma-mcp-server/plans-access-and-permissions/) | Mit Education 200 MCP-Aufrufe am Tag, mit Starter nur 20 im Monat. |
 
 ### B · Dokumentation vorbereiten
 
@@ -35,6 +37,9 @@ Zustände benennen, einen Befund an die zuständige Session zurückgeben und ein
 | Vertiefung | [Playwright MCP](https://playwright.dev/docs/getting-started-mcp) | Einen Bedienpfad im Browser nach jeder Änderung wiederholen. |
 | Vertiefung | [Design:OS für Blender](https://jangtrinh.github.io/design-os-3d-blender/) | Eine bearbeitbare 3D-Szene mit Geometrieprüfung als Übergabestand festhalten. |
 | Vertiefung | [Wokwi-Szenarien](https://docs.wokwi.com/wokwi-ci/automation-scenarios) | Tasteneingaben und serielle Ausgabe am simulierten Physical Prototype wiederholbar prüfen. |
+| Voraussetzung | [Claude Code mit Claude-Abo](https://claude.com/pricing) | Pro, Max oder Ultra, alternativ ein Team-Zugang der Hochschule. |
+| Voraussetzung | [Node.js-Projekt mit Storybook 10](https://nodejs.org/en/download) | Storybook MCP kommt als Addon dazu. |
+| Voraussetzung | [Herdr](https://herdr.dev/tui/docs/install/) | Open Source, Installation per Einzeiler auf macOS und Linux. |
 
 ### C · Motion und Medien ausgeben
 
@@ -49,6 +54,9 @@ Aus vorbereiteten Bildern und Clips in einem wiederholbaren Ablauf einen bearbei
 | Vertiefung | [Editroom](https://github.com/robbietilton/Editroom) | Einen Videoentwurf in einer sichtbaren Timeline von Hand weiterbearbeiten. |
 | Vertiefung | [ElevenLabs](https://elevenlabs.io/docs/eleven-creative/mcp) | Ein Voiceover oder einen kurzen Sound-Cue als eigenen Baustein ergänzen. |
 | Vertiefung | [Scenario for Blender](https://github.com/scenario-labs/blender-plugin) | Bilder, Videos, 3D-Assets oder Materialien aus Blender heraus erzeugen. |
+| Voraussetzung | [Claude Code mit Claude-Abo](https://claude.com/pricing) | Pro, Max oder Ultra, alternativ ein Team-Zugang der Hochschule. |
+| Voraussetzung | [Docker Desktop](https://docs.docker.com/desktop/) | Für Kestra, unter Windows mit WSL. |
+| Voraussetzung | [Node.js](https://nodejs.org/en/download) | Für HyperFrames, das Rendern nutzt einen Browser und FFmpeg. |
 
 ## Historische Kurzliste · früherer Stand
 

@@ -148,6 +148,8 @@ def main():
     for aufgabe, kerne in LIVE_KERNE.items():
         if aufgabe not in seite.ids:
             fehler.append(f"Einstieg fehlt: #{aufgabe}")
+        if f"{aufgabe}-vs" not in seite.ids:
+            fehler.append(f"Voraussetzungen fehlen in #{aufgabe}")
             continue
         texte = [l["text"] for l in seite.links if l["aufgabe"] == aufgabe and l["rolle"] == "cores"]
         for kern in kerne:

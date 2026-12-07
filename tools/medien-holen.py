@@ -496,12 +496,16 @@ def main():
     seiten, kerne = links_der_quelle()
     offen = {h: u for h, u in seiten.items() if h not in icons or not (DOCS / icons[h]["datei"]).exists()}
     if mit_svgl:
+        svgl_liste()
         for h in seiten:
             if h not in offen and icons[h].get("herkunft") != "svgl" and svgl_eintrag(h):
                 offen[h] = seiten[h]
 
     with tempfile.TemporaryDirectory() as tmp:
         arbeit = Path(tmp)
+        # svgl-Liste einmal vorab laden: Parallel geladen sahen einzelne Threads eine halb gefüllte Liste.
+        if offen:
+            svgl_liste()
         with ThreadPoolExecutor(max_workers=8) as pool:
             ergebnisse = dict(zip(offen, pool.map(lambda hu: logo(hu[0], hu[1], arbeit), offen.items())))
         for h, wert in ergebnisse.items():

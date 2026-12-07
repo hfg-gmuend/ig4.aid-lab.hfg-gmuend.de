@@ -95,6 +95,9 @@ def baue_katalog(abschnitte, nach_url, warnungen):
     return bereiche, ort
 
 
+VORAUSSETZUNG = "Voraussetzung"
+
+
 def baue_aufgaben(abschnitte, ort):
     aufgaben = []
     for ab in abschnitte:
@@ -110,10 +113,18 @@ def baue_aufgaben(abschnitte, ort):
             "lead": " ".join(inline(text) for _, text in ab.absaetze),
             "Live-Kern": [],
             "Vertiefung": [],
+            "Voraussetzung": [],
         }
         for nr, zellen in ab.zeilen:
+            if len(zellen) >= 3 and zellen[0] == VORAUSSETZUNG:
+                # Was Studierende für die Station brauchen. Das Ziel muss nicht im Katalog stehen.
+                treffer = LINK.search(zellen[1])
+                if not treffer or not is_public(treffer.group(2)):
+                    raise Fehler(f"Zeile {nr}: Voraussetzung braucht genau einen öffentlichen https-Link.")
+                aufgabe[VORAUSSETZUNG].append({"label": treffer.group(1), "url": treffer.group(2), "notiz": inline(zellen[2])})
+                continue
             if len(zellen) < 3 or zellen[0] not in ROLLEN:
-                raise Fehler(f"Zeile {nr}: Rolle muss {' oder '.join(ROLLEN)} sein.")
+                raise Fehler(f"Zeile {nr}: Rolle muss {' oder '.join(ROLLEN + (VORAUSSETZUNG,))} sein.")
             rolle, quelle, notiz = zellen[:3]
             treffer = LINK.search(quelle)
             if not treffer or not is_public(treffer.group(2)):
@@ -234,6 +245,14 @@ def html_aufgabe(aufgabe, medien):
         f'<p class="station-marke">Station {escape(b)}</p></div></div>',
         f'<p class="task-lead">{aufgabe["lead"]}</p>' if aufgabe["lead"] else "",
     ]
+    if aufgabe[VORAUSSETZUNG]:
+        punkte = "".join(
+            f'<li><a href="{attr(v["url"])}">{logo(medien, v["url"], 12)}<span>{escape(v["label"])}</span>'
+            f'<span class="visually-hidden">. {v["notiz"]}</span></a></li>'
+            for v in aufgabe[VORAUSSETZUNG]
+        )
+        teile.append(f'<div class="voraussetzungen"><p class="vs-titel" id="{tid}-vs">Du brauchst</p>'
+                     f'<ul role="list" aria-labelledby="{tid}-vs">{punkte}</ul></div>')
     if karten:
         teile.append(f'<h4 class="group">In der Vorführung</h4><ul class="cores" role="list">{"".join(karten)}</ul>')
     if tiefer:

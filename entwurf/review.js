@@ -3,12 +3,13 @@
   // Runde 5: Bauteile mit Rons Feedback aus Runde 4 (aus #vorrunde) und der Umsetzung.
   // vor: IDs aus runde4-bauteile, marken: IDs aus runde4-markierungen.
   const BAUTEILE = [
-    { id: "gesamt", titel: "Gesamteindruck", ziel: ".kopf", vor: ["gesamt", "sonstiges"], umsetzung: "Die offenen Punkte aus Runde 4 sind umgesetzt. Alles, was passte, ist unverändert. Die Website ist veröffentlicht. Der neue Stand geht erst nach deiner Freigabe online." },
+    { id: "gesamt", titel: "Gesamteindruck", ziel: ".kopf", vor: ["gesamt", "sonstiges"], umsetzung: "Die offenen Punkte aus Runde 4 sind umgesetzt, dazu die Voraussetzungen je Station. Alles, was passte, ist unverändert. Dieser Stand ist auf ig4.aid-lab.hfg-gmuend.de veröffentlicht." },
     { id: "icons", titel: "Logogrößen", ziel: "#bereich-praxis-und-community", vor: ["icons"], umsetzung: "Logos mit eigener Fläche füllen den Kreis nicht mehr. YouTube steht als ganzes Logo auf Weiß und ist wieder erkennbar. Instagram ist kleiner und mittig, Reddit etwas kleiner. Herdr und Node-RED stehen als Kachel auf Weiß. Feste Anpassungen nach Augenmaß stehen nachvollziehbar in data/medien.json (Feld anpassung)." },
     { id: "rand", titel: "Kein heller Rand an farbigen Kreisen", ziel: "#bereich-methoden-forschung-und-kritik", vor: [], marken: ["bizazyxby6ibmccxvb2z"], umsetzung: "Der feine Rand sitzt nur noch an hellen und neutralen Kreisen. Bei Design Council, doi und Berkeley ist der helle Saum weg. doi füllt den Kreis jetzt mit seiner gelben Scheibe, ohne das weiße Quadrat dahinter." },
     { id: "chips", titel: "Chips unter „Häufig gesucht“", ziel: ".suche-zeile", aktion: "vorschlaege", vor: ["marke"], umsetzung: "Die Begriffs-Chips haben links wieder dieselbe Luft wie rechts (je 12 px). Vorher griff die Polsterung der Herkunft-Chips mit Logo." },
     { id: "leuchten", titel: "Leuchten der aktiven Station", ziel: ".leiste", vor: ["leuchten"], umsetzung: "Noch leichter: Das Leuchten hat jetzt 30 statt 45 Prozent Deckkraft und ist kleiner." },
     { id: "wege", titel: "Wegweiser beim Überfahren", ziel: ".wege", vor: ["wege"], umsetzung: "Gesättigter: Beim Überfahren ist die Karte zu 15 statt 7 Prozent in ihrer Stationsfarbe getönt." },
+    { id: "voraussetzungen", titel: "Voraussetzungen je Station (neu)", ziel: "#material-ordnen .voraussetzungen", vor: [], umsetzung: "Unter der Einleitung jeder Station steht leise „Du brauchst“ mit kleinen Logos. A: Claude Code mit Claude-Abo und ein Figma-Konto (Education-Plan reicht). B: dazu ein Node.js-Projekt mit Storybook 10 und Herdr. C: dazu Docker Desktop und Node.js. Jeder Punkt verlinkt die Herstellerangabe, Details hören Screenreader mit." },
     { id: "sonstiges", titel: "Sonstiges und Wünsche", ziel: null, ohneWahl: true, vor: [], umsetzung: "" },
   ];
   const WAHL = [["passt", "Passt"], ["aendern", "Ändern"], ["offen", "Offen"]];

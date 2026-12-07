@@ -68,6 +68,20 @@
       },
       "herkunft": "favicon"
     },
+    "claude.com": {
+      "datei": "medien/icons/claude-com.svg",
+      "quelle": "https://claude.com/icon.svg",
+      "herkunft": "favicon",
+      "sha256": "b150888bc7257af83e3b85d3c2be4294f88986026f8168f6c12fc1fde6697350",
+      "bytes": 2558,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "akzent",
+        "grund": "#d97757",
+        "glyphe": "hell",
+        "skala": 54
+      }
+    },
     "collectivebrain.de": {
       "datei": "medien/icons/collectivebrain-de.svg",
       "quelle": "https://collectivebrain.de/favicon.svg?v=4",
@@ -149,6 +163,21 @@
         "skala": 84
       },
       "herkunft": "favicon"
+    },
+    "docs.docker.com": {
+      "datei": "medien/icons/docs-docker-com.svg",
+      "quelle": "https://svgl.app/library/docker.svg",
+      "herkunft": "svgl",
+      "marke": "Docker",
+      "sha256": "29e91bf0593f02cf32efc849f2e9707dfddd4684b4d72b2a2b6a89da9626c60d",
+      "bytes": 1488,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "akzent",
+        "grund": "#008fe2",
+        "glyphe": "hell",
+        "skala": 52
+      }
     },
     "docs.firecrawl.dev": {
       "datei": "medien/icons/docs-firecrawl-dev.svg",
@@ -445,6 +474,19 @@
         "skala": 92
       },
       "herkunft": "favicon"
+    },
+    "nodejs.org": {
+      "datei": "medien/icons/nodejs-org.svg",
+      "quelle": "https://svgl.app/library/nodejs.svg",
+      "herkunft": "svgl",
+      "marke": "Node.js",
+      "sha256": "6cd865951598a8a16dd3d588bd93c9d96b3b415a7162d6a1cf63089a2769ed0f",
+      "bytes": 2491,
+      "geholt": "2026-12-07",
+      "darstellung": {
+        "art": "weiss",
+        "skala": 60
+      }
     },
     "nodered.org": {
       "datei": "medien/icons/nodered-org.png",

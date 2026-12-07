@@ -2,7 +2,8 @@
 
 Statische Ressourcenseite für Interaktionsgestaltung im vierten Semester an der HfG Schwäbisch Gmünd.
 
-- [Arbeitsauftrag für die D-Sitzung](Briefing.md)
+- Live: https://ig4.aid-lab.hfg-gmuend.de/
+- [Arbeitsauftrag für die D-Sitzung](Briefing.md) · [Kontext für Agenten](KONTEXT.md)
 - [Lokale Vorschau](docs/index.html), direkt im Browser öffnen
 - [Quellensammlung](data/Quellen.md) und [strukturierter Ressourcenindex](data/Ressourcenindex.json)
 
@@ -43,6 +44,8 @@ python3 tools/website-pruefen.py               # Abnahmeprüfung, Exit-Code 1 be
 
 - Eine Quelle steht einmal im Katalog. Originalbeiträge und Dokumentation desselben Projekts stehen als Begleitlinks in derselben Zeile.
 - Live-Kerne und Vertiefungen in den Einstiegen nutzen Ziel-URLs aus dem Katalog. Der Builder bricht ab, wenn eine fehlt.
+- Zeilen mit der Rolle „Voraussetzung“ erscheinen je Station als leise Zeile „Du brauchst“ mit kleinem Logo. Ihre Ziele müssen nicht im Katalog stehen, brauchen aber einen Indexeintrag.
+- Logos nach Augenmaß korrigieren: In `data/medien.json` beim Host ein Feld `anpassung` setzen (etwa `{"art": "weiss", "skala": 60, "warum": "…"}`), dann `medien-holen.py --farben`.
 - Jeder neue Link braucht einen Indexeintrag. Danach `index-abgleichen.py --schreiben`, damit Abschnitt und Zeile der Belegstellen stimmen. Für neue Hosts `medien-holen.py` ausführen, sonst erscheint ein Platzhalter.
 - Absätze nach einer Katalogtabelle bleiben redaktionelle Vermerke und erscheinen nicht auf der Seite.
 

@@ -225,6 +225,15 @@ html:has(.site){background:#ffffff}
 .station-marke{font-size:13px;line-height:18px;color:var(--muted)}
 .task-lead{margin-top:14px;color:var(--muted);line-height:25px}
 .group{margin-top:24px;font-size:13px;line-height:20px;color:var(--muted)}
+/* Voraussetzungen: eine leise Zeile unter der Einleitung, kleine Logos */
+.voraussetzungen{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin-top:12px;font-size:13px;line-height:20px;color:var(--muted)}
+.voraussetzungen ul{display:flex;flex-wrap:wrap;gap:6px 16px}
+.voraussetzungen a{display:inline-flex;align-items:center;gap:7px;color:var(--text);transition:color .15s}
+.voraussetzungen a:hover{color:var(--ink)}
+.voraussetzungen a span:not(.visually-hidden){border-bottom:1px solid transparent;transition:border-color .15s}
+.voraussetzungen a:hover span:not(.visually-hidden){border-color:var(--underline)}
+.voraussetzungen .logo{width:18px;height:18px}
+.voraussetzungen .logo-leer .icon{width:11px;height:11px}
 
 /* Live-Kerne als Karten mit Vorschaubild */
 .cores{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:10px}
